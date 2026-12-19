@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "Stage 3A",
+  "header": {
+    "brand": {
+      "name": "FutureWork 2032",
+      "tagline": "Understand the changing world of work. Discover where you belong in it.",
+      "href": "/",
+      "badge": "Independent Research Edition"
+    },
+    "primaryNav": [
+      {
+        "id": "nav-discover",
+        "label": "Discover",
+        "href": "/discover",
+        "mode": "A",
+        "type": "link"
+      },
+      {
+        "id": "nav-explore",
+        "label": "Explore",
+        "mode": "B",
+        "type": "mega-menu",
+        "groups": [
+          {
+            "groupId": "macro-labour",
+            "title": "Macro & Labour Markets",
+            "items": [
+              { "label": "Global Overview", "href": "/overview", "summary": "217M created, 128M displaced, +89M net" },
+              { "label": "Forces of Change", "href": "/trends", "summary": "5 families and 25 macrotrends" },
+              { "label": "Workforce Strategies", "href": "/workforce", "summary": "Employer hiring, reskilling & policy" }
+            ]
+          },
+          {
+            "groupId": "jobs-skills-ai",
+            "title": "Jobs, Skills & AI",
+            "items": [
+              { "label": "Jobs Explorer", "href": "/jobs", "summary": "158 occupations (% vs millions)" },
+              { "label": "Skills Explorer", "href": "/skills", "summary": "34 skills, quadrants & 28×34 heatmaps" },
+              { "label": "AI & Automation", "href": "/ai", "summary": "Augmentation, agents, risks & simulator" },
+              { "label": "Career Transitions", "href": "/transitions", "summary": "O*NET pathways & bridging skills" }
+            ]
+          },
+          {
+            "groupId": "geographies-sectors",
+            "title": "Geographies & Sectors",
+            "items": [
+              { "label": "Economies (55)", "href": "/economies", "summary": "World map & country profiles" },
+              { "label": "Regions (9)", "href": "/regions", "summary": "Regional labour transformations" },
+              { "label": "Industries (28)", "href": "/industries", "summary": "Sector trends & talent demand" },
+              { "label": "Industry Clusters (17)", "href": "/clusters", "summary": "Table A1 grouped ecosystems" },
+              { "label": "Comparison Centre", "href": "/compare", "summary": "Compatible side-by-side comparisons" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nav-navigator",
+        "label": "Career Navigator",
+        "href": "/career-navigator",
+        "mode": "B",
+        "type": "link"
+      },
+      {
+        "id": "nav-stories",
+        "label": "Stories",
+        "href": "/stories",
+        "mode": "A",
+        "type": "link"
+      },
+      {
+        "id": "nav-report",
+        "label": "Report",
+        "href": "/report",
+        "mode": "C",
+        "type": "link"
+      }
+    ],
+    "utilities": [
+      { "id": "util-search", "label": "Search", "shortcut": "Mod+K", "route": "/search" },
+      { "id": "util-level", "label": "Reading Level", "options": ["eli5", "simplified", "detailed"], "default": "simplified", "storageKey": "fw2032_explanation_level" },
+      { "id": "util-bookmarks", "label": "Bookmarks", "route": "/bookmarks", "storageKey": "fw2032_bookmarks" },
+      { "id": "util-theme", "label": "Theme", "options": ["light", "dark"], "default": "light", "storageKey": "fw2032_theme" }
+    ]
+  },
+  "mobileDrawer": {
+    "breakpointMaxWidthPx": 1023,
+    "topControls": ["util-level", "util-theme"],
+    "quickLinks": ["/discover", "/career-navigator", "/stories", "/report", "/bookmarks"],
+    "accordions": ["macro-labour", "jobs-skills-ai", "geographies-sectors"],
+    "independentDisclaimer": "Independent educational project — not an official WEF site."
+  },
+  "breadcrumbs": {
+    "omitOnRoutes": ["/"],
+    "maxSegmentsBeforeEllipsis": 4,
+    "mobileFallback": "parentBackLink"
+  },
+  "footer": {
+    "columns": [
+      {
+        "title": "Platform",
+        "links": [
+          { "label": "Home", "href": "/" },
+          { "label": "Discover", "href": "/discover" },
+          { "label": "Interactive Stories", "href": "/stories" },
+          { "label": "Career Navigator", "href": "/career-navigator" },
+          { "label": "Global Search", "href": "/search" },
+          { "label": "Bookmarks", "href": "/bookmarks" }
+        ]
+      },
+      {
+        "title": "Explorers",
+        "links": [
+          { "label": "Global Overview", "href": "/overview" },
+          { "label": "Forces of Change", "href": "/trends" },
+          { "label": "Jobs Explorer (158)", "href": "/jobs" },
+          { "label": "Skills Explorer (34)", "href": "/skills" },
+          { "label": "AI & Automation", "href": "/ai" },
+          { "label": "Career Transitions", "href": "/transitions" },
+          { "label": "Workforce Strategies", "href": "/workforce" },
+          { "label": "Comparison Centre", "href": "/compare" }
+        ]
+      },
+      {
+        "title": "Profiles",
+        "links": [
+          { "label": "Economies (55)", "href": "/economies" },
+          { "label": "Regions (9)", "href": "/regions" },
+          { "label": "Industries (28)", "href": "/industries" },
+          { "label": "Industry Clusters (17)", "href": "/clusters" }
+        ]
+      },
+      {
+        "title": "Research & Transparency",
+        "links": [
+          { "label": "Report Library (345 pp.)", "href": "/report" },
+          { "label": "Glossary", "href": "/glossary" },
+          { "label": "Methodology", "href": "/methodology" },
+          { "label": "Sources & Ledger (VL-001–VL-023)", "href": "/sources" },
+          { "label": "About & Permissions", "href": "/about" }
+        ]
+      }
+    ],
+    "attributionNotice": "FutureWork 2032 is an independent educational data-journalism platform interpreting the World Economic Forum Future of Jobs Report 2027 (December 2026). It is not an official WEF website. Public deployment subject to VL-001 reuse clearance."
+  }
+}

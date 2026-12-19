@@ -1,0 +1,3 @@
+# Pre-release staging safeguard (VL-001: public deployment gated on WEF data-reuse clearance)
+User-agent: *
+Disallow: /

@@ -1,0 +1,23 @@
+# Stage 7A Implementation Plan — Economy & Region Explorers
+
+> **Stage:** Stage 7A (`Economies` & `Regions` Part II Intelligence)  
+> **Scope:** `/economies`, `/economies/:economyId`, `/regions`, `/regions/:regionId`, `VIZ-GEO-MAP`, 3-Entity Peer Comparison, Search & Cross-Explorer Links  
+> **Constraints:** Zero backend, zero Stage 7B (`industries` / `clusters`) work, zero preloading of all 64 full JSONs on boot or directory load, strict `VL-001`–`VL-022` preservation, `<= 220 KB` initial gzipped JS+CSS budget.
+
+---
+
+## 1. Phase Breakdown
+
+1. **7A.1 Pre-Implementation Audit:** Confirm all `55` economy profiles and `9` region profiles (`data/validated/part2/{economies,regions}/*.json`), `geographic-metadata.json` ISO 3166-1 mappings, `metric-registry.json`, `global-benchmarks.json`, `comparison-compatibility.json` (`VL-019` denominator isolation), `0` null ProvenanceRecords, `15` economies + `1` region with explicit `0.0%` productivity bar notes (`VL-020`), and sole-economy groups (`India` in Southern Asia, `Kazakhstan` in Central Asia, `Australia` in Oceania).
+2. **7A.2 Geospatial Assets & Slim Derived Index:**
+   * Generate [`src/data/worldMap110m.json`](file:///f:/Future%20of%20Work%202032/src/data/worldMap110m.json) via [`build_world_map_geometry.mjs`](file:///f:/Future%20of%20Work%202032/scripts/transformation/build_world_map_geometry.mjs) (`Natural Earth 1:110m` via `world-atlas v2.0.2` + `d3-geo` `geoNaturalEarth1`), mapping `52` country polygons + `3` small territory coordinate pins (`Bahrain`, `Hong Kong SAR, China`, `Singapore`) for complete `55`-economy map coverage (`~42.9 KB` gz, lazy-loaded on `/economies`).
+   * Generate [`src/data/geoExplorerIndex.json`](file:///f:/Future%20of%20Work%202032/src/data/geoExplorerIndex.json) via [`build_geo_explorer_index.py`](file:///f:/Future%20of%20Work%202032/scripts/transformation/build_geo_explorer_index.py) (`~15.5 KB` gz, lazy-loaded on `/economies`, `/regions`, and `SearchModal`).
+   * Extend [`build_entity_profile_counts.py`](file:///f:/Future%20of%20Work%202032/scripts/transformation/build_entity_profile_counts.py) -> [`part2EntityProfileCounts.json`](file:///f:/Future%20of%20Work%202032/src/data/part2EntityProfileCounts.json) with verified `economySlugs` and `regionSlugs` (`coreToday` vs `skillsOnTheRise` split for skills).
+3. **7A.3 Shared Geo Adapters & Reusable Dossier Components:**
+   * Implement [`stage7aGeoAdapter.ts`](file:///f:/Future%20of%20Work%202032/src/lib/data/stage7aGeoAdapter.ts) for metric registry lookup, compatibility enforcement, `%`-vs-`pp` delta arithmetic (`computePercentagePointDelta`), search/filter/sort, and derived metric math (`upskillingPlannedPct`, `productivityIncreaseSharePct`).
+   * Build reusable [`ProfileDossierSections.tsx`](file:///f:/Future%20of%20Work%202032/src/components/profiles/ProfileDossierSections.tsx) (`ProfileDossierView`) and [`GeoComparisonPanel.tsx`](file:///f:/Future%20of%20Work%202032/src/components/profiles/GeoComparisonPanel.tsx) designed for direct Stage 7B (`Industries` & `Clusters`) reuse.
+4. **7A.4 Routes & Interactive Experiences:**
+   * [`EconomiesPage.tsx`](file:///f:/Future%20of%20Work%202032/src/routes/EconomiesPage.tsx) (`/economies`): Interactive SVG World Choropleth Map (`WorldChoroplethMap.tsx`) + Accessible Data Table + Uncovered Country Lookup (`VL-010`) + 3-Economy Peer Comparison (`?compare=`) + Paginated `12`/page Directory reusing [`ExplorerDirectoryControls.tsx`](file:///f:/Future%20of%20Work%202032/src/components/data/ExplorerDirectoryControls.tsx).
+   * [`EconomyDetailPage.tsx`](file:///f:/Future%20of%20Work%202032/src/routes/EconomyDetailPage.tsx) (`/economies/:economyId`): Single data-driven template for all `55` economies with Global Benchmark cards, 25 Macrotrends vs Global Diamond, Key Roles barbell, Top-5 Core/Rising Skills, 100-Worker Upskilling Grid, 7-Bucket AI Productivity, Practices/Policies/Strategies, and transparent Related Economies links.
+   * [`RegionsPage.tsx`](file:///f:/Future%20of%20Work%202032/src/routes/RegionsPage.tsx) & [`RegionDetailPage.tsx`](file:///f:/Future%20of%20Work%202032/src/routes/RegionDetailPage.tsx) (`/regions`, `/regions/:regionId`): `9`-Region Matrix, 3-Region Compare, Covered Economies links, and `VL-019` HQ-sampling boundary guardrails.
+5. **7A.5 Cross-Explorer Integration & Verification:** Activate Homepage/Discover links, index `55` economies + `9` regions lazily in `SearchModal.tsx`, expose [`EntityGeoAppearancesBox.tsx`](file:///f:/Future%20of%20Work%202032/src/components/profiles/EntityGeoAppearancesBox.tsx) on Trends/Jobs/Skills details, pass TypeScript/ESLint/Vitest/Playwright/`axe-core` (`320–1920px`), and inspect Stage 7A screenshots before Stage 7B.

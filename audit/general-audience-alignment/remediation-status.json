@@ -1,0 +1,96 @@
+{
+  "stage": "Stage 8A-GA-R",
+  "updatedAt": "2026-12-16",
+  "sourceFindingsFile": "audit/general-audience-alignment/findings.json",
+  "progressionGate": "Outcome C — Targeted Correction Stage Complete (Pending Approval for Stage 8B)",
+  "datasetChecksumsPreserved": "129/129 (0 mismatches)",
+  "summaryCounts": {
+    "Resolved and verified": 12,
+    "Partially resolved": 2,
+    "Deferred with justification": 1,
+    "Requires further investigation": 0,
+    "No issue — verified strength": 1
+  },
+  "statuses": [
+    {
+      "id": "GA-001",
+      "status": "Resolved and verified",
+      "resolution": "Replaced 'nursing-professionals' with canonical 'nurses' in stage8aAiAdapter.ts; audited all static entity links across src/; added gaIntegrity.test.ts validating every scenario and featured link against Stage 2 JSON registries."
+    },
+    {
+      "id": "GA-002",
+      "status": "Resolved and verified",
+      "resolution": "Rebalanced curated starters, search placeholders, Discover chips/tracks, Homepage profiles/simulator tabs, scatter defaults, AiExplorerPage CTAs, and detail fallback peers away from India/Developer/Customer Support/Student clustering without mutating source-driven rankings."
+    },
+    {
+      "id": "GA-003",
+      "status": "Resolved and verified",
+      "resolution": "Expanded /ai qualitative task scenarios from 6 to 11 balanced roles spanning Agriculture, Manufacturing, Construction/Trades, Retail, Transport/Logistics, Education, Healthcare, Hospitality, Customer/Admin Services, and Technology using category filter pills, search box, and compact responsive cards."
+    },
+    {
+      "id": "GA-004",
+      "status": "Resolved and verified",
+      "resolution": "Implemented src/lib/search/searchVocabulary.ts and searchEngine.ts with canonical alias rules, 6-tier deterministic+controlled-fuzzy ranking (blocking unrelated fuzzy hits like 'Farmer' -> 'Entertainers'), and 11 live-route question intents verified by a 47-query evaluation test suite."
+    },
+    {
+      "id": "GA-005",
+      "status": "Resolved and verified",
+      "resolution": "Rebalanced data/design/stories.json (ST-07, ST-10 plus new frontline/industry stories ST-13, ST-14), STORYBOARDS.md, CAREER_NAVIGATOR_DESIGN.md, COMPARISON_UX.md, USER_PERSONAS.md, USER_JOURNEYS.md, PRODUCT_REQUIREMENTS.md, IMPLEMENTATION_PLAN.md, and wireframes with neutral defaults and permanent GENERAL_AUDIENCE_EDITORIAL_STANDARD.md."
+    },
+    {
+      "id": "GA-006",
+      "status": "Resolved and verified",
+      "resolution": "Added compact sticky mobile Reading-Level bar inside SiteHeader.tsx (<768px) using friendly labels (Easy / Std / Detail) verified at 320px-430px viewports with persistence."
+    },
+    {
+      "id": "GA-007",
+      "status": "Resolved and verified",
+      "resolution": "Replaced unexplained 'ELI5' button label with 'Easy', removed raw (VL-010)/(VL-019)/(VL-006) codes from Easy/Standard primary cards and MissingValueBlock, and rewrote developer scenario bullets in plain language while gating deeper engineering notes to Detailed mode."
+    },
+    {
+      "id": "GA-008",
+      "status": "Resolved and verified",
+      "resolution": "Updated WorldChoroplethMap spotlights and GeoComparisonPanel default presets across Sub-Saharan Africa (Nigeria), Latin America (Brazil), MENA (Egypt), Asia (Singapore, India), Europe (Germany), North America, Care, Retail, and Manufacturing."
+    },
+    {
+      "id": "GA-009",
+      "status": "Resolved and verified",
+      "resolution": "Removed redundant hero reading-level toggle duplication on DiscoverPage, EconomiesPage, and RegionsPage while keeping global header switcher sticky everywhere; wired selective GlossaryTerm popovers on OverviewPage for job churn."
+    },
+    {
+      "id": "GA-010",
+      "status": "Partially resolved",
+      "resolution": "Added visible 'Upcoming' badges across mega-menu, mobile drawer, footer, and SearchModal for all unimplemented Stage 8B-11 routes, and updated PlaceholderPage phrasing to remove stale Stage 4 wording; full interactive implementation remains intentionally deferred to Stages 8B-11 per roadmap."
+    },
+    {
+      "id": "GA-011",
+      "status": "Resolved and verified",
+      "resolution": "Added slice-level loading state tracking ('idle' | 'loading' | 'ready' | 'error'), retry recovery, automatic query re-evaluation, and polite aria-live announcements to SearchModal.tsx so empty-result flashes never occur while lazy JSON indexes load."
+    },
+    {
+      "id": "GA-012",
+      "status": "Partially resolved",
+      "resolution": "Implemented Tab/Shift+Tab focus trapping inside Drawer (Disclosure.tsx), touch tap toggle on PrecisionBadge Tooltip, and arrow-key navigation on expanded AI scenario cards; broader range-slider steppers and full manual assistive-technology (NVDA/VoiceOver) certification remain scheduled for Overview polish and Stage 12 WCAG audit."
+    },
+    {
+      "id": "GA-013",
+      "status": "Resolved and verified",
+      "resolution": "Built shared src/lib/data/compareParams.ts with deduplication, canonical validation, max-slot clamping, and distinct fallback selection across all explorers/detail routes; updated navigation.json footer ledger reference to VL-001–VL-023."
+    },
+    {
+      "id": "GA-014",
+      "status": "Resolved and verified",
+      "resolution": "Replaced 'narrow syntax skills alone' in OverviewPage.tsx 'Students & Graduates' card with cross-domain wording ('any single narrow skill alone')."
+    },
+    {
+      "id": "GA-015",
+      "status": "Deferred with justification",
+      "resolution": "Frontline transition pathway examples are mandated in updated PAGE_BLUEPRINTS.md, IMPLEMENTATION_PLAN.md, and GENERAL_AUDIENCE_EDITORIAL_STANDARD.md; Stage 8B (/transitions) implementation awaits explicit user authorization per Stage 8A-GA-R boundary."
+    },
+    {
+      "id": "GA-016",
+      "status": "No issue — verified strength",
+      "resolution": "Preserved all 129 immutable datasets (0 hash drift), sort-first global rankings, non-imputation of unavailable jurisdictions, and non-alarmist framing unchanged."
+    }
+  ]
+}

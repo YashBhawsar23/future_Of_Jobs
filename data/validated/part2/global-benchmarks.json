@@ -1,0 +1,2907 @@
+{
+  "datasetId": "DS-BENCHMARKS",
+  "datasetVersion": "2027.2.0-stage2b",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T05:14:34Z",
+  "description": "Cross-profile global benchmark verification across all 109 profiles and against Part I datasets.",
+  "totalBenchmarkSeriesChecked": 105,
+  "scalarBenchmarks": [
+    {
+      "benchmarkKey": "BM-CHURN",
+      "metricGroup": "Jobs Outlook",
+      "entityOrItemName": "Global structural labour-market churn",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          23.0
+        ],
+        "region": [
+          23.0
+        ],
+        "industry": [
+          23.0
+        ],
+        "industry_cluster": [
+          23.0
+        ]
+      },
+      "referenceValue": 23.0,
+      "minObserved": 23.0,
+      "maxObserved": 23.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 23.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": "Identical across all 109 profiles and matches Part I Fig 2.1/2.4 (23%)."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-DISRUPTION",
+      "metricGroup": "Skills Outlook",
+      "entityOrItemName": "Global core skill disruption",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          40.0
+        ],
+        "region": [
+          40.0
+        ],
+        "industry": [
+          40.0
+        ],
+        "industry_cluster": [
+          40.0
+        ]
+      },
+      "referenceValue": 40.0,
+      "minObserved": 40.0,
+      "maxObserved": 40.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 40.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": "Identical across all 109 profiles and matches Part I p. 35 (40%)."
+    },
+    {
+      "benchmarkKey": "BM-WF-SIZE-INC",
+      "metricGroup": "Workforce Strategy",
+      "entityOrItemName": "Global employers expecting workforce increase",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          49.0
+        ],
+        "region": [
+          49.0
+        ],
+        "industry": [
+          49.0
+        ],
+        "industry_cluster": [
+          49.0
+        ]
+      },
+      "referenceValue": 49.0,
+      "minObserved": 49.0,
+      "maxObserved": 49.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 49.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": "Identical across all 109 profiles (49%; note Part I Fig 5.1 sums moderate + significant increase)."
+    },
+    {
+      "benchmarkKey": "BM-HC-CONSTRAINTS",
+      "metricGroup": "Workforce Strategy",
+      "entityOrItemName": "Global employers rating human capital constraints high/very high",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          71.0
+        ],
+        "region": [
+          71.0
+        ],
+        "industry": [
+          71.0
+        ],
+        "industry_cluster": [
+          71.0
+        ]
+      },
+      "referenceValue": 71.0,
+      "minObserved": 71.0,
+      "maxObserved": 71.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 71.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": "Printed globally as 71% across all 109 profiles (compare Part I Fig 5.2 23%+49%=72% rounded sum vs unrounded 71%)."
+    },
+    {
+      "benchmarkKey": "BM-UPSKILL-NONE",
+      "metricGroup": "Workforce Upskilling",
+      "entityOrItemName": "No training required (global)",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          36.0
+        ],
+        "region": [
+          36.0
+        ],
+        "industry": [
+          36.0
+        ],
+        "industry_cluster": [
+          36.0
+        ]
+      },
+      "referenceValue": 36.0,
+      "minObserved": 36.0,
+      "maxObserved": 36.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 36.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": ""
+    },
+    {
+      "benchmarkKey": "BM-UPSKILL-INPOST",
+      "metricGroup": "Workforce Upskilling",
+      "entityOrItemName": "Upskilled in current role (global)",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          31.0
+        ],
+        "region": [
+          31.0
+        ],
+        "industry": [
+          31.0
+        ],
+        "industry_cluster": [
+          31.0
+        ]
+      },
+      "referenceValue": 31.0,
+      "minObserved": 31.0,
+      "maxObserved": 31.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 31.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": ""
+    },
+    {
+      "benchmarkKey": "BM-UPSKILL-REDEPLOY",
+      "metricGroup": "Workforce Upskilling",
+      "entityOrItemName": "Upskilled then re-deployed (global)",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          19.0
+        ],
+        "region": [
+          19.0
+        ],
+        "industry": [
+          19.0
+        ],
+        "industry_cluster": [
+          19.0
+        ]
+      },
+      "referenceValue": 19.0,
+      "minObserved": 19.0,
+      "maxObserved": 19.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 19.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": ""
+    },
+    {
+      "benchmarkKey": "BM-UPSKILL-UNLIKELY",
+      "metricGroup": "Workforce Upskilling",
+      "entityOrItemName": "Unlikely to be upskilled (global)",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          14.0
+        ],
+        "region": [
+          14.0
+        ],
+        "industry": [
+          14.0
+        ],
+        "industry_cluster": [
+          14.0
+        ]
+      },
+      "referenceValue": 14.0,
+      "minObserved": 14.0,
+      "maxObserved": 14.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 14.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.0,
+      "notes": ""
+    },
+    {
+      "benchmarkKey": "BM-PROD-DECREASE-BY-5",
+      "metricGroup": "Workforce Productivity",
+      "entityOrItemName": "Global AI productivity bucket: Decrease by >5%",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          3.2
+        ],
+        "region": [
+          3.2
+        ],
+        "industry": [
+          3.2
+        ],
+        "industry_cluster": [
+          3.2
+        ]
+      },
+      "referenceValue": 3.2,
+      "minObserved": 3.2,
+      "maxObserved": 3.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": null,
+      "part1Delta": null,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.8,
+      "notes": "Cross-checked across 109 profiles (~3.1 / 4.0 / 12.1 / 18.5 / 22.7 / 30.0 / 9.5%)."
+    },
+    {
+      "benchmarkKey": "BM-PROD-DECREASE-BY-1-TO-5",
+      "metricGroup": "Workforce Productivity",
+      "entityOrItemName": "Global AI productivity bucket: Decrease by 1% to 5%",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          4.0
+        ],
+        "region": [
+          4.0
+        ],
+        "industry": [
+          4.0
+        ],
+        "industry_cluster": [
+          4.0
+        ]
+      },
+      "referenceValue": 4.0,
+      "minObserved": 4.0,
+      "maxObserved": 4.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": null,
+      "part1Delta": null,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.8,
+      "notes": "Cross-checked across 109 profiles (~3.1 / 4.0 / 12.1 / 18.5 / 22.7 / 30.0 / 9.5%)."
+    },
+    {
+      "benchmarkKey": "BM-PROD-CHANGE-WITHIN-1",
+      "metricGroup": "Workforce Productivity",
+      "entityOrItemName": "Global AI productivity bucket: Change within +/-1%",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          12.1
+        ],
+        "region": [
+          12.1
+        ],
+        "industry": [
+          12.1
+        ],
+        "industry_cluster": [
+          12.1
+        ]
+      },
+      "referenceValue": 12.1,
+      "minObserved": 12.1,
+      "maxObserved": 12.1,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": null,
+      "part1Delta": null,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.8,
+      "notes": "Cross-checked across 109 profiles (~3.1 / 4.0 / 12.1 / 18.5 / 22.7 / 30.0 / 9.5%)."
+    },
+    {
+      "benchmarkKey": "BM-PROD-INCREASE-BY-1-TO-5",
+      "metricGroup": "Workforce Productivity",
+      "entityOrItemName": "Global AI productivity bucket: Increase by 1% to 5%",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          18.5
+        ],
+        "region": [
+          18.5
+        ],
+        "industry": [
+          18.5
+        ],
+        "industry_cluster": [
+          18.5
+        ]
+      },
+      "referenceValue": 18.5,
+      "minObserved": 18.5,
+      "maxObserved": 18.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": null,
+      "part1Delta": null,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.8,
+      "notes": "Cross-checked across 109 profiles (~3.1 / 4.0 / 12.1 / 18.5 / 22.7 / 30.0 / 9.5%)."
+    },
+    {
+      "benchmarkKey": "BM-PROD-INCREASE-BY-5-TO-10",
+      "metricGroup": "Workforce Productivity",
+      "entityOrItemName": "Global AI productivity bucket: Increase by 5% to 10%",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          22.7
+        ],
+        "region": [
+          22.7
+        ],
+        "industry": [
+          22.7
+        ],
+        "industry_cluster": [
+          22.7
+        ]
+      },
+      "referenceValue": 22.7,
+      "minObserved": 22.7,
+      "maxObserved": 22.7,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": null,
+      "part1Delta": null,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.8,
+      "notes": "Cross-checked across 109 profiles (~3.1 / 4.0 / 12.1 / 18.5 / 22.7 / 30.0 / 9.5%)."
+    },
+    {
+      "benchmarkKey": "BM-PROD-INCREASE-BY-10",
+      "metricGroup": "Workforce Productivity",
+      "entityOrItemName": "Global AI productivity bucket: Increase by >10%",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          30.0
+        ],
+        "region": [
+          30.0
+        ],
+        "industry": [
+          30.0
+        ],
+        "industry_cluster": [
+          30.0
+        ]
+      },
+      "referenceValue": 30.0,
+      "minObserved": 30.0,
+      "maxObserved": 30.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": null,
+      "part1Delta": null,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.8,
+      "notes": "Cross-checked across 109 profiles (~3.1 / 4.0 / 12.1 / 18.5 / 22.7 / 30.0 / 9.5%)."
+    },
+    {
+      "benchmarkKey": "BM-PROD-NOT-MEASURED",
+      "metricGroup": "Workforce Productivity",
+      "entityOrItemName": "Global AI productivity bucket: Not measured",
+      "unit": "%",
+      "observedValuesByProfileType": {
+        "economy": [
+          9.5
+        ],
+        "region": [
+          9.5
+        ],
+        "industry": [
+          9.5
+        ],
+        "industry_cluster": [
+          9.5
+        ]
+      },
+      "referenceValue": 9.5,
+      "minObserved": 9.5,
+      "maxObserved": 9.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": null,
+      "part1Delta": null,
+      "consistentWithinTolerance": true,
+      "tolerance": 0.8,
+      "notes": "Cross-checked across 109 profiles (~3.1 / 4.0 / 12.1 / 18.5 / 22.7 / 30.0 / 9.5%)."
+    }
+  ],
+  "macrotrendGlobalBenchmarks": [
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-ageing-and-declining-working-age-populations",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Ageing and declining working-age populations",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          31.8
+        ],
+        "region": [
+          31.8
+        ],
+        "industry": [
+          31.8
+        ],
+        "industry_cluster": [
+          31.8
+        ]
+      },
+      "referenceValue": 31.8,
+      "minObserved": 31.8,
+      "maxObserved": 31.8,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 32.0,
+      "part1Delta": -0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-decreasing-migration-and-labour-mobility",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Decreasing migration and labour mobility",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          10.3
+        ],
+        "region": [
+          10.3
+        ],
+        "industry": [
+          10.3
+        ],
+        "industry_cluster": [
+          10.3
+        ]
+      },
+      "referenceValue": 10.3,
+      "minObserved": 10.3,
+      "maxObserved": 10.3,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 10.0,
+      "part1Delta": 0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-diverging-incomes-and-rising-societal-polarizati",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Diverging incomes and rising societal polarization",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          14.6
+        ],
+        "region": [
+          14.6
+        ],
+        "industry": [
+          14.6
+        ],
+        "industry_cluster": [
+          14.6
+        ]
+      },
+      "referenceValue": 14.6,
+      "minObserved": 14.6,
+      "maxObserved": 14.6,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 15.0,
+      "part1Delta": -0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-escalation-of-geopolitical-tensions-and-armed-co",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Escalation of geopolitical tensions and armed conflicts",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          33.8
+        ],
+        "region": [
+          33.8
+        ],
+        "industry": [
+          33.8
+        ],
+        "industry_cluster": [
+          33.8
+        ]
+      },
+      "referenceValue": 33.8,
+      "minObserved": 33.8,
+      "maxObserved": 33.8,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 34.0,
+      "part1Delta": -0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-expanding-digital-infrastructure-access-and-conn",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Expanding digital infrastructure, access and connectivity",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          39.4
+        ],
+        "region": [
+          39.4
+        ],
+        "industry": [
+          39.4
+        ],
+        "industry_cluster": [
+          39.4
+        ]
+      },
+      "referenceValue": 39.4,
+      "minObserved": 39.4,
+      "maxObserved": 39.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 39.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-expansion-of-industrial-policy-and-state-interve",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Expansion of industrial policy and state intervention in markets",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          18.4
+        ],
+        "region": [
+          18.4
+        ],
+        "industry": [
+          18.4
+        ],
+        "industry_cluster": [
+          18.4
+        ]
+      },
+      "referenceValue": 18.4,
+      "minObserved": 18.4,
+      "maxObserved": 18.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 18.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-growing-working-age-and-youth-populations",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Growing working-age and youth populations",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          24.4
+        ],
+        "region": [
+          24.4
+        ],
+        "industry": [
+          24.4
+        ],
+        "industry_cluster": [
+          24.4
+        ]
+      },
+      "referenceValue": 24.4,
+      "minObserved": 24.4,
+      "maxObserved": 24.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 24.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-growth-in-cross-border-trade-in-services-includi",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Growth in cross-border trade in services, including remote work and digitally delivered services",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          18.4
+        ],
+        "region": [
+          18.4
+        ],
+        "industry": [
+          18.4
+        ],
+        "industry_cluster": [
+          18.4
+        ]
+      },
+      "referenceValue": 18.4,
+      "minObserved": 18.4,
+      "maxObserved": 18.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 18.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-higher-interest-rates-and-cost-of-capital",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Higher interest rates and cost of capital",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          27.6
+        ],
+        "region": [
+          27.6
+        ],
+        "industry": [
+          27.6
+        ],
+        "industry_cluster": [
+          27.6
+        ]
+      },
+      "referenceValue": 27.6,
+      "minObserved": 27.6,
+      "maxObserved": 27.6,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 28.0,
+      "part1Delta": -0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-biotechno",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in biotechnology and health technologies",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          12.3
+        ],
+        "region": [
+          12.3
+        ],
+        "industry": [
+          12.3
+        ],
+        "industry_cluster": [
+          12.3
+        ]
+      },
+      "referenceValue": 12.3,
+      "minObserved": 12.3,
+      "maxObserved": 12.3,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 12.0,
+      "part1Delta": 0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-cloud-edg",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in cloud, edge and compute infrastructure",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          26.7
+        ],
+        "region": [
+          26.7
+        ],
+        "industry": [
+          26.7
+        ],
+        "industry_cluster": [
+          26.7
+        ]
+      },
+      "referenceValue": 26.7,
+      "minObserved": 26.7,
+      "maxObserved": 26.7,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 27.0,
+      "part1Delta": -0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-cybersecu",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in cybersecurity and digital trust technologies",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          37.0
+        ],
+        "region": [
+          37.0
+        ],
+        "industry": [
+          37.0
+        ],
+        "industry_cluster": [
+          37.0
+        ]
+      },
+      "referenceValue": 37.0,
+      "minObserved": 37.0,
+      "maxObserved": 37.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 37.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-fossil-fu",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in fossil fuel energy (oil, natural gas, coal)",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          11.4
+        ],
+        "region": [
+          11.4
+        ],
+        "industry": [
+          11.4
+        ],
+        "industry_cluster": [
+          11.4
+        ]
+      },
+      "referenceValue": 11.4,
+      "minObserved": 11.4,
+      "maxObserved": 11.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 11.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-generativ",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in generative and agentic Artificial Intelligence (AI)",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          60.1
+        ],
+        "region": [
+          60.1
+        ],
+        "industry": [
+          60.1
+        ],
+        "industry_cluster": [
+          60.1
+        ]
+      },
+      "referenceValue": 60.1,
+      "minObserved": 60.1,
+      "maxObserved": 60.1,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 60.0,
+      "part1Delta": 0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-newer-ene",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in newer energy and energy technologies (renewable, nuclear, emerging)",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          22.7
+        ],
+        "region": [
+          22.7
+        ],
+        "industry": [
+          22.7
+        ],
+        "industry_cluster": [
+          22.7
+        ]
+      },
+      "referenceValue": 22.7,
+      "minObserved": 22.7,
+      "maxObserved": 22.7,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 23.0,
+      "part1Delta": -0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-other-fro",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in other frontier technologies (e.g. quantum, space technologies, new materials, etc.)",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          15.2
+        ],
+        "region": [
+          15.2
+        ],
+        "industry": [
+          15.2
+        ],
+        "industry_cluster": [
+          15.2
+        ]
+      },
+      "referenceValue": 15.2,
+      "minObserved": 15.2,
+      "maxObserved": 15.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 15.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-physical-",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in physical automation, robotics and sensing technologies",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          32.2
+        ],
+        "region": [
+          32.2
+        ],
+        "industry": [
+          32.2
+        ],
+        "industry_cluster": [
+          32.2
+        ]
+      },
+      "referenceValue": 32.2,
+      "minObserved": 32.2,
+      "maxObserved": 32.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 32.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-adoption-of-and-advances-in-semicondu",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in semiconductor and advanced computing technologies",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          16.3
+        ],
+        "region": [
+          16.3
+        ],
+        "industry": [
+          16.3
+        ],
+        "industry_cluster": [
+          16.3
+        ]
+      },
+      "referenceValue": 16.3,
+      "minObserved": 16.3,
+      "maxObserved": 16.3,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 16.0,
+      "part1Delta": 0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-increasing-migration-and-labour-mobility",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing migration and labour mobility",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          16.3
+        ],
+        "region": [
+          16.3
+        ],
+        "industry": [
+          16.3
+        ],
+        "industry_cluster": [
+          16.3
+        ]
+      },
+      "referenceValue": 16.3,
+      "minObserved": 16.3,
+      "maxObserved": 16.3,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 16.0,
+      "part1Delta": 0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-low-or-uneven-global-economic-growth",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Low or uneven global economic growth",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          27.1
+        ],
+        "region": [
+          27.1
+        ],
+        "industry": [
+          27.1
+        ],
+        "industry_cluster": [
+          27.1
+        ]
+      },
+      "referenceValue": 27.1,
+      "minObserved": 27.1,
+      "maxObserved": 27.1,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 27.0,
+      "part1Delta": 0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-restrictions-on-foreign-investments-and-technolo",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Restrictions on foreign investments and technology flows",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          13.4
+        ],
+        "region": [
+          13.4
+        ],
+        "industry": [
+          13.4
+        ],
+        "industry_cluster": [
+          13.4
+        ]
+      },
+      "referenceValue": 13.4,
+      "minObserved": 13.4,
+      "maxObserved": 13.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 13.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-rising-climate-adaptation-mitigation-and-energy-",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising climate adaptation, mitigation and energy-market regulation",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          22.8
+        ],
+        "region": [
+          22.8
+        ],
+        "industry": [
+          22.8
+        ],
+        "industry_cluster": [
+          22.8
+        ]
+      },
+      "referenceValue": 22.8,
+      "minObserved": 22.8,
+      "maxObserved": 22.8,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 23.0,
+      "part1Delta": -0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-rising-export-controls-and-barriers",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising export controls and barriers",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          16.2
+        ],
+        "region": [
+          16.2
+        ],
+        "industry": [
+          16.2
+        ],
+        "industry_cluster": [
+          16.2
+        ]
+      },
+      "referenceValue": 16.2,
+      "minObserved": 16.2,
+      "maxObserved": 16.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 16.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-rising-market-concentration-and-dominance-of-lar",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising market concentration and dominance of large platforms and technology ecosystems",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          20.5
+        ],
+        "region": [
+          20.5
+        ],
+        "industry": [
+          20.5
+        ],
+        "industry_cluster": [
+          20.5
+        ]
+      },
+      "referenceValue": 20.5,
+      "minObserved": 20.5,
+      "maxObserved": 20.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 20.0,
+      "part1Delta": 0.5,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-SHARE-rising-tariffs-and-import-barriers",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising tariffs and import barriers",
+      "unit": "% citing trend",
+      "observedValuesByProfileType": {
+        "economy": [
+          24.2
+        ],
+        "region": [
+          24.2
+        ],
+        "industry": [
+          24.2
+        ],
+        "industry_cluster": [
+          24.2
+        ]
+      },
+      "referenceValue": 24.2,
+      "minObserved": 24.2,
+      "maxObserved": 24.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 24.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Vector diamond centroid compared across 109 profiles and Part I Fig 1.2."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-ageing-and-declining-working-age-populations",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Ageing and declining working-age populations (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -66.0
+        ],
+        "region": [
+          -66.0
+        ],
+        "industry": [
+          -66.0
+        ],
+        "industry_cluster": [
+          -66.0
+        ]
+      },
+      "referenceValue": -66.0,
+      "minObserved": -66.0,
+      "maxObserved": -66.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -66.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-decreasing-migration-and-labour-mobility",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Decreasing migration and labour mobility (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -33.0
+        ],
+        "region": [
+          -33.0
+        ],
+        "industry": [
+          -33.0
+        ],
+        "industry_cluster": [
+          -33.0
+        ]
+      },
+      "referenceValue": -33.0,
+      "minObserved": -33.0,
+      "maxObserved": -33.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -34.0,
+      "part1Delta": 1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-diverging-incomes-and-rising-societal-polarizati",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Diverging incomes and rising societal polarization (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -42.0
+        ],
+        "region": [
+          -42.0
+        ],
+        "industry": [
+          -42.0
+        ],
+        "industry_cluster": [
+          -42.0
+        ]
+      },
+      "referenceValue": -42.0,
+      "minObserved": -42.0,
+      "maxObserved": -42.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -42.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-escalation-of-geopolitical-tensions-and-armed-co",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Escalation of geopolitical tensions and armed conflicts (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -75.0
+        ],
+        "region": [
+          -75.0
+        ],
+        "industry": [
+          -75.0
+        ],
+        "industry_cluster": [
+          -75.0
+        ]
+      },
+      "referenceValue": -75.0,
+      "minObserved": -75.0,
+      "maxObserved": -75.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -76.0,
+      "part1Delta": 1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-expanding-digital-infrastructure-access-and-conn",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Expanding digital infrastructure, access and connectivity (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          90.0
+        ],
+        "region": [
+          90.0
+        ],
+        "industry": [
+          90.0
+        ],
+        "industry_cluster": [
+          90.0
+        ]
+      },
+      "referenceValue": 90.0,
+      "minObserved": 90.0,
+      "maxObserved": 90.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 90.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-expansion-of-industrial-policy-and-state-interve",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Expansion of industrial policy and state intervention in markets (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -1.0
+        ],
+        "region": [
+          -1.0
+        ],
+        "industry": [
+          -1.0
+        ],
+        "industry_cluster": [
+          -1.0
+        ]
+      },
+      "referenceValue": -1.0,
+      "minObserved": -1.0,
+      "maxObserved": -1.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -2.0,
+      "part1Delta": 1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-growing-working-age-and-youth-populations",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Growing working-age and youth populations (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          55.0
+        ],
+        "region": [
+          55.0
+        ],
+        "industry": [
+          55.0
+        ],
+        "industry_cluster": [
+          55.0
+        ]
+      },
+      "referenceValue": 55.0,
+      "minObserved": 55.0,
+      "maxObserved": 55.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 54.0,
+      "part1Delta": 1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-growth-in-cross-border-trade-in-services-includi",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Growth in cross-border trade in services, including remote work and digitally delivered services (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          75.0
+        ],
+        "region": [
+          75.0
+        ],
+        "industry": [
+          75.0
+        ],
+        "industry_cluster": [
+          75.0
+        ]
+      },
+      "referenceValue": 75.0,
+      "minObserved": 75.0,
+      "maxObserved": 75.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 76.0,
+      "part1Delta": -1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-higher-interest-rates-and-cost-of-capital",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Higher interest rates and cost of capital (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -62.0
+        ],
+        "region": [
+          -62.0
+        ],
+        "industry": [
+          -62.0
+        ],
+        "industry_cluster": [
+          -62.0
+        ]
+      },
+      "referenceValue": -62.0,
+      "minObserved": -62.0,
+      "maxObserved": -62.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -62.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-biotechno",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in biotechnology and health technologies (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          78.0
+        ],
+        "region": [
+          78.0
+        ],
+        "industry": [
+          78.0
+        ],
+        "industry_cluster": [
+          78.0
+        ]
+      },
+      "referenceValue": 78.0,
+      "minObserved": 78.0,
+      "maxObserved": 78.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 78.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-cloud-edg",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in cloud, edge and compute infrastructure (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          86.0
+        ],
+        "region": [
+          86.0
+        ],
+        "industry": [
+          86.0
+        ],
+        "industry_cluster": [
+          86.0
+        ]
+      },
+      "referenceValue": 86.0,
+      "minObserved": 86.0,
+      "maxObserved": 86.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 86.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-cybersecu",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in cybersecurity and digital trust technologies (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          77.0
+        ],
+        "region": [
+          77.0
+        ],
+        "industry": [
+          77.0
+        ],
+        "industry_cluster": [
+          77.0
+        ]
+      },
+      "referenceValue": 77.0,
+      "minObserved": 77.0,
+      "maxObserved": 77.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 78.0,
+      "part1Delta": -1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-fossil-fu",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in fossil fuel energy (oil, natural gas, coal) (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          37.0
+        ],
+        "region": [
+          37.0
+        ],
+        "industry": [
+          37.0
+        ],
+        "industry_cluster": [
+          37.0
+        ]
+      },
+      "referenceValue": 37.0,
+      "minObserved": 37.0,
+      "maxObserved": 37.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 38.0,
+      "part1Delta": -1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-generativ",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in generative and agentic Artificial Intelligence (AI) (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          86.0
+        ],
+        "region": [
+          86.0
+        ],
+        "industry": [
+          86.0
+        ],
+        "industry_cluster": [
+          86.0
+        ]
+      },
+      "referenceValue": 86.0,
+      "minObserved": 86.0,
+      "maxObserved": 86.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 86.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-newer-ene",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in newer energy and energy technologies (renewable, nuclear, emerging) (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          87.0
+        ],
+        "region": [
+          87.0
+        ],
+        "industry": [
+          87.0
+        ],
+        "industry_cluster": [
+          87.0
+        ]
+      },
+      "referenceValue": 87.0,
+      "minObserved": 87.0,
+      "maxObserved": 87.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 88.0,
+      "part1Delta": -1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-other-fro",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in other frontier technologies (e.g. quantum, space technologies, new materials, etc.) (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          86.0
+        ],
+        "region": [
+          86.0
+        ],
+        "industry": [
+          86.0
+        ],
+        "industry_cluster": [
+          86.0
+        ]
+      },
+      "referenceValue": 86.0,
+      "minObserved": 86.0,
+      "maxObserved": 86.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 86.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-physical-",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in physical automation, robotics and sensing technologies (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          87.0
+        ],
+        "region": [
+          87.0
+        ],
+        "industry": [
+          87.0
+        ],
+        "industry_cluster": [
+          87.0
+        ]
+      },
+      "referenceValue": 87.0,
+      "minObserved": 87.0,
+      "maxObserved": 87.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 86.0,
+      "part1Delta": 1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-adoption-of-and-advances-in-semicondu",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing adoption of and advances in semiconductor and advanced computing technologies (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          91.0
+        ],
+        "region": [
+          91.0
+        ],
+        "industry": [
+          91.0
+        ],
+        "industry_cluster": [
+          91.0
+        ]
+      },
+      "referenceValue": 91.0,
+      "minObserved": 91.0,
+      "maxObserved": 91.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 92.0,
+      "part1Delta": -1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-increasing-migration-and-labour-mobility",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Increasing migration and labour mobility (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          24.0
+        ],
+        "region": [
+          24.0
+        ],
+        "industry": [
+          24.0
+        ],
+        "industry_cluster": [
+          24.0
+        ]
+      },
+      "referenceValue": 24.0,
+      "minObserved": 24.0,
+      "maxObserved": 24.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 24.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-low-or-uneven-global-economic-growth",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Low or uneven global economic growth (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -77.0
+        ],
+        "region": [
+          -77.0
+        ],
+        "industry": [
+          -77.0
+        ],
+        "industry_cluster": [
+          -77.0
+        ]
+      },
+      "referenceValue": -77.0,
+      "minObserved": -77.0,
+      "maxObserved": -77.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -78.0,
+      "part1Delta": 1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-restrictions-on-foreign-investments-and-technolo",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Restrictions on foreign investments and technology flows (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -55.0
+        ],
+        "region": [
+          -55.0
+        ],
+        "industry": [
+          -55.0
+        ],
+        "industry_cluster": [
+          -55.0
+        ]
+      },
+      "referenceValue": -55.0,
+      "minObserved": -55.0,
+      "maxObserved": -55.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -56.0,
+      "part1Delta": 1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-rising-climate-adaptation-mitigation-and-energy-",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising climate adaptation, mitigation and energy-market regulation (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          12.0
+        ],
+        "region": [
+          12.0
+        ],
+        "industry": [
+          12.0
+        ],
+        "industry_cluster": [
+          12.0
+        ]
+      },
+      "referenceValue": 12.0,
+      "minObserved": 12.0,
+      "maxObserved": 12.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 12.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-rising-export-controls-and-barriers",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising export controls and barriers (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -64.0
+        ],
+        "region": [
+          -64.0
+        ],
+        "industry": [
+          -64.0
+        ],
+        "industry_cluster": [
+          -64.0
+        ]
+      },
+      "referenceValue": -64.0,
+      "minObserved": -64.0,
+      "maxObserved": -64.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -64.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-rising-market-concentration-and-dominance-of-lar",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising market concentration and dominance of large platforms and technology ecosystems (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          7.0
+        ],
+        "region": [
+          7.0
+        ],
+        "industry": [
+          7.0
+        ],
+        "industry_cluster": [
+          7.0
+        ]
+      },
+      "referenceValue": 7.0,
+      "minObserved": 7.0,
+      "maxObserved": 7.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 8.0,
+      "part1Delta": -1.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    },
+    {
+      "benchmarkKey": "BM-MACRO-NET-rising-tariffs-and-import-barriers",
+      "metricGroup": "Macrotrends",
+      "entityOrItemName": "Rising tariffs and import barriers (GLO dif.)",
+      "unit": "percentage points",
+      "observedValuesByProfileType": {
+        "economy": [
+          -74.0
+        ],
+        "region": [
+          -74.0
+        ],
+        "industry": [
+          -74.0
+        ],
+        "industry_cluster": [
+          -74.0
+        ]
+      },
+      "referenceValue": -74.0,
+      "minObserved": -74.0,
+      "maxObserved": -74.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": -74.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.0,
+      "notes": "Explicit printed GLO dif. integer across 109 profiles vs Part I Fig 1.3."
+    }
+  ],
+  "skillAndPracticeGlobalBenchmarks": [
+    {
+      "benchmarkKey": "BM-SKILL-CORE-active-listening-and-empathy",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Active listening and empathy",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          29.5
+        ]
+      },
+      "referenceValue": 29.5,
+      "minObserved": 29.5,
+      "maxObserved": 29.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 30.0,
+      "part1Delta": -0.5,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-agility-flexibility-and-resilience",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Agility, flexibility and resilience",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          46.0
+        ],
+        "region": [
+          46.0
+        ],
+        "industry": [
+          46.0
+        ],
+        "industry_cluster": [
+          46.0
+        ]
+      },
+      "referenceValue": 46.0,
+      "minObserved": 46.0,
+      "maxObserved": 46.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 46.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-ai-automation-and-data-application",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "AI, automation and data application",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          51.5
+        ],
+        "region": [
+          51.5
+        ],
+        "industry": [
+          51.5
+        ],
+        "industry_cluster": [
+          51.5
+        ]
+      },
+      "referenceValue": 51.5,
+      "minObserved": 51.5,
+      "maxObserved": 51.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 52.0,
+      "part1Delta": -0.5,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-ai-literacy",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "AI literacy",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          53.4
+        ],
+        "region": [
+          53.4
+        ],
+        "industry": [
+          53.4
+        ],
+        "industry_cluster": [
+          53.4
+        ]
+      },
+      "referenceValue": 53.4,
+      "minObserved": 53.4,
+      "maxObserved": 53.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 53.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-analytical-and-systems-thinking",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Analytical and systems thinking",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          45.4
+        ],
+        "region": [
+          45.4
+        ],
+        "industry": [
+          45.4
+        ],
+        "industry_cluster": [
+          45.4
+        ]
+      },
+      "referenceValue": 45.4,
+      "minObserved": 45.4,
+      "maxObserved": 45.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 45.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-attention-to-detail-and-dependability",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Attention to detail and dependability",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          26.2
+        ]
+      },
+      "referenceValue": 26.2,
+      "minObserved": 26.2,
+      "maxObserved": 26.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 26.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-business-ethics-and-governance",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Business ethics and governance",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "industry": [
+          29.2
+        ]
+      },
+      "referenceValue": 29.2,
+      "minObserved": 29.2,
+      "maxObserved": 29.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 29.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-collaboration",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Collaboration",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          38.6
+        ],
+        "region": [
+          38.6
+        ],
+        "industry": [
+          38.6
+        ],
+        "industry_cluster": [
+          38.6
+        ]
+      },
+      "referenceValue": 38.6,
+      "minObserved": 38.6,
+      "maxObserved": 38.6,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 39.0,
+      "part1Delta": -0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-creative-thinking",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Creative thinking",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          41.9
+        ],
+        "region": [
+          41.9
+        ],
+        "industry": [
+          41.9
+        ],
+        "industry_cluster": [
+          41.9
+        ]
+      },
+      "referenceValue": 41.9,
+      "minObserved": 41.9,
+      "maxObserved": 41.9,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 42.0,
+      "part1Delta": -0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-curiosity-and-lifelong-learning",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Curiosity and lifelong learning",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          38.8
+        ],
+        "region": [
+          38.8
+        ],
+        "industry": [
+          38.8
+        ],
+        "industry_cluster": [
+          38.8
+        ]
+      },
+      "referenceValue": 38.8,
+      "minObserved": 38.8,
+      "maxObserved": 38.8,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 39.0,
+      "part1Delta": -0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-customer-service-and-service-orientation",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Customer service and service orientation",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          31.0
+        ],
+        "industry": [
+          31.0
+        ],
+        "industry_cluster": [
+          31.0
+        ]
+      },
+      "referenceValue": 31.0,
+      "minObserved": 31.0,
+      "maxObserved": 31.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 31.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-cybersecurity-and-networks",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Cybersecurity and networks",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          27.2
+        ],
+        "region": [
+          27.2
+        ],
+        "industry": [
+          27.2
+        ]
+      },
+      "referenceValue": 27.2,
+      "minObserved": 27.2,
+      "maxObserved": 27.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 27.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-economic-and-financial-literacy",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Economic and financial literacy",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          19.5
+        ],
+        "industry": [
+          19.5
+        ]
+      },
+      "referenceValue": 19.5,
+      "minObserved": 19.5,
+      "maxObserved": 19.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 20.0,
+      "part1Delta": -0.5,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-energy-and-environmental-systems-literacy",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Energy and environmental systems literacy",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          10.9
+        ]
+      },
+      "referenceValue": 10.9,
+      "minObserved": 10.9,
+      "maxObserved": 10.9,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 11.0,
+      "part1Delta": -0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-financial-and-operations-management",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Financial and operations management",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "region": [
+          20.0
+        ],
+        "industry": [
+          20.0
+        ]
+      },
+      "referenceValue": 20.0,
+      "minObserved": 20.0,
+      "maxObserved": 20.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 20.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-leadership-and-social-influence",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Leadership and social influence",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          39.2
+        ],
+        "region": [
+          39.2
+        ],
+        "industry": [
+          39.2
+        ],
+        "industry_cluster": [
+          39.2
+        ]
+      },
+      "referenceValue": 39.2,
+      "minObserved": 39.2,
+      "maxObserved": 39.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 39.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-multilingualism",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Multilingualism",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          14.9
+        ]
+      },
+      "referenceValue": 14.9,
+      "minObserved": 14.9,
+      "maxObserved": 14.9,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 15.0,
+      "part1Delta": -0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-operating-equipment-and-machinery",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Operating equipment and machinery",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          11.4
+        ]
+      },
+      "referenceValue": 11.4,
+      "minObserved": 11.4,
+      "maxObserved": 11.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 11.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-programming",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Programming",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          12.9
+        ]
+      },
+      "referenceValue": 12.9,
+      "minObserved": 12.9,
+      "maxObserved": 12.9,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 13.0,
+      "part1Delta": -0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-quality-and-risk-management",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Quality and risk management",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          26.1
+        ],
+        "region": [
+          26.1
+        ],
+        "industry": [
+          26.1
+        ]
+      },
+      "referenceValue": 26.1,
+      "minObserved": 26.1,
+      "maxObserved": 26.1,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 26.0,
+      "part1Delta": 0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-talent-management",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Talent management",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          29.4
+        ],
+        "industry": [
+          29.4
+        ],
+        "industry_cluster": [
+          29.4
+        ]
+      },
+      "referenceValue": 29.4,
+      "minObserved": 29.4,
+      "maxObserved": 29.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 29.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-CORE-technological-literacy-excluding-ai",
+      "metricGroup": "Core Skills Today",
+      "entityOrItemName": "Technological literacy (excluding AI)",
+      "unit": "% core today",
+      "observedValuesByProfileType": {
+        "economy": [
+          32.7
+        ],
+        "region": [
+          32.7
+        ],
+        "industry": [
+          32.7
+        ],
+        "industry_cluster": [
+          32.7
+        ]
+      },
+      "referenceValue": 32.7,
+      "minObserved": 32.7,
+      "maxObserved": 32.7,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 33.0,
+      "part1Delta": -0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.3."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-agility-flexibility-and-resilience",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Agility, flexibility and resilience",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          62.6
+        ],
+        "region": [
+          62.6
+        ],
+        "industry": [
+          62.6
+        ],
+        "industry_cluster": [
+          62.6
+        ]
+      },
+      "referenceValue": 62.6,
+      "minObserved": 62.6,
+      "maxObserved": 62.6,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 63.0,
+      "part1Delta": -0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-ai-automation-and-data-application",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "AI, automation and data application",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          79.8
+        ],
+        "region": [
+          79.8
+        ],
+        "industry": [
+          79.8
+        ],
+        "industry_cluster": [
+          79.8
+        ]
+      },
+      "referenceValue": 79.8,
+      "minObserved": 79.8,
+      "maxObserved": 79.8,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 80.0,
+      "part1Delta": -0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-ai-literacy",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "AI literacy",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          82.1
+        ],
+        "region": [
+          82.1
+        ],
+        "industry": [
+          82.1
+        ],
+        "industry_cluster": [
+          82.1
+        ]
+      },
+      "referenceValue": 82.1,
+      "minObserved": 82.1,
+      "maxObserved": 82.1,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 82.0,
+      "part1Delta": 0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-analytical-and-systems-thinking",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Analytical and systems thinking",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          59.1
+        ],
+        "region": [
+          59.1
+        ],
+        "industry": [
+          59.1
+        ],
+        "industry_cluster": [
+          59.1
+        ]
+      },
+      "referenceValue": 59.1,
+      "minObserved": 59.1,
+      "maxObserved": 59.1,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 59.0,
+      "part1Delta": 0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-autonomous-systems-application-and-design",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Autonomous systems application and design",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          47.5
+        ],
+        "industry": [
+          47.5
+        ]
+      },
+      "referenceValue": 47.5,
+      "minObserved": 47.5,
+      "maxObserved": 47.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 47.0,
+      "part1Delta": 0.5,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-business-ethics-and-governance",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Business ethics and governance",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "industry": [
+          43.2
+        ]
+      },
+      "referenceValue": 43.2,
+      "minObserved": 43.2,
+      "maxObserved": 43.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 43.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-collaboration",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Collaboration",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "region": [
+          50.8
+        ],
+        "industry": [
+          50.8
+        ]
+      },
+      "referenceValue": 50.8,
+      "minObserved": 50.8,
+      "maxObserved": 50.8,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 51.0,
+      "part1Delta": -0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-creative-thinking",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Creative thinking",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          61.9
+        ],
+        "region": [
+          61.9
+        ],
+        "industry": [
+          61.9
+        ],
+        "industry_cluster": [
+          61.9
+        ]
+      },
+      "referenceValue": 61.9,
+      "minObserved": 61.9,
+      "maxObserved": 61.9,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 62.0,
+      "part1Delta": -0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-curiosity-and-lifelong-learning",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Curiosity and lifelong learning",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          57.2
+        ],
+        "region": [
+          57.2
+        ],
+        "industry": [
+          57.2
+        ],
+        "industry_cluster": [
+          57.2
+        ]
+      },
+      "referenceValue": 57.2,
+      "minObserved": 57.2,
+      "maxObserved": 57.2,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 57.0,
+      "part1Delta": 0.2,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-customer-service-and-service-orientation",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Customer service and service orientation",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          47.0
+        ],
+        "industry": [
+          47.0
+        ]
+      },
+      "referenceValue": 47.0,
+      "minObserved": 47.0,
+      "maxObserved": 47.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 47.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-cybersecurity-and-networks",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Cybersecurity and networks",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          68.0
+        ],
+        "region": [
+          68.0
+        ],
+        "industry": [
+          68.0
+        ],
+        "industry_cluster": [
+          68.0
+        ]
+      },
+      "referenceValue": 68.0,
+      "minObserved": 68.0,
+      "maxObserved": 68.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 68.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-leadership-and-social-influence",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Leadership and social influence",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          54.0
+        ],
+        "industry": [
+          54.0
+        ],
+        "industry_cluster": [
+          54.0
+        ]
+      },
+      "referenceValue": 54.0,
+      "minObserved": 54.0,
+      "maxObserved": 54.0,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 54.0,
+      "part1Delta": 0.0,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-mathematical-and-statistical-thinking",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Mathematical and statistical thinking",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          38.9
+        ]
+      },
+      "referenceValue": 38.9,
+      "minObserved": 38.9,
+      "maxObserved": 38.9,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 39.0,
+      "part1Delta": -0.1,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-mentoring-and-teaching",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Mentoring and teaching",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          38.4
+        ]
+      },
+      "referenceValue": 38.4,
+      "minObserved": 38.4,
+      "maxObserved": 38.4,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 38.0,
+      "part1Delta": 0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-quality-and-risk-management",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Quality and risk management",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          46.6
+        ]
+      },
+      "referenceValue": 46.6,
+      "minObserved": 46.6,
+      "maxObserved": 46.6,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 47.0,
+      "part1Delta": -0.4,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-sustainable-resource-management",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Sustainable resource management",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          44.3
+        ],
+        "industry": [
+          44.3
+        ],
+        "industry_cluster": [
+          44.3
+        ]
+      },
+      "referenceValue": 44.3,
+      "minObserved": 44.3,
+      "maxObserved": 44.3,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 44.0,
+      "part1Delta": 0.3,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-talent-management",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Talent management",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "industry": [
+          48.5
+        ]
+      },
+      "referenceValue": 48.5,
+      "minObserved": 48.5,
+      "maxObserved": 48.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 49.0,
+      "part1Delta": -0.5,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    },
+    {
+      "benchmarkKey": "BM-SKILL-RISE-technological-literacy-excluding-ai",
+      "metricGroup": "Skills on the Rise",
+      "entityOrItemName": "Technological literacy (excluding AI)",
+      "unit": "% increasing in use",
+      "observedValuesByProfileType": {
+        "economy": [
+          63.5
+        ],
+        "region": [
+          63.5
+        ],
+        "industry": [
+          63.5
+        ],
+        "industry_cluster": [
+          63.5
+        ]
+      },
+      "referenceValue": 63.5,
+      "minObserved": 63.5,
+      "maxObserved": 63.5,
+      "maxSpread": 0.0,
+      "part1ReferenceValue": 64.0,
+      "part1Delta": -0.5,
+      "consistentWithinTolerance": true,
+      "tolerance": 1.5,
+      "notes": "Global diamond centroid across profiles ranking this skill in Top 5 vs Part I Fig 3.6."
+    }
+  ],
+  "discrepancyLedgerIds": [
+    "VL-005",
+    "VL-017"
+  ]
+}

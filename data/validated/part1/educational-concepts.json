@@ -1,0 +1,186 @@
+{
+  "datasetId": "DS-EDU-CONCEPTS",
+  "datasetVersion": "2027.1.0-part1",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T00:00:00Z",
+  "description": "Structured educational concepts linking Part I findings to the three-level explanation system and interactive stories.",
+  "concepts": [
+    {
+      "id": "CONCEPT-2032-CHURN",
+      "title": "What Happens to 100 Workers and 1.48 Billion Jobs by 2032?",
+      "coreQuestion": "Does massive job churn mean the total number of jobs shrinks?",
+      "level1Eli5": "Out of a huge group of jobs, some old chairs get put away while even more new chairs are added — leaving more seats overall, though many people need to switch seats.",
+      "level2Simplified": "Employers expect 217 million roles created and 128 million displaced across covered formal employment (+89M net, +6.0%), while 64 of 100 workers need training by 2032.",
+      "level3Detailed": "Across 1.48B formal jobs covered by the WEF taxonomy, gross structural churn is 23.3% (Figures 2.1, 3.15). Job creation outpaces displacement overall, yet distributional mismatch leaves ~14 in 100 workers unlikely to be upskilled.",
+      "commonMisconception": "Assuming 128M displaced jobs implies 128M permanent unemployed people, ignoring the offsetting 217M newly created jobs and internal redeployment.",
+      "everydayExample": "A large retail chain replacing 2 checkout lanes with self-checkout while adding 4 online-fulfillment and logistics specialists — net +2 jobs, yet cashiers need retraining.",
+      "methodologicalWarning": "Covers employer expectations across the formal employment benchmark (1.48B roles), excluding informal employment and macroeconomic shocks.",
+      "supportingRecordIds": [
+        "REC-GLOBAL-CREATED-217M",
+        "REC-GLOBAL-DISPLACED-128M",
+        "REC-GLOBAL-NET-89M",
+        "REC-TRAINING-100-NEED-64"
+      ],
+      "sourcePages": [
+        6,
+        22,
+        23,
+        58
+      ],
+      "storyPotential": "Flagship opening scrollytelling story: What happens to a workforce of 100 people?"
+    },
+    {
+      "id": "CONCEPT-AI-JOBS",
+      "title": "Will AI Take Everyone's Job or Reshape Tasks?",
+      "coreQuestion": "What does the evidence show about AI replacing roles versus augmenting humans?",
+      "level1Eli5": "Think of AI less like an empty robot taking your chair and more like an electric bike — most bosses plan to keep riders on the bike so they can go faster, while checking the handlebars.",
+      "level2Simplified": "While 60% of employers expect AI/information processing to drive transformation, most workplace AI models rely on human-in-the-loop task or workflow augmentation rather than full autonomy.",
+      "level3Detailed": "In Table 5.2 and Figure 5.11, task-level augmentation dominates growing/emerging roles (~35–42%), while end-to-end automation remains a minority model; generative AI contributes both 18.65M created and 18.27M displaced roles (nearly balanced net +0.4M in Fig 2.6).",
+      "commonMisconception": "Equating '79% of roles associated with workplace AI deployment' with 79% of workers being fired.",
+      "everydayExample": "A nurse using AI to summarize patient notes in 30 seconds spends more time talking directly to patients rather than leaving the hospital.",
+      "methodologicalWarning": "Realized productivity and headcount outcomes depend on organizational redesign and intangible investment; employee expectations (51% seeing gains) trail employer optimism (71%).",
+      "supportingRecordIds": [
+        "REC-MACRO-ABS-GENAI-CR",
+        "REC-AI-ROLE-DEPLOYMENT-79",
+        "REC-AI-RISK-MISINFO"
+      ],
+      "sourcePages": [
+        19,
+        30,
+        91,
+        95,
+        96
+      ],
+      "storyPotential": "Flagship scrollytelling story: Will AI take everyone's job?"
+    },
+    {
+      "id": "CONCEPT-PCT-VS-ABS",
+      "title": "Why Fast Percentage Growth Doesn't Mean Most New Jobs",
+      "coreQuestion": "Why do tech jobs top percentage charts while farmworkers and retail staff top headcount charts?",
+      "level1Eli5": "If a tiny club with 2 kids adds 1 friend, it grew by 50%! If a huge school with 1,000 kids adds 50 kids, that's only 5% — yet way more new kids arrived at school.",
+      "level2Simplified": "Specialized AI and Big Data roles grow the fastest in % terms, while large frontline jobs (farmworkers, delivery drivers, teachers, care aides) account for the largest numbers of real workers added or displaced.",
+      "level3Detailed": "Contrasting Figure 2.2/2.3 top-15 relative growth vs top-15 absolute million roles (p. 26): massive baseline denominators mean modest positive/negative rates move millions of livelihoods.",
+      "commonMisconception": "Encouraging every student to train only for the #1 fastest-growing percentage title regardless of total hiring volume.",
+      "everydayExample": "Adding 5% more teachers nationwide creates far more classroom openings than doubling the size of a rare robotics engineering team.",
+      "methodologicalWarning": "Absolute job projections combine employer % forecasts with ILO/WEF global role baselines carrying higher sector-mapping uncertainty.",
+      "supportingRecordIds": [
+        "REC-JOB-1-REL",
+        "REC-JOB-ABS-TOP1"
+      ],
+      "sourcePages": [
+        24,
+        26
+      ],
+      "storyPotential": "Interactive visualization contrast: Relative vs Absolute Job Creation."
+    },
+    {
+      "id": "CONCEPT-40-SKILL-DISRUPTION",
+      "title": "Why 40% of Core Job Skills Are Shifting — And What Stays Human",
+      "coreQuestion": "Which skills are changing fastest and why do human strengths keep anchoring tech work?",
+      "level1Eli5": "Even when calculators and AI get super smart, companies still need people who can ask good questions, work well with teammates, and stay calm when surprises pop up.",
+      "level2Simplified": "Employers estimate 40% of workers' core skills will shift by 2032, led by AI/cyber/data alongside analytical thinking, resilience, and leadership — often paired together.",
+      "level3Detailed": "Box 3.3 Coursera data (22.8% learner tech+human co-enrolments vs 14.9% in courses) and Figure 3.5 confirm digital skills amplify rather than replace human-centric capabilities.",
+      "commonMisconception": "Believing technical coding eliminates the need for communication, empathy, and critical judgment.",
+      "everydayExample": "A marketing analyst using AI tools must still interpret why customers felt frustrated and present an honest plan to teammates.",
+      "methodologicalWarning": "Employer 40% disruption reflects expected magnitude of skill shift rather than total obsolescence of older foundations.",
+      "supportingRecordIds": [
+        "REC-SKILL-DISRUPTION-40",
+        "REC-COURSERA-TECH-HUMAN-LEARNERS"
+      ],
+      "sourcePages": [
+        35,
+        37,
+        41,
+        42
+      ],
+      "storyPotential": "Story: Why human skills still anchor an AI workplace."
+    },
+    {
+      "id": "CONCEPT-TRAINING-GAP",
+      "title": "Why Workers Most Exposed to AI Get Fewer Training Offers",
+      "coreQuestion": "Where are training investments flowing and why is the ROI wait a barrier?",
+      "level1Eli5": "Oddly, jobs that use a lot of computers and face the biggest AI changes almost never mention on-the-job training in job ads, unlike security or hands-on jobs.",
+      "level2Simplified": "Employers expect 64% of workers to need training and 54% expect ROI to take 6+ months, yet Indeed US postings show AI-exposed roles advertise training in only 3.9% of listings vs 10.1% for low-exposure roles.",
+      "level3Detailed": "Combines Figure 3.15 (64/31/19/14 per 100 workers), Figure 3.17 (ROI timeframes), Figure 3.2 (adaptability regression), and Box 3.5 / Figure B3.4 (US Indeed job-posting gaps).",
+      "commonMisconception": "Assuming employers automatically fund proactive training wherever AI exposure is highest.",
+      "everydayExample": "Software job ads typically expect candidates to arrive already trained in new tools, whereas security firms advertise paid onboarding academies.",
+      "methodologicalWarning": "Indeed data measures explicit US job-posting advertisements (2018–2026) and excludes retail/sales, reflecting external hiring offers rather than internal corporate L&D.",
+      "supportingRecordIds": [
+        "REC-TRAINING-100-NEED-64",
+        "REC-PARTNER-INDEED-B3-5-us_postings_training_high_ai_exposure_pct"
+      ],
+      "sourcePages": [
+        36,
+        58,
+        59,
+        60,
+        61
+      ],
+      "storyPotential": "Story: Why employers struggle to fill skill gaps."
+    },
+    {
+      "id": "CONCEPT-PATHWAYS",
+      "title": "How Workers Move From Declining Jobs to Growing Roles",
+      "coreQuestion": "Why do some shrinking occupations have clear transition bridges while others hit dead ends?",
+      "level1Eli5": "Jumping from an office clerk job to a project planner is like stepping across stones across a small stream; jumping from a mail carrier to a software builder is across a wide river.",
+      "level2Simplified": "Skill overlap determines whether displaced workers can pivot easily: roles like business specialists have clear close hops, while clerical roles like postal clerks and cashiers have 0 close fast-growing pathways.",
+      "level3Detailed": "Chapter 4 (pp. 65–76) maps O*NET importance overlap across 119 roles/29 skills; Bridging skills (e.g., Leadership, Communication, Analytical thinking) narrow 2032 gaps while physical/technical gaps can diverge.",
+      "commonMisconception": "Assuming any displaced worker can trivially pivot into tech with a brief online course.",
+      "everydayExample": "A bank teller transitioning to customer success or financial advisory leverages existing empathy and communication skills far more easily than moving into electrical engineering.",
+      "methodologicalWarning": "O*NET excludes 5 AI/sustainability skills and models binary >=3 importance thresholds rather than empirical wage/hiring transition probabilities (Annex p. 112).",
+      "supportingRecordIds": [
+        "REC-TRANS-CONVERGING",
+        "REC-TRANS-BRIDGE-LEADERSHIP"
+      ],
+      "sourcePages": [
+        69,
+        72,
+        75,
+        76,
+        112
+      ],
+      "storyPotential": "Story: Navigating the bridge from declining to growing jobs."
+    },
+    {
+      "id": "CONCEPT-EARLY-CAREER-EXPOSURE",
+      "title": "AI & the Early-Career Pipeline Squeeze",
+      "coreQuestion": "How is AI changing the first rung of the career ladder for students and graduates?",
+      "level1Eli5": "Entry-level jobs used to give new graduates practice on small chores; now AI does many small chores, so young workers have to learn both how to use AI and how to check it.",
+      "level2Simplified": "Over 1 in 3 young workers work in roles with medium-to-high AI exposure, while US graduate résumés signalling AI skills jumped from 5% in 2022 to 14% in 2026 (Box 5.4).",
+      "level3Detailed": "Combines Figure 5.7 (early-career talent cited #1 strategic pool), Box 5.4 Handshake cohorts (Build 11%, Use 5%, Automate 4%), and Figure 5.14 skill-erosion risks.",
+      "commonMisconception": "Concluding that early-career hiring disappears completely rather than shifting from routine execution toward AI-assisted build/check workflows.",
+      "everydayExample": "A junior financial analyst spends less time formatting spreadsheets manually and more time auditing AI-extracted financial tables for errors.",
+      "methodologicalWarning": "Handshake data reflects US graduating senior self-reported résumé text rather than verified proficiency.",
+      "supportingRecordIds": [
+        "REC-PARTNER-HANDSHAKE-B5-4-handshake_any_ai_capability_2026_pct",
+        "REC-STRAT-POOL-EARLY"
+      ],
+      "sourcePages": [
+        88,
+        94,
+        99
+      ],
+      "storyPotential": "Story: Starting a career in the age of AI."
+    },
+    {
+      "id": "CONCEPT-EMPLOYER-EMPLOYEE-GAP",
+      "title": "What Bosses Expect vs What Workers Want and Believe",
+      "coreQuestion": "Where do corporate leaders and everyday employees see the future differently?",
+      "level1Eli5": "Workers put higher pay and fair hours near the very top of their wish list, while bosses put training and career ladders first — and bosses are more convinced AI will speed everything up.",
+      "level2Simplified": "ADP's 39,049-worker survey contrasts directly with WEF C-suite priorities: wages rank 1st for workers (4th for employers), while 71% of employer roles vs 51% of workers expect AI productivity gains.",
+      "level3Detailed": "Boxes 5.2 and 5.3 highlight systematic divergence across 37–55 economies, including a ~50pp productivity optimism gap in Japan, Germany, France, Canada, and the Netherlands.",
+      "commonMisconception": "Treating C-suite workforce expectations as shared employee consensus.",
+      "everydayExample": "Rolling out AI workflow tools without addressing worker workload strain (Workhuman Box 5.1) or fair compensation can stall adoption.",
+      "methodologicalWarning": "ADP Global Workforce Survey measures employee priorities for job retention; WEF measures employer talent-availability strategies.",
+      "supportingRecordIds": [
+        "REC-PARTNER-ADP-B5-3-employers-increase-by-gt-10pct",
+        "REC-PARTNER-ADP-B5-2-offering-higher-wages-employee"
+      ],
+      "sourcePages": [
+        87,
+        92
+      ],
+      "storyPotential": "Comparison story: Two sides of the workplace."
+    }
+  ]
+}

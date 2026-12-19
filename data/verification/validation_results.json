@@ -1,0 +1,52 @@
+{
+  "generatedAt": "2026-12-13T20:23:01Z",
+  "gatesExecuted": [
+    "Gate 1 (Zod schema)",
+    "Gate 2 (Mathematical consistency)",
+    "Gate 3 (Prose & headline cross-check)",
+    "Gate 4 (Targeted visual inspection)"
+  ],
+  "checks": [
+    {
+      "id": "CHK-DUPLICATE-RECORD-IDS",
+      "passed": true,
+      "actual": 0,
+      "details": []
+    },
+    {
+      "id": "CHK-GLOBAL-BALANCE",
+      "passed": true,
+      "actual": "217.0 - 128.0 = 89.0"
+    },
+    {
+      "id": "CHK-OCCUPATIONS-COUNT",
+      "passed": true,
+      "actual": 158
+    },
+    {
+      "id": "CHK-OCCUPATIONS-NET-RESIDUAL",
+      "passed": true,
+      "maxResidualPp": 0.2
+    },
+    {
+      "id": "CHK-SKILLS-COUNT",
+      "passed": true,
+      "actual": 34
+    },
+    {
+      "id": "CHK-SKILLS-STACKED-SUM",
+      "passed": true,
+      "maxErrorPp": 1.0
+    },
+    {
+      "id": "CHK-SKILLS-NET-RECONCILE",
+      "passed": true,
+      "maxErrorPp": 1.0
+    },
+    {
+      "id": "CHK-HEATMAPS-DIMS",
+      "passed": true,
+      "actualCells": 2856
+    }
+  ]
+}

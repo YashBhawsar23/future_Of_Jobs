@@ -1,0 +1,763 @@
+{
+  "datasetId": "DS-GLOSSARY",
+  "datasetVersion": "2027.1.0-part1",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T00:00:00Z",
+  "description": "Multilevel educational glossary (ELI5, Simplified, Detailed) covering all required FutureWork 2032 and WEF 2027 report terminology.",
+  "terms": [
+    {
+      "id": "labour-market",
+      "term": "Labour Market",
+      "category": "Economics & Employment",
+      "level1Eli5": "The place where people looking for jobs and companies looking for workers find each other.",
+      "level2Simplified": "The supply of people ready to work and the demand from employers hiring across all jobs and industries.",
+      "level3Detailed": "The systemic interaction between labour supply (working-age participants seeking employment) and labour demand (paid roles offered by formal and informal employers), determining wages, unemployment, and occupational composition.",
+      "sourcePages": [
+        12,
+        22
+      ],
+      "relatedTermIds": [
+        "structural-job-displacement",
+        "job-churn"
+      ]
+    },
+    {
+      "id": "structural-job-displacement",
+      "term": "Structural Job Displacement",
+      "category": "Employment Projections",
+      "level1Eli5": "When certain jobs fade away over several years because tools, technology, or customer habits permanently change.",
+      "level2Simplified": "Roles that shrink or disappear not from temporary recessions, but because automation, trade shifts, or business models reorganize work.",
+      "level3Detailed": "Employer-expected contraction in headcount for specific occupational categories due to long-term macrotrend shifts (2027–2032), distinct from cyclical layoffs.",
+      "sourcePages": [
+        22,
+        109
+      ],
+      "relatedTermIds": [
+        "job-churn",
+        "net-employment-growth"
+      ]
+    },
+    {
+      "id": "job-churn",
+      "term": "Structural Labour-Market Churn",
+      "category": "Employment Projections",
+      "level1Eli5": "All the job openings created plus all the jobs disappearing added together to show how much musical chairs is happening in the job market.",
+      "level2Simplified": "A measure of total job turnover — combining newly created jobs and displaced jobs divided by today's workforce (projected at 23.3% across covered roles).",
+      "level3Detailed": "Calculated as (projected job creation + projected job displacement) / baseline covered formal workforce (217M + 128M = 345M across 1.48B roles, or 23.3%), measuring gross occupational turbulence rather than net job gain.",
+      "sourcePages": [
+        22,
+        110
+      ],
+      "relatedTermIds": [
+        "structural-job-displacement",
+        "net-employment-growth"
+      ]
+    },
+    {
+      "id": "net-employment-growth",
+      "term": "Net Employment Growth",
+      "category": "Employment Projections",
+      "level1Eli5": "The leftover score when you add all the new jobs created and subtract the jobs lost.",
+      "level2Simplified": "The overall balance between newly created jobs (217M) and displaced jobs (128M), resulting in +89 million net new roles (+6.0%) globally by 2032.",
+      "level3Detailed": "Weighted employer expectation of total role expansion minus contraction across growing, declining, and stable roles (imputed at 0%), benchmarked to 1.48 billion formal employees.",
+      "sourcePages": [
+        22,
+        24,
+        110
+      ],
+      "relatedTermIds": [
+        "job-churn",
+        "structural-job-displacement"
+      ]
+    },
+    {
+      "id": "relative-vs-absolute-job-change",
+      "term": "Relative Growth vs Absolute Job Creation",
+      "category": "Methodology & Data Literacy",
+      "level1Eli5": "Growing fast in percentage is like doubling a tiny lemonade stand (1 to 2 cups), while huge absolute growth is adding a million cashiers across thousands of busy stores.",
+      "level2Simplified": "A niche tech job can jump +55% in rate yet add far fewer workers than a giant occupation like frontline retail or farmworkers growing just +6%.",
+      "level3Detailed": "Relative % change reflects proportional expansion relative to a role's baseline size, whereas absolute millions scale percentage change by baseline employment share (Figure 2.2 vs Figure 2.3).",
+      "sourcePages": [
+        24,
+        26
+      ],
+      "relatedTermIds": [
+        "net-employment-growth"
+      ]
+    },
+    {
+      "id": "skill-disruption",
+      "term": "Core Skill Disruption",
+      "category": "Skills Transformation",
+      "level1Eli5": "How big a piece of the things you need to know at work will be brand new five years from now.",
+      "level2Simplified": "The percentage of a typical worker's everyday core job skills expected to change by 2032 — estimated at 40% globally.",
+      "level3Detailed": "Derived as 100 minus the employer-estimated share of current core workforce skills expected to remain unchanged over 2027–2032 (mean 40% in 2026 survey; compares with historical benchmarks back to 2016 in Figure 3.1).",
+      "sourcePages": [
+        6,
+        35,
+        116
+      ],
+      "relatedTermIds": [
+        "upskilling",
+        "reskilling"
+      ]
+    },
+    {
+      "id": "upskilling",
+      "term": "Upskilling",
+      "category": "Workforce Strategies",
+      "level1Eli5": "Learning new tricks to get even better at the job you already have.",
+      "level2Simplified": "Training existing workers (31 out of every 100 workers globally) so they can handle updated tools and tasks inside their current role.",
+      "level3Detailed": "Employer-sponsored learning targeted at equipping incumbent workers in their existing post; distinct from cross-role redeployment in WEF's 100-worker training allocation.",
+      "sourcePages": [
+        7,
+        58,
+        116
+      ],
+      "relatedTermIds": [
+        "reskilling",
+        "skill-disruption"
+      ]
+    },
+    {
+      "id": "reskilling",
+      "term": "Reskilling and Redeployment",
+      "category": "Workforce Strategies",
+      "level1Eli5": "Learning a whole new set of skills so you can move into a completely different kind of job.",
+      "level2Simplified": "Retraining workers (19 out of every 100 globally) whose current tasks are shrinking so they can transition into growing roles inside or outside the company.",
+      "level3Detailed": "Substantial occupational retraining enabling mobility from declining/at-risk roles into distinct growing roles, quantified separately in Figure 3.15 from in-role upskilling.",
+      "sourcePages": [
+        7,
+        58,
+        116
+      ],
+      "relatedTermIds": [
+        "upskilling",
+        "career-transition"
+      ]
+    },
+    {
+      "id": "generative-ai",
+      "term": "Generative AI",
+      "category": "AI & Technology",
+      "level1Eli5": "Smart software that can write stories, make pictures, or draft code when you ask it in everyday words.",
+      "level2Simplified": "AI models trained on vast text, code, and media that generate new drafts, summaries, designs, or answers in response to prompts.",
+      "level3Detailed": "Foundation models and LLMs driving organizational transformation (identified alongside information processing technologies among top macrotrend drivers by 60%+ employers in Chapter 1/5).",
+      "sourcePages": [
+        19,
+        91
+      ],
+      "relatedTermIds": [
+        "agentic-ai",
+        "augmentation"
+      ]
+    },
+    {
+      "id": "agentic-ai",
+      "term": "Agentic AI",
+      "category": "AI & Technology",
+      "level1Eli5": "AI helpers that don't just answer one question — they plan a checklist of steps and run tools to finish a task while people check in.",
+      "level2Simplified": "Systems built from AI models that can chain multi-step actions, trigger workflows, and coordinate sub-tasks under human oversight.",
+      "level3Detailed": "Multi-step autonomous software agents referenced in Table 5.1 ('Orchestrating AI' and 'Building AI') and Table 5.2 ('Workflow-level augmentation' and 'End-to-end automation via networks of agents').",
+      "sourcePages": [
+        93,
+        95
+      ],
+      "relatedTermIds": [
+        "generative-ai",
+        "end-to-end-automation"
+      ]
+    },
+    {
+      "id": "automation",
+      "term": "Automation",
+      "category": "AI & Technology",
+      "level1Eli5": "Letting a machine or computer do a repeated job automatically without a person pushing every button.",
+      "level2Simplified": "Replacing specific manual or cognitive tasks with machines or software systems, reducing direct human effort needed for routine steps.",
+      "level3Detailed": "Execution of standardized processes by software algorithms, robotics, or autonomous agents; ranges from bounded task replacement to end-to-end workflow automation.",
+      "sourcePages": [
+        22,
+        95
+      ],
+      "relatedTermIds": [
+        "augmentation",
+        "end-to-end-automation"
+      ]
+    },
+    {
+      "id": "augmentation",
+      "term": "Augmentation",
+      "category": "AI & Technology",
+      "level1Eli5": "Giving a worker an AI power-tool so the person stays in charge and does the job faster and smarter.",
+      "level2Simplified": "Pairing humans with AI tools for specific tasks or semi-autonomous workflows while keeping people responsible for judgment, relationships, and quality.",
+      "level3Detailed": "Operational models 1 and 2 in Table 5.2 ('Task-level augmentation' and 'Workflow-level augmentation'), contrasting with full end-to-end automation.",
+      "sourcePages": [
+        95,
+        96
+      ],
+      "relatedTermIds": [
+        "automation",
+        "human-in-the-loop"
+      ]
+    },
+    {
+      "id": "human-oversight",
+      "term": "Human Oversight & Assuring AI",
+      "category": "AI Governance",
+      "level1Eli5": "Having a grown-up or expert double-check what the AI wrote or did before trusting it with real people.",
+      "level2Simplified": "Work focused on checking AI accuracy, spotting hallucinations or bias, and approving final decisions before use.",
+      "level3Detailed": "Key emerging task cluster ('Assuring AI', cited in 28% of responses in Table 5.1) alongside workflow governance required to manage AI risks like misinformation, deskilling, and accountability.",
+      "sourcePages": [
+        93,
+        95,
+        99
+      ],
+      "relatedTermIds": [
+        "augmentation",
+        "skill-erosion"
+      ]
+    },
+    {
+      "id": "skill-erosion",
+      "term": "Skill Erosion (Deskilling Risk)",
+      "category": "AI Risks",
+      "level1Eli5": "Forgetting how to do math by hand or solve hard puzzles because you always let AI do every step for you.",
+      "level2Simplified": "The risk that relying too heavily on AI weakens workers' core judgment and foundational mastery over time.",
+      "level3Detailed": "Highlighted in Figure 5.14 among major employer risks of workplace AI deployment, particularly for entry-level cohorts whose foundational learning tasks are compressed by AI tools.",
+      "sourcePages": [
+        99,
+        100
+      ],
+      "relatedTermIds": [
+        "human-oversight",
+        "upskilling"
+      ]
+    },
+    {
+      "id": "task-level-augmentation",
+      "term": "Task-Level Augmentation",
+      "category": "AI Deployment Models",
+      "level1Eli5": "Using AI like a calculator or spellchecker on single small chores inside the same regular job.",
+      "level2Simplified": "Deploying AI as an assistive tool for discrete tasks while leaving the wider team structure and workflow unchanged.",
+      "level3Detailed": "Model 1 in Table 5.2; highest expected deployment share across growing roles (~42%) and emerging roles (~35%) in Figure 5.11.",
+      "sourcePages": [
+        95,
+        96
+      ],
+      "relatedTermIds": [
+        "augmentation",
+        "workflow-level-augmentation"
+      ]
+    },
+    {
+      "id": "workflow-level-augmentation",
+      "term": "Workflow-Level Augmentation",
+      "category": "AI Deployment Models",
+      "level1Eli5": "Linking several smart steps together so AI runs the routine relay race while a person steers at key handoffs.",
+      "level2Simplified": "Embedding semi-autonomous AI workflows across broader team processes while keeping human supervision in place.",
+      "level3Detailed": "Model 2 in Table 5.2; represents the transitional operational layer between isolated copilots and end-to-end automated systems.",
+      "sourcePages": [
+        95,
+        96
+      ],
+      "relatedTermIds": [
+        "task-level-augmentation",
+        "end-to-end-automation"
+      ]
+    },
+    {
+      "id": "end-to-end-automation",
+      "term": "End-to-End Automation",
+      "category": "AI Deployment Models",
+      "level1Eli5": "A whole chain of work running from start to finish by machines and agents, with people either designing it or stepping in only when something breaks.",
+      "level2Simplified": "Deploying robotics or agent networks to execute complete workflows autonomously, either with regular human oversight (Model 3) or exception-only handling (Model 4).",
+      "level3Detailed": "Combined Models 3 and 4 in Table 5.2; employers report lower overall shares (roughly 14–16% combined across declining roles) than augmentation models.",
+      "sourcePages": [
+        95,
+        96
+      ],
+      "relatedTermIds": [
+        "agentic-ai",
+        "human-oversight"
+      ]
+    },
+    {
+      "id": "ai-deployment-depth-score",
+      "term": "AI Deployment Depth Score",
+      "category": "AI Deployment Models",
+      "level1Eli5": "A 0-to-4 ruler measuring how lightly or deeply AI is baked into a job's daily work.",
+      "level2Simplified": "A weighted average from 0 (no AI) to 4 (full autonomous systems) comparing how deeply employers expect AI to run in different occupations.",
+      "level3Detailed": "Derived index across Table 5.2 categories (scored 1–4 in Figure 5.12 on p. 97 across the 2.0–4.0 axis range, e.g., ~2.07 in Heavy Truck Drivers to ~3.48 in Software Testers).",
+      "sourcePages": [
+        97
+      ],
+      "relatedTermIds": [
+        "task-level-augmentation",
+        "end-to-end-automation"
+      ]
+    },
+    {
+      "id": "geoeconomics",
+      "term": "Geopolitics & Geoeconomics",
+      "category": "Macrotrends",
+      "level1Eli5": "When countries argue over trade rules, borders, or tariffs, it changes where companies build factories and hire workers.",
+      "level2Simplified": "Global tensions, trade barriers, sanctions, and regional supply-chain shifts shaping business costs and hiring.",
+      "level3Detailed": "Second major macrotrend family in Chapter 1 (including geoeconomic fragmentation, trade restrictions, and geopolitical tensions affecting business resilience).",
+      "sourcePages": [
+        13,
+        18,
+        29
+      ],
+      "relatedTermIds": [
+        "macrotrend-family"
+      ]
+    },
+    {
+      "id": "demographic-change",
+      "term": "Demographic Change & Labour Supply",
+      "category": "Macrotrends",
+      "level1Eli5": "In some countries there are more grandparents retiring than young people starting work; in other countries lots of young workers are entering work.",
+      "level2Simplified": "Shifts in working-age populations—aging workforces in high-income economies versus rapid youth cohorts in emerging regions.",
+      "level3Detailed": "Chapter 1 macrotrend family capturing aging/declining vs expanding working-age cohorts and persistent youth unemployment barriers.",
+      "sourcePages": [
+        14,
+        18
+      ],
+      "relatedTermIds": [
+        "labour-market"
+      ]
+    },
+    {
+      "id": "digital-infrastructure",
+      "term": "Digital Access & Connectivity",
+      "category": "Macrotrends & Technology",
+      "level1Eli5": "Fast internet, cloud computers, and mobile tools that let workers everywhere plug into modern jobs.",
+      "level2Simplified": "Broadening internet bandwidth and affordable cloud computing enabling remote work, digital platforms, and e-commerce.",
+      "level3Detailed": "Top transformation trend (61% in Fig 1.2) and second-largest absolute job-creation driver (12.9M created vs 8.0M displaced = +4.9M net in Fig 2.6).",
+      "sourcePages": [
+        18,
+        29
+      ],
+      "relatedTermIds": [
+        "generative-ai"
+      ]
+    },
+    {
+      "id": "climate-transition",
+      "term": "Climate Change Mitigation & Adaptation",
+      "category": "Macrotrends & Energy",
+      "level1Eli5": "Building solar panels, cleaner buses, and stronger flood walls to protect the planet and power our cities.",
+      "level2Simplified": "Investments in renewable energy, decarbonization, and climate-resilient infrastructure reshaping utilities, construction, and manufacturing.",
+      "level3Detailed": "Two climate trends ranking in the top business transformation drivers and creating net positive jobs (Fig 2.5/2.6) and clean-energy skill demand.",
+      "sourcePages": [
+        17,
+        18,
+        29
+      ],
+      "relatedTermIds": [
+        "energy-and-resource-transition-skills"
+      ]
+    },
+    {
+      "id": "new-economy-skills-framework",
+      "term": "New Economy Skills Framework",
+      "category": "Skills Taxonomy",
+      "level1Eli5": "Sorting all job skills into five big buckets: Tech & AI, People skills, Hands-on Building, Green/Energy skills, and Business skills.",
+      "level2Simplified": "The WEF's five-group structure organizing 34 global skills so workers, educators, and employers speak the same language.",
+      "level3Detailed": "Taxonomy detailed in Box 3.1 (p. 34) mapping Global Skills Taxonomy skills into AI/Data/Digital, Human-centric, Maker, Energy/Resource Transition, and Business/Management.",
+      "sourcePages": [
+        34
+      ],
+      "relatedTermIds": [
+        "human-centric-skills",
+        "maker-skills"
+      ]
+    },
+    {
+      "id": "human-centric-skills",
+      "term": "Human-Centric Skills",
+      "category": "Skills Taxonomy",
+      "level1Eli5": "Skills that come from being a thoughtful person — like listening, teamwork, staying calm, and coming up with new ideas.",
+      "level2Simplified": "Interpersonal, cognitive, and adaptive strengths (such as analytical thinking, resilience, communication, and empathy) that complement technology.",
+      "level3Detailed": "Largest group of core today and rising skills in Chapter 3, frequently co-selected alongside AI/digital capabilities (Fig 3.5 & Box 3.3).",
+      "sourcePages": [
+        34,
+        41,
+        45
+      ],
+      "relatedTermIds": [
+        "new-economy-skills-framework",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "maker-skills",
+      "term": "Maker Skills",
+      "category": "Skills Taxonomy",
+      "level1Eli5": "Hands-on skills for building bridges, fixing machines, wiring electronics, and moving real things safely.",
+      "level2Simplified": "Physical, technical-craft, and equipment-handling abilities essential in construction, manufacturing, aerospace, and field operations.",
+      "level3Detailed": "Category capturing constructing/installing, operating machinery, and material processing — specialized high concentration in specific physical industries (Fig 3.4).",
+      "sourcePages": [
+        34,
+        38
+      ],
+      "relatedTermIds": [
+        "new-economy-skills-framework"
+      ]
+    },
+    {
+      "id": "energy-and-resource-transition-skills",
+      "term": "Energy & Resource Transition Skills",
+      "category": "Skills Taxonomy",
+      "level1Eli5": "Knowing how to run clean power grids, save water, and reuse materials without wasting nature.",
+      "level2Simplified": "Technical and stewardship capabilities for renewable utilities, resource conservation, and environmental compliance.",
+      "level3Detailed": "Specialized taxonomy bucket peaking in Electricity (35%), Water & Waste, and Energy Technology industries.",
+      "sourcePages": [
+        34,
+        38
+      ],
+      "relatedTermIds": [
+        "climate-transition"
+      ]
+    },
+    {
+      "id": "industry-skill-archetypes",
+      "term": "Six Industry Skill Archetypes",
+      "category": "Skills Profiles",
+      "level1Eli5": "Six team styles showing whether an industry is racing mainly toward tech tools, people skills, green energy, hands-on making, business planning, or a mix of everything.",
+      "level2Simplified": "Grouping all 28 industries into six distinct skill-evolution patterns based on which skills employers expect to grow most.",
+      "level3Detailed": "Classification in Figure 3.9 (pp. 47–48): Digital Accelerators (6 industries), Human Accelerators (4), Energy & Resource Accelerators (5), Business Accelerators (4), Production Accelerators (3), and Mixed (6).",
+      "sourcePages": [
+        47,
+        48
+      ],
+      "relatedTermIds": [
+        "new-economy-skills-framework"
+      ]
+    },
+    {
+      "id": "workforce-adaptability-index",
+      "term": "Expected Workforce Adaptability Index",
+      "category": "Methodology & Skills",
+      "level1Eli5": "A score comparing how many workers a company expects to train versus how many might get left behind.",
+      "level2Simplified": "A -100 to +100 index taking the workforce share expected to train (upskill or redeploy) minus the share unlikely to be upskilled.",
+      "level3Detailed": "Standardized OLS predictor in Figure 3.2 (p. 111); higher expected adaptability significantly correlates with lower expected core skill disruption.",
+      "sourcePages": [
+        36,
+        111
+      ],
+      "relatedTermIds": [
+        "upskilling",
+        "reskilling"
+      ]
+    },
+    {
+      "id": "training-roi-timeframe",
+      "term": "Training Return on Investment (ROI) Timeframe",
+      "category": "Workforce Strategies",
+      "level1Eli5": "How long a boss expects to wait before spending money on worker classes pays off in better work.",
+      "level2Simplified": "Employer estimates of when gains in productivity, mobility, and retention outweigh training costs — 54% expect at least 6 months.",
+      "level3Detailed": "Distribution captured in Figure 3.17 (3% <1mo, 11% 1–3mo, 19% 3–6mo, 34% 6–12mo, 20% >1yr, 13% hard to assess).",
+      "sourcePages": [
+        60,
+        61
+      ],
+      "relatedTermIds": [
+        "upskilling",
+        "reskilling"
+      ]
+    },
+    {
+      "id": "onet-importance-rating",
+      "term": "O*NET Importance Rating & Exclusion",
+      "category": "Career Transitions",
+      "level1Eli5": "A 1-to-5 checklist telling us which skills a job really needs — except brand-new AI skills aren't on all the old checklists yet.",
+      "level2Simplified": "Standardized US occupational skill ratings mapped onto WEF roles; skills rated >=3 count as 'important', while 5 AI/sustainability skills lack full O*NET ratings.",
+      "level3Detailed": "Methodological backbone for Chapter 4 (pp. 112–113): after excluding 5 non-O*NET skills and roles with <3 skills, 29 skills across 119 roles power pathway comparisons.",
+      "sourcePages": [
+        65,
+        112
+      ],
+      "relatedTermIds": [
+        "clear-pathways",
+        "skill-gap"
+      ]
+    },
+    {
+      "id": "clear-stretch-limited-pathways",
+      "term": "Clear, Stretch & Limited Transition Pathways",
+      "category": "Career Transitions",
+      "level1Eli5": "Three road signs for shrinking jobs: 'Clear' means an open bridge nearby, 'Stretch' means a longer detour, and 'Limited' means very few easy hops.",
+      "level2Simplified": "Classification of declining roles by how many closely skill-matched growing destination roles exist in the WEF dataset.",
+      "level3Detailed": "Formal tier rules (p. 112): Clear (>=1 close/very close fast-growing pathway), Stretch (0 close fast-growing, >=3 pathways into growing roles), Limited (<=2 growing pathways).",
+      "sourcePages": [
+        69,
+        72,
+        112
+      ],
+      "relatedTermIds": [
+        "onet-importance-rating",
+        "converging-pathway"
+      ]
+    },
+    {
+      "id": "converging-vs-diverging-pathways",
+      "term": "Converging vs Diverging Pathways",
+      "category": "Career Transitions",
+      "level1Eli5": "Whether two jobs are growing more alike over the next five years (easier jump) or growing farther apart (harder jump).",
+      "level2Simplified": "Comparing skill overlap today (2027) vs 2032 expectations: converging pathways lose skill gaps, while diverging pathways gain new skill gaps.",
+      "level3Detailed": "Dynamic 2032 projection shifting converging pathways one tier closer and diverging pathways one tier further away in Figure 4.9 counts (pp. 75, 112).",
+      "sourcePages": [
+        75,
+        112
+      ],
+      "relatedTermIds": [
+        "clear-stretch-limited-pathways",
+        "bridging-skills"
+      ]
+    },
+    {
+      "id": "bridging-unlocking-essential-skills",
+      "term": "Bridging, Unlocking & Essential Skills",
+      "category": "Career Transitions",
+      "level1Eli5": "Bridging skills close the gap between two jobs, unlocking skills are the missing keys you still need, and essential skills are must-haves almost everywhere.",
+      "level2Simplified": "Three roles skills play in transitions out of declining occupations: narrowing gaps (bridging), persistently blocking moves (unlocking), or rising >80% everywhere (essential).",
+      "level3Detailed": "Rule-based Chapter 4.4 taxonomy (p. 113): top 4 net gap-narrowing (Bridging), top 6 still-missing in 2032 (Unlocking), and >=80% net expansion across both growing & declining roles (Essential).",
+      "sourcePages": [
+        76,
+        113
+      ],
+      "relatedTermIds": [
+        "converging-vs-diverging-pathways"
+      ]
+    },
+    {
+      "id": "cross-industry-reallocation",
+      "term": "Cross-Industry Worker Openness",
+      "category": "Career Transitions",
+      "level1Eli5": "How welcoming an industry is when hiring workers switching over from completely different industries.",
+      "level2Simplified": "The percentage of new hires into a sector coming from workers previously employed in a different industry (e.g., 28.8% in manufacturing vs 14.7% in education).",
+      "level3Detailed": "LinkedIn Reallocation Radar metric in Figure B4.1 tracking 2025 inflows across four benchmark economies (US, UK, India, Brazil).",
+      "sourcePages": [
+        73,
+        74
+      ],
+      "relatedTermIds": [
+        "reskilling"
+      ]
+    },
+    {
+      "id": "human-capital-constraints",
+      "term": "Human Capital Constraints",
+      "category": "Workforce Strategies",
+      "level1Eli5": "Not having enough people with the right skills to keep a business running and changing cleanly.",
+      "level2Simplified": "Talent shortages, skill mismatches, and training bottlenecks cited by >95% of surveyed employers across every industry as a barrier to transformation.",
+      "level3Detailed": "Rated 23% 'very high' and 49% 'high' barrier importance in Figure 5.2, making workforce readiness the primary execution bottleneck.",
+      "sourcePages": [
+        81,
+        82
+      ],
+      "relatedTermIds": [
+        "workforce-strategy"
+      ]
+    },
+    {
+      "id": "work-design-strain",
+      "term": "Work-Design Strain Language",
+      "category": "Workforce Strategies",
+      "level1Eli5": "Messages from coworkers mentioning burnout, heavy workloads, or confusing job setups.",
+      "level2Simplified": "An indicator from Workhuman recognition messages measuring how often employees reference workload strain or role design friction (higher in small firms and non-managers).",
+      "level3Detailed": "Empirical workplace strain signal from Box 5.1 paired against employer headcount expansion expectations in Figure B5.1.",
+      "sourcePages": [
+        80,
+        81
+      ],
+      "relatedTermIds": [
+        "human-capital-constraints"
+      ]
+    },
+    {
+      "id": "workforce-strategy-taxonomy",
+      "term": "Expansion, Contraction & Redeployment Strategies",
+      "category": "Workforce Strategies",
+      "level1Eli5": "The three big moves companies plan: grow teams, retrain current staff for new spots, or shrink areas where work is fading.",
+      "level2Simplified": "Grouping employer talent plans into hiring/expansion, internal redeployment/training, and workforce contraction.",
+      "level3Detailed": "Three-category classification used across Chapter 5 (Fig 5.3) and Part II country/industry profiles (p. 117).",
+      "sourcePages": [
+        83,
+        117
+      ],
+      "relatedTermIds": [
+        "reskilling",
+        "upskilling"
+      ]
+    },
+    {
+      "id": "skills-based-hiring",
+      "term": "Skills-Based Assessment & Hiring",
+      "category": "Workforce Strategies",
+      "level1Eli5": "Picking people for what they can actually do instead of just counting paper diplomas.",
+      "level2Simplified": "Evaluating job candidates using work samples, technical tests, simulations, and validated skills rather than relying only on formal degrees.",
+      "level3Detailed": "Covered in Figure 5.8 alongside AI-assisted screening and psychometric testing as alternatives to traditional credential filters.",
+      "sourcePages": [
+        89
+      ],
+      "relatedTermIds": [
+        "workforce-strategy-taxonomy"
+      ]
+    },
+    {
+      "id": "talent-location-factors",
+      "term": "Talent Location Decisions",
+      "category": "Geography & Talent",
+      "level1Eli5": "Why a company opens a new office in one city instead of another — good local skills, fair pay, stable laws, and fast internet.",
+      "level2Simplified": "The local talent, cost, regulatory, and infrastructure qualities determining where global firms base teams.",
+      "level3Detailed": "Explored in Figures 5.4 and 5.5 across 6 location factors interacting with 23 macrotrends.",
+      "sourcePages": [
+        84,
+        85
+      ],
+      "relatedTermIds": [
+        "geoeconomics"
+      ]
+    },
+    {
+      "id": "strategic-talent-pools",
+      "term": "Strategic Talent Pools",
+      "category": "Workforce Strategies",
+      "level1Eli5": "Groups of workers that companies try extra hard to find and keep, like young graduates, experienced veterans, or international talent.",
+      "level2Simplified": "Targeted labour segments—including early-career talent, career-switchers, underrepresented groups, and older workers—prioritized to fill gaps.",
+      "level3Detailed": "Ranked in Figure 5.7 alongside Box 5.4 early-career Handshake signals highlighting how AI impacts entry-level pipelines.",
+      "sourcePages": [
+        88
+      ],
+      "relatedTermIds": [
+        "reskilling",
+        "human-capital-constraints"
+      ]
+    },
+    {
+      "id": "employer-vs-employee-expectations-gap",
+      "term": "Employer vs Employee Expectations Gap",
+      "category": "Workforce Perspectives",
+      "level1Eli5": "Bosses and workers don't always agree: workers often want better pay and hours first, while bosses focus first on training and promotions; bosses are also more upbeat about AI speedups.",
+      "level2Simplified": "Measurable differences between C-suite survey expectations (WEF) and worker surveys (ADP 39,049 employees) on retention priorities and AI productivity.",
+      "level3Detailed": "Empirical comparison in Boxes 5.2 and 5.3 showing higher wages rank #1 for employees (#4 employers) and 71% of employer roles expect AI gains vs 51% of employees.",
+      "sourcePages": [
+        87,
+        92
+      ],
+      "relatedTermIds": [
+        "training-roi-timeframe",
+        "augmentation"
+      ]
+    },
+    {
+      "id": "employer-expectations-vs-outcomes",
+      "term": "Employer Expectations vs Realized Outcomes",
+      "category": "Research Integrity",
+      "level1Eli5": "A weather forecast tells you what seems likely if nothing changes — it isn't a guaranteed promise of what will happen.",
+      "level2Simplified": "Everything in the WEF survey reflects what senior business leaders expect in mid-2026 for 2032, which can change as technology, laws, and the economy shift.",
+      "level3Detailed": "Core methodological boundary (Section 5 & Annex): survey shares represent stated employer expectations rather than causal forecasts or guaranteed macroeconomic realizations.",
+      "sourcePages": [
+        22,
+        91,
+        107
+      ],
+      "relatedTermIds": [
+        "net-employment-growth"
+      ]
+    },
+    {
+      "id": "early-career-ai-capabilities",
+      "term": "Early-Career AI Capabilities (Use, Build, Automate)",
+      "category": "Education & Youth",
+      "level1Eli5": "Three steps in learning AI at college: Using AI helpers, Building new things with AI, and wiring AI to Automate whole routines.",
+      "level2Simplified": "Handshake's framework tracking whether graduating students signal tool usage, technical building, or workflow automation on their résumés (rising from 5% in 2022 to 14% in 2026).",
+      "level3Detailed": "Box 5.4 self-reported résumé taxonomy covering US graduating cohorts 2022–2026.",
+      "sourcePages": [
+        94
+      ],
+      "relatedTermIds": [
+        "generative-ai",
+        "agentic-ai"
+      ]
+    },
+    {
+      "id": "inference-and-prompting-roles",
+      "term": "Orchestrating & Assuring AI Tasks",
+      "category": "AI Tasks",
+      "level1Eli5": "New daily jobs where people either tell teams of AI helpers what to do ('orchestrating') or double-check their homework ('assuring').",
+      "level2Simplified": "Two of the four emerging AI task clusters identified by surveyed employers in Table 5.1 alongside Exploiting AI and Building AI.",
+      "level3Detailed": "Structured qualitative-to-quantitative coding of free-text emerging AI tasks (Fig 5.10/Table 5.1 p. 93).",
+      "sourcePages": [
+        93
+      ],
+      "relatedTermIds": [
+        "agentic-ai",
+        "human-oversight"
+      ]
+    },
+    {
+      "id": "odds-ratio-workplace",
+      "term": "Odds Ratio (Workplace Trait Link)",
+      "category": "Statistics Literacy",
+      "level1Eli5": "A number showing whether having a habit makes a good result more likely (above 1.0) or less likely (below 1.0).",
+      "level2Simplified": "A statistical ratio above 1.00 indicates higher odds of a positive AI outcome (such as productivity or lower burnout) per unit increase in a mindset trait like curiosity or resilience.",
+      "level3Detailed": "Reported per standard deviation controlling for seniority and job condition in BetterUp's Figure B3.5 (e.g., curiosity 1.38x frequent AI use, resilience 1.19x work-life balance).",
+      "sourcePages": [
+        63
+      ],
+      "relatedTermIds": [
+        "human-centric-skills"
+      ]
+    },
+    {
+      "id": "heatmap-colour-interpolation",
+      "term": "Colour-Interpolated Heatmap Estimates",
+      "category": "Data Transparency",
+      "level1Eli5": "Reading numbers off a coloured grid by matching each square's shade to the colour bar, just like guessing temperature on a weather map.",
+      "level2Simplified": "Because three WEF industry matrices encode values purely as colours without printed numbers, FutureWork 2032 recovers approximate percentages within ±1–2 percentage points and marks them clearly as estimates.",
+      "level3Detailed": "Tier 3 RGB ramp calibration against the embedded vector legend (Figures 3.4, 3.8, 3.12; 2,856 total cells), preserving ~±1–2 pp uncertainty and non-fabrication metadata.",
+      "sourcePages": [
+        40,
+        46,
+        52
+      ],
+      "relatedTermIds": [
+        "explicit-vs-estimated-precision"
+      ]
+    },
+    {
+      "id": "explicit-vs-estimated-precision",
+      "term": "Explicitly Published vs Estimated Data",
+      "category": "Data Transparency",
+      "level1Eli5": "Keeping numbers printed right on the page separate from measurements we carefully read off bar lengths or colour squares.",
+      "level2Simplified": "A core trust rule in FutureWork 2032 separating exact published numbers from calibrated geometry or colour estimates so users always see precision boundaries.",
+      "level3Detailed": "Provenance separation storing `extractionMethod`, `precision` (`explicitly_published`, `geometry_estimated`, `colour_estimated`, `derived`, `unavailable`), and `verificationStatus` independently.",
+      "sourcePages": [
+        24,
+        40,
+        110
+      ],
+      "relatedTermIds": [
+        "heatmap-colour-interpolation"
+      ]
+    },
+    {
+      "id": "public-policy-priorities",
+      "term": "Public Policy Measures for Talent",
+      "category": "Policy & Governance",
+      "level1Eli5": "Rules and government programs that help more people train, move safely, or get hired.",
+      "level2Simplified": "Policy tools employers expect to boost talent supply by 2032—such as funding reskilling, updating school curricula, and reforming work visas.",
+      "level3Detailed": "Assessed in Figure 5.9 (part 1) and ranked top-5 across Part II economy/industry profiles (p. 117).",
+      "sourcePages": [
+        90,
+        117
+      ],
+      "relatedTermIds": [
+        "human-capital-constraints"
+      ]
+    }
+  ]
+}

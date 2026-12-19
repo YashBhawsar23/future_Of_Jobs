@@ -1,0 +1,970 @@
+{
+  "datasetId": "DS-META",
+  "datasetVersion": "2027.1.0-part1",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-13T19:51:10Z",
+  "description": "Report provenance, survey design parameters, participating economies/industries/clusters, partners, and 100 endnotes.",
+  "report": {
+    "title": "Future of Jobs Report 2027",
+    "edition": "Future of Jobs Report 2027 (6th Edition)",
+    "publicationDate": "December 2026",
+    "isbn": "978-2-940631-52-0",
+    "publisher": "World Economic Forum",
+    "copyrightNotice": "Copyright © 2027 by the World Economic Forum. All rights reserved. (p. 2)",
+    "disclaimer": "Published as a contribution to a project, insight area or interaction; findings do not necessarily represent the views of WEF or all Members/Partners. (p. 4)",
+    "sourceUrl": "https://www.weforum.org/reports/the-future-of-jobs-report-2027/",
+    "pageCount": 345,
+    "pdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+    "pdfFileSizeBytes": 11066468
+  },
+  "survey": {
+    "surveyName": "Future of Jobs Survey 2026",
+    "editionNumber": 6,
+    "fieldingPeriod": "May to September 2026",
+    "totalQuestions": 36,
+    "languagesCount": 15,
+    "languages": [
+      "English",
+      "Arabic",
+      "Brazilian Portuguese",
+      "Chinese (simplified)",
+      "French",
+      "Hebrew",
+      "Japanese",
+      "Korean",
+      "Polish",
+      "Russian",
+      "Slovenian",
+      "Spanish",
+      "Thai",
+      "Turkish",
+      "Ukrainian"
+    ],
+    "respondentsCount": 1568,
+    "workersRepresentedMillions": 24.0,
+    "globalMarketCapSharePct": 20.0,
+    "minEmployeesThreshold": 500,
+    "economyMinResponses": 20,
+    "industryMinResponses": 20,
+    "economiesCount": 55,
+    "regionsCount": 9,
+    "industriesCount": 28,
+    "industryClustersCount": 17,
+    "globalGdpCoveragePct": 90.0,
+    "globalPopulationCoveragePct": 70.0,
+    "exclusions": [
+      "Enterprises with fewer than 500 employees globally (p. 11, p. 107)",
+      "Informal economy employment (p. 11, p. 107, p. 110)"
+    ]
+  },
+  "economies": [
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bahrain",
+    "Belgium",
+    "Brazil",
+    "Canada",
+    "China",
+    "Colombia",
+    "Denmark",
+    "Egypt",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hong Kong SAR, China",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Japan",
+    "Kazakhstan",
+    "Kenya",
+    "Latvia",
+    "Lithuania",
+    "Malaysia",
+    "Mexico",
+    "Morocco",
+    "Netherlands",
+    "Niger",
+    "Nigeria",
+    "Norway",
+    "Oman",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Romania",
+    "Saudi Arabia",
+    "Singapore",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Thailand",
+    "Türkiye",
+    "Ukraine",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States of America",
+    "Zimbabwe"
+  ],
+  "regions": [
+    "Central Asia",
+    "Eastern Asia",
+    "Europe",
+    "Latin America and the Caribbean",
+    "Middle East and Northern Africa",
+    "Northern America",
+    "South-eastern Asia",
+    "Southern Asia",
+    "Sub-Saharan Africa"
+  ],
+  "industries": [
+    "Aerospace and defense",
+    "Agriculture, food and beverage",
+    "Automotive",
+    "Aviation",
+    "Banking and capital markets",
+    "Care, personal and social services",
+    "Chemicals",
+    "Consumer goods, retail and wholesale",
+    "Education, training and employment services",
+    "Electricity",
+    "Electronics",
+    "Energy technology",
+    "Engineering, construction and built environment",
+    "Government, public sector and nonprofit organizations",
+    "Healthcare",
+    "Industrial solutions and manufacturing",
+    "Information and technology services",
+    "Institutional and private investors",
+    "Insurance and asset management",
+    "Media, entertainment and sport",
+    "Mining and metals",
+    "Oil and gas",
+    "Professional services",
+    "Real estate",
+    "Supply chain, logistics and transportation",
+    "Telecommunications",
+    "Travel and tourism",
+    "Water and waste management"
+  ],
+  "industryClusters": [
+    {
+      "id": "CLUST-01",
+      "name": "Advanced industrials",
+      "industries": [
+        "Aerospace and defense",
+        "Automotive",
+        "Industrial solutions and manufacturing"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-02",
+      "name": "Built environment",
+      "industries": [
+        "Engineering, construction and built environment",
+        "Water and waste management"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-03",
+      "name": "Chemicals and advanced materials",
+      "industries": [
+        "Chemicals"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-04",
+      "name": "Communication and technology",
+      "industries": [
+        "Information and technology services",
+        "Telecommunications"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-05",
+      "name": "Consumers",
+      "industries": [
+        "Agriculture, food and beverage",
+        "Consumer goods, retail and wholesale",
+        "Electronics"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-06",
+      "name": "Electric power",
+      "industries": [
+        "Electricity",
+        "Energy technology"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-07",
+      "name": "Financial services",
+      "industries": [
+        "Banking and capital markets",
+        "Insurance and asset management"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-08",
+      "name": "Fuels and conventional energy",
+      "industries": [
+        "Oil and gas"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-09",
+      "name": "Government, public sector and nonprofit organizations",
+      "industries": [
+        "Government, public sector and nonprofit organizations"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-10",
+      "name": "Healthcare",
+      "industries": [
+        "Care, personal and social services",
+        "Healthcare"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-11",
+      "name": "Investors",
+      "industries": [
+        "Institutional and private investors",
+        "Real estate"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-12",
+      "name": "Media and entertainment",
+      "industries": [
+        "Media, entertainment and sport"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-13",
+      "name": "Mining and metals",
+      "industries": [
+        "Mining and metals"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-14",
+      "name": "Professional services",
+      "industries": [
+        "Professional services"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-15",
+      "name": "Talent",
+      "industries": [
+        "Education, training and employment services"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-16",
+      "name": "Transport",
+      "industries": [
+        "Aviation",
+        "Supply chain, logistics and transportation"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    },
+    {
+      "id": "CLUST-17",
+      "name": "Travel and tourism",
+      "industries": [
+        "Travel and tourism"
+      ],
+      "sourcePage": [
+        108,
+        109
+      ]
+    }
+  ],
+  "metricsPartners": [
+    "ADP",
+    "BetterUp",
+    "Coursera",
+    "Handshake",
+    "Indeed",
+    "LinkedIn Pulse",
+    "NVIDIA Corporation",
+    "Workhuman"
+  ],
+  "endnotes": [
+    {
+      "number": 1,
+      "citation": "International Monetary Fund (IMF). (2026). World economic outlook, October 2026: Resilience under strain, urgent choices. https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "sourcePage": 103
+    },
+    {
+      "number": 2,
+      "citation": "International Monetary Fund (IMF). (2026). World economic outlook, October 2026: Resilience under strain, urgent choices. https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "sourcePage": 103
+    },
+    {
+      "number": 3,
+      "citation": "International Labour Organization (ILO). (2025). Unemployment rate by sex and age - ILO modelled estimates (%) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 4,
+      "citation": "International Labour Organization (ILO). (2025). Employment by sex and age - ILO modelled estimates (thousands) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 5,
+      "citation": "Chrimes, T., Kose, M. A., & Stamm, K. (Eds.). (2026). The global jobs challenge (Advance ed.). World Bank. https://www. worldbank.org/en/research/publication/global-jobs-challenge",
+      "url": "https://www",
+      "sourcePage": 103
+    },
+    {
+      "number": 6,
+      "citation": "International Labour Organization (ILO). (2025). Employment by sex and age - ILO modelled estimates (thousands) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 7,
+      "citation": "International Labour Organization (ILO). (2026). Employment and social trends 2026. https://doi.org/10.54394/ AHRT2681",
+      "url": "https://doi.org/10.54394/",
+      "sourcePage": 103
+    },
+    {
+      "number": 8,
+      "citation": "International Labour Organization (ILO). (2025). Informal employment rate by sex - ILO modelled estimates (%) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 9,
+      "citation": "International Labour Organization (ILO). (2025). Jobs gap by sex - ILO modelled estimates (thousands) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 10,
+      "citation": "International Labour Organization (ILO). (2025). Labour income share as a percent of GDP - ILO modelled estimates (%) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 11,
+      "citation": "International Labour Organization (ILO). (2026). Employment and social trends 2026. https://doi.org/10.54394/ AHRT2681",
+      "url": "https://doi.org/10.54394/",
+      "sourcePage": 103
+    },
+    {
+      "number": 12,
+      "citation": "International Labour Organization (ILO). (2025). NEET rate: Share of youth not in employment, education or training by sex - ILO modelled estimates (%) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 13,
+      "citation": "Cole, A., & McCracken, M. W. (2026, March 5). The effects of a “low-fire, low-hire” economy on workers. On the Economy Blog. Federal Reserve Bank of St. Louis. https://www.stlouisfed.org/on-the-economy/2026/mar/effects-low-fire-low-hire- economy-workers",
+      "url": "https://www.stlouisfed.org/on-the-economy/2026/mar/effects-low-fire-low-hire-",
+      "sourcePage": 103
+    },
+    {
+      "number": 14,
+      "citation": "European Commission, Directorate-General for Economic and Financial Affairs. (2026, May 21). Is the EU’s labour market reaching a turning point? https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts/ spring-2026-economic-forecast-slowdown-growth-energy-shock-drives-inflation/eus-labour-market-reaching-turning- point_en",
+      "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts/",
+      "sourcePage": 103
+    },
+    {
+      "number": 15,
+      "citation": "Vincent, N. (2026, May 26) Canada’s labour market: Between cycles and structural change [Speech transcript]. Centre interuniversitaire de recherche en analyse des organisations (CIRANO), Montréal, Quebec, Canada. Bank of Canada. https://www.bankofcanada.ca/2026/05/canadas-labour-market-between-cycles-structural-change/",
+      "url": "https://www.bankofcanada.ca/2026/05/canadas-labour-market-between-cycles-structural-change/",
+      "sourcePage": 103
+    },
+    {
+      "number": 16,
+      "citation": "Chrimes, T., Kose, M. A., & Stamm, K. (2026). The global jobs challenge (Advance ed.). World Bank. https://www. worldbank.org/en/research/publication/global-jobs-challenge",
+      "url": "https://www",
+      "sourcePage": 103
+    },
+    {
+      "number": 17,
+      "citation": "Chrimes, T., Kose, M. A., & Stamm, K. (2026). The global jobs challenge (Advance ed.). World Bank. https://www. worldbank.org/en/research/publication/global-jobs-challenge",
+      "url": "https://www",
+      "sourcePage": 103
+    },
+    {
+      "number": 18,
+      "citation": "Humlum, A., & Vestergaard, E. (2025). Still waters, rapid currents: Early labor market transformation under generative AI (NBER Working Paper No. 33777). National Bureau of Economic Research. https://doi.org/10.3386/w33777",
+      "url": "https://doi.org/10.3386/w33777",
+      "sourcePage": 103
+    },
+    {
+      "number": 19,
+      "citation": "Brynjolfsson, E., Chandar, B., & Chen, R. (2025). Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence [Working paper]. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publications/ canaries-in-the-coal-mine/",
+      "url": "https://digitaleconomy.stanford.edu/publications/",
+      "sourcePage": 103
+    },
+    {
+      "number": 20,
+      "citation": "Merola, R., Ernst, E., Samaan, D., del Rio-Chanona, M., & Teutloff, O. (2026). The impact of GenAI on jobs, productivity and work organization: A review of the empirical evidence (ILO Research Brief). International Labour Organization. https:// doi.org/10.54394/00034628",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 21,
+      "citation": "Chan, C. Y. C., & Shedania, K. (2026). The aggregation paradox of AI: Why do micro-economic productivity gains from AI disappear at scale (ILO Research Brief). International Labour Organization. https://doi.org/10.54394/00034342",
+      "url": "https://doi.org/10.54394/00034342",
+      "sourcePage": 103
+    },
+    {
+      "number": 22,
+      "citation": "As measured by participating firm’s market-weighted share of the FTSE All-World Index.",
+      "url": null,
+      "sourcePage": 103
+    },
+    {
+      "number": 23,
+      "citation": "Stanford University, Institute for Human-Centered Artificial Intelligence. (2026). AI index report 2026. https://hai.stanford. edu/ai-index/2026-ai-index-report",
+      "url": "https://hai.stanford",
+      "sourcePage": 103
+    },
+    {
+      "number": 24,
+      "citation": "Bonney, K., Breaux, C. L., Dinlersoz, E., Foster, L. S., Haltiwanger, J. C., & Pande, A. A. (2026). The microstructure of AI diffusion: Evidence from firms, business functions, and worker tasks (NBER Working Paper No. 35141). https://www.nber. org/papers/w35141",
+      "url": "https://www.nber",
+      "sourcePage": 103
+    },
+    {
+      "number": 25,
+      "citation": "Kemp, A. (2026, April 12). Rising AI adoption spurs workforce changes. Gallup Workplace. https://www.gallup.com/ workplace/704225/rising-adoption-spurs-workforce-changes.aspx",
+      "url": "https://www.gallup.com/",
+      "sourcePage": 104
+    },
+    {
+      "number": 26,
+      "citation": "Bick, A., Blandin, A., & Deming, D. J. (2026). The rapid adoption of generative AI. Management Science, 72(10), 8440- 8456. https://doi.org/10.1287/mnsc.2025.02523",
+      "url": "https://doi.org/10.1287/mnsc.2025.02523",
+      "sourcePage": 104
+    },
+    {
+      "number": 27,
+      "citation": "World Economic Forum (2026), Chief People Officers’ Outlook - May 2026. https://www.weforum.org/publications/chief- people-officers-outlook-may-2026",
+      "url": "https://www.weforum.org/publications/chief-",
+      "sourcePage": 104
+    },
+    {
+      "number": 28,
+      "citation": "International Federation of Robotics (IFR). (2026). World robotics 2026 report. https://ifr.org/ifr-press-releases/news/five- million-robots-now-operate-in-factories-globally",
+      "url": "https://ifr.org/ifr-press-releases/news/five-",
+      "sourcePage": 104
+    },
+    {
+      "number": 29,
+      "citation": "McElheran, K., Li, J. F., Brynjolfsson, E., Kroff, Z., Dinlersoz, E., Foster, L., & Zolas, N. (2023). AI adoption in America: Who, what, and where. NBER Working Paper No. 31788. National Bureau of Economic Research. https://www.nber.org/ papers/w31788",
+      "url": "https://www.nber.org/",
+      "sourcePage": 104
+    },
+    {
+      "number": 30,
+      "citation": "Ferrando, A., Lamboglia, S., Rariga, J., & Schmidt, M. (2026). Adopting and investing in AI: Evidence from euro area firms in the SAFE. Economic Bulletin, Box 6, Issue 2/2026. European Central Bank. https://www.ecb.europa.eu/press/ economic-bulletin/focus/2026/html/ecb.ebbox202602_06~c9f485c478.en.html",
+      "url": "https://www.ecb.europa.eu/press/",
+      "sourcePage": 104
+    },
+    {
+      "number": 31,
+      "citation": "International Labour Organization (ILO). (2026). Employment and social trends 2026. https://doi.org/10.54394/ AHRT2681",
+      "url": "https://doi.org/10.54394/",
+      "sourcePage": 104
+    },
+    {
+      "number": 32,
+      "citation": "United Nations High Commissioner for Refugees (UNHCR). (2026). Global trends 2026. https://www.unhcr.org/us/global- trends",
+      "url": "https://www.unhcr.org/us/global-",
+      "sourcePage": 104
+    },
+    {
+      "number": 33,
+      "citation": "World Economic Forum. (2026). The global risks report 2026. https://www.weforum.org/publications/global-risks- report-2026",
+      "url": "https://www.weforum.org/publications/global-risks-",
+      "sourcePage": 104
+    },
+    {
+      "number": 34,
+      "citation": "World Economic Forum. (2026). Chief economists’ outlook: September 2026. https://www.weforum.org/publications/ chief-economists-outlook-september-2026",
+      "url": "https://www.weforum.org/publications/",
+      "sourcePage": 104
+    },
+    {
+      "number": 35,
+      "citation": "International Monetary Fund (IMF). (2026), Global Economy in the Shadow of War. IMF World Economic Outlook April 2026. https://www.imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026",
+      "url": "https://www.imf.org/en/publications/weo/issues/2026/04/14/world-economic-outlook-april-2026",
+      "sourcePage": 104
+    },
+    {
+      "number": 36,
+      "citation": "International Monetary Fund (IMF). (2026). World economic outlook: April 2026. https://www.imf.org/en/publications/weo/ issues/2026/04/14/world-economic-outlook-april-2026",
+      "url": "https://www.imf.org/en/publications/weo/",
+      "sourcePage": 104
+    },
+    {
+      "number": 37,
+      "citation": "United Nations Conference on Trade and Development (UNCTAD). (2026). Global trade update 2026. https://unctad.org/ publication/global-trade-update-julyaugust-2026-global-trade-continues-expand-amid-rising-price",
+      "url": "https://unctad.org/",
+      "sourcePage": 104
+    },
+    {
+      "number": 38,
+      "citation": "World Trade Organization (WTO) and the International Monetary Fund (IMF) (2026), Trade Policy Activity Index, July 2026",
+      "url": null,
+      "sourcePage": 104
+    },
+    {
+      "number": 39,
+      "citation": "World Economic Forum. (2026). The global risks report 2026. https://www.weforum.org/publications/global-risks- report-2026",
+      "url": "https://www.weforum.org/publications/global-risks-",
+      "sourcePage": 104
+    },
+    {
+      "number": 40,
+      "citation": "Gopinath, G., Gourinchas, P.-O., Presbitero, A.F. and Topalova, P. (2024), Changing Global Linkages: A New Cold War? IMF Working Paper No. 2024/076, International Monetary Fund",
+      "url": null,
+      "sourcePage": 104
+    },
+    {
+      "number": 41,
+      "citation": "Aiyar, S., Chen, J., Ebeke, C. H., Garcia-Saltos, R., Gudmundsson, T., Ilyina, A., Kangur, A., Kunaratskul, T., Rodriguez, S. L., Ruta, M., Schulze, T., Soderberg, G., & Trevino, J. P. (2023). Geoeconomic fragmentation and the future of multilateralism. International Monetary Fund (IMF), Staff Discussion Notes 2023. https://www.imf.org/en/publications/staff- discussion-notes/issues/2023/01/11/geo-economic-fragmentation-and-the-future-of-multilateralism-527266",
+      "url": "https://www.imf.org/en/publications/staff-",
+      "sourcePage": 104
+    },
+    {
+      "number": 42,
+      "citation": "Bank for International Settlements (BIS). (2026). BIS annual economic report 2026. https://www.bis.org/publications/aer- 2026",
+      "url": "https://www.bis.org/publications/aer-",
+      "sourcePage": 104
+    },
+    {
+      "number": 43,
+      "citation": "Evenett, S., Jakubik, A., Kim, J., Martín, F., Pienknagura, S., Ruta, M., Baquie, S., Huang, Y., & Parente, R. M. (2025). Industrial policy since the great financial crisis. International Monetary Fund (IMF). https://www.imf.org/en/publications/wp/ issues/2025/10/31/industrial-policy-since-the-great-financial-crisis-570816",
+      "url": "https://www.imf.org/en/publications/wp/",
+      "sourcePage": 104
+    },
+    {
+      "number": 44,
+      "citation": "Organisation for Economic Co-operation and Development (OECD). (2025). OECD employment outlook 2025: Can we get through the economic crunch? https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook- 2025_5345f034.html",
+      "url": "https://www.oecd.org/en/publications/2025/07/oecd-employment-outlook-",
+      "sourcePage": 104
+    },
+    {
+      "number": 45,
+      "citation": "Chrimes, T., Kose, M. A., & Stamm, K. (2026). The global jobs challenge. World Bank. https://www.worldbank.org/en/ research/publication/global-jobs-challenge",
+      "url": "https://www.worldbank.org/en/",
+      "sourcePage": 104
+    },
+    {
+      "number": 46,
+      "citation": "World Economic Forum. (2026). Chief economists’ outlook: September 2026. https://www.weforum.org/publications/ chief-economists-outlook-september-2026",
+      "url": "https://www.weforum.org/publications/",
+      "sourcePage": 104
+    },
+    {
+      "number": 47,
+      "citation": "International Monetary Fund (IMF). (2026). World economic outlook, October 2026: Resilience under strain, urgent choices. https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "sourcePage": 104
+    },
+    {
+      "number": 48,
+      "citation": "International Monetary Fund (IMF). (2026). World economic outlook, October 2026: Resilience under strain, urgent choices. https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "url": "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+      "sourcePage": 104
+    },
+    {
+      "number": 49,
+      "citation": "International Energy Agency (IEA). (2026) World energy investment 2026. https://iea.blob.core.windows.net/ assets/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf",
+      "url": "https://iea.blob.core.windows.net/",
+      "sourcePage": 104
+    },
+    {
+      "number": 50,
+      "citation": "International Renewable Energy Agency (IRENA). (2026). Renewable capacity highlights. https://www.irena.org/-/media/ Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_capacity_highlights_2026.pdf",
+      "url": "https://www.irena.org/-/media/",
+      "sourcePage": 104
+    },
+    {
+      "number": 51,
+      "citation": "Associations between pairs of trends are assessed by comparing employers that selected the same number of other trends, to adjust for the fact that employers selecting many trends mechanically co-select more combinations.",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 52,
+      "citation": "International Labour Organization (ILO). (2025). Employment by sex and age - ILO modelled estimates (thousands) - Annual [Data set]. ILOSTAT.",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 53,
+      "citation": "Please refer to the report’s Annex for a more detailed discussion of the chosen methodological approach.",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 54,
+      "citation": "Yotzov, I., Barrero, J. M., Bloom, N., Bunn, P., Chawla, C., Davis, S. J., Foster, K. M., Jalca, A., Meyer, B. H., Mizen, P., Navarrete, M. A., Oh, S., Garcia Loredo, K., Reid, M., Smietanka, P., Thwaites, G., & Wang, B. Z. (2026). Firm data on AI (NBER Working Paper No. 34836). National Bureau of Economic Research. https://doi.org/10.3386/w34836",
+      "url": "https://doi.org/10.3386/w34836",
+      "sourcePage": 105
+    },
+    {
+      "number": 55,
+      "citation": "Acemoglu, D. and Restrepo, P. (2020). Robots and Jobs: Evidence from US Labor Markets. Journal of Political Economy, 128(6), 2188-2244.",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 56,
+      "citation": "Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., & Troszyński, M. (2025). Generative AI and jobs: A refined global index of occupational exposure (ILO Working Paper 140). International Labour Organization (ILO).",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 57,
+      "citation": "Brynjolfsson, E., Chandar, B., & Chen, R. (2025). Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence [Working paper]. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publications/ canaries-in-the-coal-mine/",
+      "url": "https://digitaleconomy.stanford.edu/publications/",
+      "sourcePage": 105
+    },
+    {
+      "number": 58,
+      "citation": "Humlum, A., & Vestergaard, E. (2025). Still waters, rapid currents: Early labor market transformation under generative AI (NBER Working Paper No. 33777). National Bureau of Economic Research. https://doi.org/10.3386/w33777",
+      "url": "https://doi.org/10.3386/w33777",
+      "sourcePage": 105
+    },
+    {
+      "number": 59,
+      "citation": "Massenkoff, M., & McCrory, P. (2026, March 5). Labor market impacts of AI: A new measure and early evidence. Anthropic. https://www.anthropic.com/research/labor-market-impacts",
+      "url": "https://www.anthropic.com/research/labor-market-impacts",
+      "sourcePage": 105
+    },
+    {
+      "number": 60,
+      "citation": "Organisation for Economic Co-operation and Development (OECD). (2025). International migration outlook 2025. https:// www.oecd.org/en/publications/2025/11/international-migration-outlook-2025_355ae9fd.html",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 61,
+      "citation": "Acemoglu, D. and Restrepo, P. (2022). Demographics and Automation. Review of Economic Studies, 89(1), 1-44. https:// dspace.mit.edu/entities/publication/edaab92f-216e-4eb0-abe1-04e63068dbcb",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 62,
+      "citation": "The Budget Lab at Yale. (2026, April 1). Tracking the economic effects of tariffs. https://budgetlab.yale.edu/research/ tracking-economic-effects-tariffs",
+      "url": "https://budgetlab.yale.edu/research/",
+      "sourcePage": 105
+    },
+    {
+      "number": 63,
+      "citation": "HR Asia. (2026, August 27). AI threatens entry-level BPO jobs as Philippines shifts towards higher-value work. https:// hr.asia/asean/ai-threatens-entry-level-bpo-jobs-as-philippines-shifts-towards-higher-value-work/",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 64,
+      "citation": "International Energy Agency (IEA). (2025). World energy employment 2025. https://www.iea.org/reports/world-energy- employment-2025",
+      "url": "https://www.iea.org/reports/world-energy-",
+      "sourcePage": 105
+    },
+    {
+      "number": 65,
+      "citation": "International Energy Agency (IEA). (2026), Ensuring a skilled renewable energy and energy efficiency workforce. https:// www.iea.org/reports/ensuring-a-skilled-renewable-energy-and-energy-efficiency-workforce",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 66,
+      "citation": "International Energy Agency (IEA). (2025). World energy employment 2025. https://www.iea.org/reports/world-energy- employment-2025",
+      "url": "https://www.iea.org/reports/world-energy-",
+      "sourcePage": 105
+    },
+    {
+      "number": 67,
+      "citation": "Organisation for Economic Co-operation and Development (OECD). (2024). Employment outlook 2024: The net-zero transition and the labour market. https://www.oecd.org/en/publications/oecd-employment-outlook-2024_ac8b3538-en. html",
+      "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2024_ac8b3538-en",
+      "sourcePage": 105
+    },
+    {
+      "number": 68,
+      "citation": "Statistically, a one standard deviation difference in expected workforce adaptability is associated with roughly 4 percentage points lower disruption, around twice the association seen for expected workforce growth (about 2 percentage points).",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 69,
+      "citation": "International Energy Agency (IEA). (2026). Key Questions on Energy and AI. Paris: IEA. Published April 2026. https://www. iea.org/reports/key-questions-on-energy-and-ai",
+      "url": "https://www",
+      "sourcePage": 105
+    },
+    {
+      "number": 70,
+      "citation": "World Economic Forum. (2026). New economy skills: Skills for the maker economy. https://www.weforum.org/publications/ new-economy-skills-skills-for-the-maker-economy",
+      "url": "https://www.weforum.org/publications/",
+      "sourcePage": 105
+    },
+    {
+      "number": 71,
+      "citation": "World Economic Forum. (2026). New economy skills: Skills for the maker economy. https://www.weforum.org/publications/ new-economy-skills-skills-for-the-maker-economy",
+      "url": "https://www.weforum.org/publications/",
+      "sourcePage": 105
+    },
+    {
+      "number": 72,
+      "citation": "World Economic Forum. (2025). New economy skills: Unlocking the human advantage. https://www.weforum.org/ publications/new-economy-skills-unlocking-the-human-advantage",
+      "url": "https://www.weforum.org/",
+      "sourcePage": 105
+    },
+    {
+      "number": 73,
+      "citation": "World Health Organization (WHO). (2026). Protecting & supporting health and care workers. https://www.who.int/teams/ health-workforce/decentwork",
+      "url": "https://www.who.int/teams/",
+      "sourcePage": 105
+    },
+    {
+      "number": 74,
+      "citation": "World Economic Forum. (2026). New economy skills: Skills for the maker economy. https://www.weforum.org/publications/ new-economy-skills-skills-for-the-maker-economy",
+      "url": "https://www.weforum.org/publications/",
+      "sourcePage": 105
+    },
+    {
+      "number": 75,
+      "citation": "Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., & Troszyński, M. (2025). Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140). International Labour Organization.",
+      "url": null,
+      "sourcePage": 105
+    },
+    {
+      "number": 76,
+      "citation": "World Economic Forum. (2018). Towards a reskilling revolution: A future of jobs for all. https://www3.weforum.org/docs/ WEF_FOW_Reskilling_Revolution.pdf ; World Economic Forum. (2019). Towards a reskilling revolution: Industry-led action for the future of work. https://www3.weforum.org/docs/WEF_Towards_a_Reskilling_Revolution.pdf",
+      "url": "https://www3.weforum.org/docs/",
+      "sourcePage": 105
+    },
+    {
+      "number": 77,
+      "citation": "National Center for O*NET Development. (2026). O*NET 30.1 Database. U.S. Department of Labor, Employment and Training Administration. https://www.onetonline.org/",
+      "url": "https://www.onetonline.org/",
+      "sourcePage": 105
+    },
+    {
+      "number": 78,
+      "citation": "Gathmann and Schönberg (2010). How General Is Human Capital? A Task-Based Approach, Journal of Labor Economics 28(1): 1-49. https://doi.org/10.1086/649786",
+      "url": "https://doi.org/10.1086/649786",
+      "sourcePage": 106
+    },
+    {
+      "number": 79,
+      "citation": "Weber, E., & Erer, M. (2023). The IAB-LinkedIn Reallocation Radar: Great Resignation is not a trend. IAB-Forum. https://iab- forum.de/en/the-iab-linkedin-reallocation-radar-great-resignation-is-not-a-trend/",
+      "url": "https://iab-",
+      "sourcePage": 106
+    },
+    {
+      "number": 80,
+      "citation": "Because O*NET does not currently provide importance ratings for several AI-related skills, including AI literacy, AI, automation and data application and Autonomous systems application and design, as well as for Energy and Resource Transition skills, such as Sustainable resource management and Energy and utilities management, these skills are excluded from the analysis throughout this section.",
+      "url": null,
+      "sourcePage": 106
+    },
+    {
+      "number": 81,
+      "citation": "ManpowerGroup. (2026). 2026 global talent shortage survey. https://www.manpowergroup.com/en/insights/2026-global- talent-shortage",
+      "url": "https://www.manpowergroup.com/en/insights/2026-global-",
+      "sourcePage": 106
+    },
+    {
+      "number": 82,
+      "citation": "Mercer. (2026). Global talent trends report 2026. https://www.mercer.com/en-us/campaigns/health-and-benefits/surveys- and-benchmarking/",
+      "url": "https://www.mercer.com/en-us/campaigns/health-and-benefits/surveys-",
+      "sourcePage": 106
+    },
+    {
+      "number": 83,
+      "citation": "Cui, K. Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T. (2026). The effects of generative AI on high-skilled work: Evidence from three field experiments with software developers. Management Science 72(11), 9255-10185. https://doi. org/10.1287/mnsc.2025.00535",
+      "url": "https://doi",
+      "sourcePage": 106
+    },
+    {
+      "number": 84,
+      "citation": "Fang, L., Yuan, Z., Zhang, K., Donati, D., & Sarvary, M. (2025). Generative AI and sales productivity: Field experiments in online retail. arXiv. https://arxiv.org/abs/2510.12049",
+      "url": "https://arxiv.org/abs/2510.12049",
+      "sourcePage": 106
+    },
+    {
+      "number": 85,
+      "citation": "European Investment Bank (EIB). (2026). AI adoption, productivity and employment: Evidence from European firms (EIB Working Paper 2026/02). https://doi.org/10.2867/1772538",
+      "url": "https://doi.org/10.2867/1772538",
+      "sourcePage": 106
+    },
+    {
+      "number": 86,
+      "citation": "Yotzov, I., Barrero, J. M., Bloom, N., Bunn, P., Chawla, C., Davis, S. J., Foster, K. M., Jalca, A., Meyer, B. H., Mizen, P., Navarrete, M. A., Oh, S., Garcia Loredo, K., Reid, M., Smietanka, P., Thwaites, G., & Wang, B. Z. (2026). Firm data on AI (NBER Working Paper No. 34836). National Bureau of Economic Research. https://doi.org/10.3386/w34836",
+      "url": "https://doi.org/10.3386/w34836",
+      "sourcePage": 106
+    },
+    {
+      "number": 87,
+      "citation": "Brynjolfsson, E., Rock, D., & Syverson, C. (2021). The productivity J-curve: How intangibles complement general purpose technologies. American Economic Journal: Macroeconomics, 13(1), 333-372. https://doi.org/10.1257/mac.20180386",
+      "url": "https://doi.org/10.1257/mac.20180386",
+      "sourcePage": 106
+    },
+    {
+      "number": 88,
+      "citation": "Acemoglu, D. (2024). The simple macroeconomics of AI (NBER Working Paper 32487). National Bureau of Economic Research. https://www.nber.org/papers/w32487",
+      "url": "https://www.nber.org/papers/w32487",
+      "sourcePage": 106
+    },
+    {
+      "number": 89,
+      "citation": "Calvino, F., Reijerink, J., & Samek, L. (2025). The effects of generative AI on productivity, innovation and entrepreneurship (OECD Artificial Intelligence Papers No. 39). Organisation for Economic Co-operation and Development (OECD). https:// doi.org/10.1787/b21df222-en",
+      "url": null,
+      "sourcePage": 106
+    },
+    {
+      "number": 90,
+      "citation": "Dell’Acqua, F., McFowland, E., Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. Organization Science, 37(2), 403-423. https://doi.org/10.1287/ orsc.2025.21838",
+      "url": "https://doi.org/10.1287/",
+      "sourcePage": 106
+    },
+    {
+      "number": 91,
+      "citation": "Anthropic. (2026, March 24). Anthropic economic index report: Learning curves. https://www.anthropic.com/research/ economic-index-march-2026-report",
+      "url": "https://www.anthropic.com/research/",
+      "sourcePage": 106
+    },
+    {
+      "number": 92,
+      "citation": "Bick, A., Blandin, A., Deming, D., & Schumacher, T. (2026). What work does generative AI do? (NBER Working Paper No. 35677). National Bureau of Economic Research. https://www.nber.org/papers/w35677",
+      "url": "https://www.nber.org/papers/w35677",
+      "sourcePage": 106
+    },
+    {
+      "number": 93,
+      "citation": "Autor, D., Chin, C., Salomons, A., & Seegmiller, B. (2026). What makes new work different from more work? Annual Review of Economics, 18(1), 535-559. https://doi.org/10.1146/annurev-economics-092325-041649",
+      "url": "https://doi.org/10.1146/annurev-economics-092325-041649",
+      "sourcePage": 106
+    },
+    {
+      "number": 94,
+      "citation": "Yee, L., Madgavkar, A., Smit, S., Krivkovich, A., Chui, M., Ramírez, M.J., & Castresana, D. (2025). Agents, robots, and us: Skill partnerships in the age of AI. McKinsey Global Institute. https://www.mckinsey.com/mgi/our-research/agents-robots- and-us-skill-partnerships-in-the-age-of-ai",
+      "url": "https://www.mckinsey.com/mgi/our-research/agents-robots-",
+      "sourcePage": 106
+    },
+    {
+      "number": 95,
+      "citation": "World Economic Forum. (2026). Artificial intelligence and the future of entry-level work: A framework for safeguarding and reinventing early career pathways. https://www.weforum.org/publications/artificial-intelligence-and-the-future-of-entry- level-work-a-framework-for-safeguarding-and-reinventing-early-career-pathways",
+      "url": "https://www.weforum.org/publications/artificial-intelligence-and-the-future-of-entry-",
+      "sourcePage": 106
+    },
+    {
+      "number": 96,
+      "citation": "Aldasoro, I., Gambacorta, L., Pal, R., Revoltella, D., Weiss, C., & Wolski, M. (2026). AI adoption, productivity and employment: Evidence from European firms (BIS Working Papers No. 1325). Bank for International Settlements (BIS). https://www.bis.org/publ/work1325.htm",
+      "url": "https://www.bis.org/publ/work1325.htm",
+      "sourcePage": 106
+    },
+    {
+      "number": 97,
+      "citation": "Deloitte. (2026). State of AI in the enterprise. https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/ consulting/2026/the-state-of-ai-in-the-enterprise-2026.pdf",
+      "url": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/",
+      "sourcePage": 106
+    },
+    {
+      "number": 98,
+      "citation": "KPMG. (2026). Global AI pulse: Q2 2026. https://kpmg.com/fi/en/insights/ai-and-technology/global-ai-pulse-q2-2026. html.",
+      "url": "https://kpmg.com/fi/en/insights/ai-and-technology/global-ai-pulse-q2-2026",
+      "sourcePage": 106
+    },
+    {
+      "number": 99,
+      "citation": "Autor, D., Rodchenko, T., Martin, J., Iscenko, Z., Strand, S., Pearl, D., & Ferere, M. (2026). Does AI assistance enhance or erode expertise? Evidence from a three-month field experiment in patent drafting (NBER Working Paper No. 35720). National Bureau of Economic Research. https://doi.org/10.3386/w35720",
+      "url": "https://doi.org/10.3386/w35720",
+      "sourcePage": 106
+    },
+    {
+      "number": 100,
+      "citation": "Zhu, Q., Li, X., Dong, Y., Chang, P., & Fan, M. (2026). Not all cognitive offloading is equal: Distinguishing dependent and autonomous offloading to generative AI. Frontiers in Psychology, 17, Article 1878629. https://doi.org/10.3389/ fpsyg.2026.1878629",
+      "url": "https://doi.org/10.3389/",
+      "sourcePage": 106
+    }
+  ]
+}

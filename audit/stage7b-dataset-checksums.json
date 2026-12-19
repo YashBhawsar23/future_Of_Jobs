@@ -1,0 +1,651 @@
+{
+  "generatedAt": "2026-12-15T13:52:29.545Z",
+  "fileCount": 129,
+  "entries": [
+    {
+      "path": "data\\validated\\part1\\ai-transformation.json",
+      "bytes": 130785,
+      "sha256": "49e0c3582206c46c37fc93039ae746725bc93d8a3347ca07dcfa49082b8b23eb"
+    },
+    {
+      "path": "data\\validated\\part1\\educational-concepts.json",
+      "bytes": 13816,
+      "sha256": "5301790e605dc2c90605c4d246acefa8b0066fb3a98386ba19a7f8ee9c6fdb02"
+    },
+    {
+      "path": "data\\validated\\part1\\external-research.json",
+      "bytes": 521004,
+      "sha256": "798b2a9c848b401068e76c4dc13cf68c6ef400602fe0e288ae6f958d6e12fc11"
+    },
+    {
+      "path": "data\\validated\\part1\\global-employment.json",
+      "bytes": 24505,
+      "sha256": "6777135fb7ed99f0f3c4c0791e150565021c0b8a0c3ca75129e02bc6267d9e1e"
+    },
+    {
+      "path": "data\\validated\\part1\\glossary.json",
+      "bytes": 37918,
+      "sha256": "bf4e601b4610e3406184f215a4d0a07bf7190c54419364dee57ccafe6f500e2a"
+    },
+    {
+      "path": "data\\validated\\part1\\job-transitions.json",
+      "bytes": 177492,
+      "sha256": "f90fcdac7b10d514f358b94f1e7a426880c05e1fb1ef17c0f3ad13bb1ba6c904"
+    },
+    {
+      "path": "data\\validated\\part1\\macrotrends.json",
+      "bytes": 237065,
+      "sha256": "c9b2e9bea9d6b44fcfb1a2a1bf063b8999c2243586e013e0b2eb58396ee0a0bd"
+    },
+    {
+      "path": "data\\validated\\part1\\methodology.json",
+      "bytes": 7787,
+      "sha256": "f1b9f68d5fa7f255ed96adbcf1ac8d071a2ff3b77947a1babb96c80d310938e7"
+    },
+    {
+      "path": "data\\validated\\part1\\occupations.json",
+      "bytes": 742170,
+      "sha256": "82ee4547170aed0c2858738732240fb509b625977a092f7156c130f553f359ea"
+    },
+    {
+      "path": "data\\validated\\part1\\report-metadata.json",
+      "bytes": 42205,
+      "sha256": "2838c7782188e731ce2198b11e2cfbcdf4aaf1e20a4d428b13ff25c01d35bc2a"
+    },
+    {
+      "path": "data\\validated\\part1\\report-structure.json",
+      "bytes": 30676,
+      "sha256": "fd96ab408eb80788a8445431de8b200734f7f718935970d611e17c8c1c33eff9"
+    },
+    {
+      "path": "data\\validated\\part1\\skills.json",
+      "bytes": 2179963,
+      "sha256": "ccc3225d837f1c49b75d80eac96674ebe25c025db0a5bb200987fa2a5471c722"
+    },
+    {
+      "path": "data\\validated\\part1\\training-and-roi.json",
+      "bytes": 118851,
+      "sha256": "e519b8eb0bbe19f1c3fc5a188aff78e08c2152baa38765faa4c5f8ee7743cd2b"
+    },
+    {
+      "path": "data\\validated\\part1\\workforce-strategies.json",
+      "bytes": 246559,
+      "sha256": "a95987dcb58ecef6d8ca89f0f800654154c3ffcdcff17be49ece9ed367db1e7d"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\advanced-industrials.json",
+      "bytes": 273960,
+      "sha256": "e397a8c08f79aa431d6197429a7e7af246c9b5b44f57a127547e8839d8569e62"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\built-environment.json",
+      "bytes": 273783,
+      "sha256": "e2f96a168c6f1c74295dd3f23fac35adb746f83a1dc6cb656534d56ea90f5938"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\chemicals-and-advanced-materials.json",
+      "bytes": 279173,
+      "sha256": "493258885160b8abc6bb244f7c07b77715ee819593e8a76e9ec7578b0c315f8a"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\communication-and-technology.json",
+      "bytes": 277875,
+      "sha256": "15a9f67be855663f00451cdcbf3b979860caba2edf0094d1f421a5268059e101"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\consumers.json",
+      "bytes": 269665,
+      "sha256": "6f5435b7446a92fe9c45dc0188ddd308aa71e80ff1b50ff3bb82f6722050173c"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\electric-power.json",
+      "bytes": 272169,
+      "sha256": "d1c4722b9808349d1b5fe2ef0143dbd6d7658793ac72af9d0b91ebd79a00d1e6"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\financial-services.json",
+      "bytes": 274616,
+      "sha256": "d64ab6e9459c8c01a68bd1f1abb20889788ed405025b03fc90a8ab8f3382cc3a"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\fuels-and-conventional-energy.json",
+      "bytes": 278135,
+      "sha256": "ed5c0ddf580849b5a7a2a91a4dec622fbe6cd2359ed10960c8cdafda73281dcf"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\government-public-sector-and-nonprofit-organizations.json",
+      "bytes": 286170,
+      "sha256": "eb101d480a6128698fde8d265155c17ebfeec65ec31ff98e1deb3d8f51433cf3"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\healthcare.json",
+      "bytes": 269866,
+      "sha256": "b642020650407c3a41094228815f23cb3ff355c9c3ce8b5d9501cdc125d2a009"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\investors.json",
+      "bytes": 269554,
+      "sha256": "6efff4d0b67162f0495687537658931aa339385a768784d3c37e55c9fc016ff5"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\media-and-entertainment.json",
+      "bytes": 276412,
+      "sha256": "affc80bb538d26658258d750d6938e32e884b496ad92c5d5e02664ef68eb329a"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\mining-and-metals.json",
+      "bytes": 274222,
+      "sha256": "bf6fd68daace62c43c8f76f91c62e76d8008a90b99237d427ff2efb1d0b8803a"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\professional-services.json",
+      "bytes": 275762,
+      "sha256": "66570e8414a65019c7885f8404db5af87591dd753432fa6d148bd89fa5fd7cd7"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\talent.json",
+      "bytes": 268067,
+      "sha256": "a4627747c9e65d05b5139d0880d3360afec00b75d773fee8d452803963999ad9"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\transport.json",
+      "bytes": 269483,
+      "sha256": "2a0edc3889054a343814b360c2242af93510e8ffcfec9a8b45ef0547337abda3"
+    },
+    {
+      "path": "data\\validated\\part2\\clusters\\travel-and-tourism.json",
+      "bytes": 273483,
+      "sha256": "979f0cbda1e2391e52799671fae984060521ad36d5d5ea7df8ac8e4d4695bca4"
+    },
+    {
+      "path": "data\\validated\\part2\\comparison-compatibility.json",
+      "bytes": 5514,
+      "sha256": "4baaa902afbc5febdf7b2ebd1b2e6e9445b19314a4d781a3c0d1c439f1e6d9be"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\argentina.json",
+      "bytes": 267411,
+      "sha256": "306d529df1af558eb420620e31f6cc84f71bd180d4bb0fe256ac51e2c86e49c8"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\australia.json",
+      "bytes": 267622,
+      "sha256": "add1aa273e77d6c102fb35ee7898df97e733db2c6f3a9d96dcb35754b68f715a"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\austria.json",
+      "bytes": 265956,
+      "sha256": "46a9154770c9574fc9f2cdf0c4b6ab7f1acb730179cf379cd5b78a8656b6ff46"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\bahrain.json",
+      "bytes": 266174,
+      "sha256": "6f244904807e4fc68f9f0bb2163134a4d71454f6a9eee0cab86359af28e5c258"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\belgium.json",
+      "bytes": 266889,
+      "sha256": "f816b80e08f9c3f6c48fac4010b9505d480b2484dcab9b48b5419c0eedbe08e1"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\brazil.json",
+      "bytes": 265943,
+      "sha256": "6b89bd49face3eb7e0f85c553ccfb867e16dccac080c6115a3d6c497c8b66037"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\canada.json",
+      "bytes": 265827,
+      "sha256": "604d43ff04147b09a6eea10ce8b9c32f5bccbda1a631928a652c03619822a066"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\china.json",
+      "bytes": 264899,
+      "sha256": "f1d013c83eb40eadf1dbfba7cd238e8813a87ed4fa04ac1002aee48219a13624"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\colombia.json",
+      "bytes": 266801,
+      "sha256": "4d6f25da30c8dfb9eb47f1460e97527d2652f17c221347ed2d8860a77493ec59"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\denmark.json",
+      "bytes": 266987,
+      "sha256": "43e75d896081f4f1f532c4c46ca466318bd2c34e835c8ea9f9f81c544f60c91c"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\egypt.json",
+      "bytes": 265307,
+      "sha256": "d8e7514ada593eafbd4fdd1d7ce95de0c43f706d5720df2a1bcedbb5817da9f6"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\estonia.json",
+      "bytes": 265185,
+      "sha256": "d655e0f1c7d194c1a9f7d8d0fe28fbc5d3815531169ac99185aecdcbd324f423"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\finland.json",
+      "bytes": 266413,
+      "sha256": "daa5f523021b39b9cfaa600427b6c8c52f25dc5b6aea60e267a55bd0964ff4a1"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\france.json",
+      "bytes": 265763,
+      "sha256": "06b685e8df6b0995e127a39c93f76b5fd9cb330220c95815bac275026bdd9275"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\germany.json",
+      "bytes": 266312,
+      "sha256": "141e97fc3e3b42f0a282e47a072ddef1267d8715b6159e3e20864732117e38b1"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\greece.json",
+      "bytes": 266047,
+      "sha256": "b5285e69f97ec0cb78a4480bd461368ad67a1e5eda51847a01583875494a6d9b"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\hong-kong-sar-china.json",
+      "bytes": 273237,
+      "sha256": "5212c33af3331272bf941e86fd5fb43ec2278ab2d4e88a47b4e7b7b00dcedde4"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\india.json",
+      "bytes": 264072,
+      "sha256": "4eff00ca8b6bcc4c70c49eff21506ac3f591459f87aee09eaa284fff965421ac"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\indonesia.json",
+      "bytes": 267726,
+      "sha256": "c00d964e2132a30c461fdad32521607e63225e8c80a9edd4bafe21a4ab811d8d"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\ireland.json",
+      "bytes": 266511,
+      "sha256": "ea8e2d125b4e7c5cf8c3af01c4eb2702991101210c522f81f37ce744fdde0741"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\israel.json",
+      "bytes": 265733,
+      "sha256": "ea4b3f67d2b0512cb821f11e81cd5fbd42f39812b6f6bd55706aa4e6a6fd779c"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\italy.json",
+      "bytes": 265436,
+      "sha256": "014c34ba58bdcad73a8171f2b5d2f7b58a3eb3fa469e44c9ed2ea3525a6ad406"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\japan.json",
+      "bytes": 265102,
+      "sha256": "3ff066ff3fe7dcad25cdf7000342a54ebbb38686b4e789ae421c597abfd19e58"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\kazakhstan.json",
+      "bytes": 267894,
+      "sha256": "eb2eb5550bf6dc2e249120960bc6652feb9430b107a60bd18f4aac41e1e136e9"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\kenya.json",
+      "bytes": 265702,
+      "sha256": "08571c5e8e9e625ec0bbc9eb368aa28d31ef2d68dc21019f188ed13c990042ff"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\latvia.json",
+      "bytes": 265682,
+      "sha256": "eea38c09a9761920f932ff4487f59242ff98e9760be6634735a5c78b760cc63b"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\lithuania.json",
+      "bytes": 267651,
+      "sha256": "0aeb017ce3264d1bee7869f8e0791bd06f188e4feabe73fab3f341e9c8997143"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\malaysia.json",
+      "bytes": 267154,
+      "sha256": "160d7646ce7bea88b9462eb0b8501706251012acb487c3d63c4666d543f8e3b9"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\mexico.json",
+      "bytes": 265968,
+      "sha256": "89126987d42981fdaa17da48a90e09bcf50feddddcbe024e829ccb0e028f521e"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\morocco.json",
+      "bytes": 266349,
+      "sha256": "5874b7452e9801a53fb7be90f210262267ec64d1c408a879d6fe66b3f20e9606"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\netherlands.json",
+      "bytes": 268591,
+      "sha256": "5094a24816f7b6ee2810e8d5179ef38099482c0f1d63bcffb381462222ff64c7"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\niger.json",
+      "bytes": 265486,
+      "sha256": "56d2746070689e377d7eccf994eb687df99c6f52ffe29814cf0dc18f281c6bc9"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\nigeria.json",
+      "bytes": 266320,
+      "sha256": "87af17050fa7c757ca60e9b315c6557afceb0062e5705e542303ce87b200b513"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\norway.json",
+      "bytes": 265623,
+      "sha256": "c24338c5f5cdab62eb72c17e2c485038079d9dd2f06890b788f655bf2c87bc41"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\oman.json",
+      "bytes": 264670,
+      "sha256": "14156f34353bd035455a85cc9891c375828ba7db9c34f529470aef5474bfd956"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\peru.json",
+      "bytes": 264748,
+      "sha256": "560a5802d8cbdbffc50f459625b9d9ad085eaeaa18db7df334e9599e4a0a3c26"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\philippines.json",
+      "bytes": 268702,
+      "sha256": "fe9c8a28b864602af7ed487dd8f0b3e453a6c03a75d8d7f6a06fbdc1568a40e1"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\poland.json",
+      "bytes": 265638,
+      "sha256": "0b2b23dceecd9abd9d3fe7697d90477f18df0546aa87c0bcf6abbf808e6df978"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\portugal.json",
+      "bytes": 266908,
+      "sha256": "7291885550e318606164bcb7cecb06d27254b2d053b83fee509fb7114e47368f"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\qatar.json",
+      "bytes": 265515,
+      "sha256": "349e724a1f48b8d25903ff3e16edf0d86cfca3c50ee8774158111476f2061d29"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\romania.json",
+      "bytes": 266322,
+      "sha256": "eac95a3ca377c81eb7dea47997cb6c69f688671ed300740197463c24ed3aa78a"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\saudi-arabia.json",
+      "bytes": 269710,
+      "sha256": "90ea1b2b5d19428780513f26ffc86d5df491f9b81b224e5c593612270369dcbb"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\singapore.json",
+      "bytes": 267145,
+      "sha256": "66e6b3927519ec45baad039d629927d49b848843c92cfd0d44ece1bae47a4080"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\south-africa.json",
+      "bytes": 269008,
+      "sha256": "0eefe669d93f40d93869e1d4f3efd073dfa87b1d4e3e8fee68b509e225cabea9"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\south-korea.json",
+      "bytes": 268797,
+      "sha256": "cdf41758cc6fbe162aced81a24d83de1ddaf228778d188fc2e996ec715851b65"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\spain.json",
+      "bytes": 265557,
+      "sha256": "1c18c5d869e4adb30e77a43d63ccbb31fdd58da333c583f2d0102575b2a34a0f"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\sweden.json",
+      "bytes": 265549,
+      "sha256": "4110bdb4989161ce1a33aba0400f3aca289f034a9fe678b21a77e0360309de84"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\switzerland.json",
+      "bytes": 268560,
+      "sha256": "9be8514e2d6ded1e1ed950886169999f31dddc25ce7169c17a62446996caf0cb"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\thailand.json",
+      "bytes": 265726,
+      "sha256": "8f1fcb5910ceb4a74e798e8596f1facbacf3b21515db015198588d802fbbdf2a"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\turkiye.json",
+      "bytes": 266566,
+      "sha256": "b132fc7b6114c53d990c856cb0f98f8672686b5118d1c54661ed3e0a8da0c355"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\ukraine.json",
+      "bytes": 266472,
+      "sha256": "50ae4fcd715fce13cd78542f4df3e88ac318ac850e3d7c73947580f2619dfcb6"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\united-arab-emirates.json",
+      "bytes": 273566,
+      "sha256": "c6561fc26250ac521eea5d09d3099a5d58af00d4d32c042325e2acc130365e80"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\united-kingdom.json",
+      "bytes": 270302,
+      "sha256": "f6c33ed8cc6cbd206ae208b31524db6b4c6eaffa6785660855e5a4514b32a612"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\united-states-of-america.json",
+      "bytes": 274249,
+      "sha256": "63cb0a76e7077961a1096c339b7db624a643dc7285ab28ea85f6b4887012da98"
+    },
+    {
+      "path": "data\\validated\\part2\\economies\\zimbabwe.json",
+      "bytes": 266743,
+      "sha256": "6254949db2e993cb10cdec1e251cf6c59048d680a2febd2b4b203d1b9d4fbe63"
+    },
+    {
+      "path": "data\\validated\\part2\\entity-relationships.json",
+      "bytes": 43156,
+      "sha256": "a6ad4559f876ed605cc0fafbf7e3b75eb760c63b4a13888e80a8ec8c4a765ae5"
+    },
+    {
+      "path": "data\\validated\\part2\\geographic-metadata.json",
+      "bytes": 23066,
+      "sha256": "d76e1ba1355c465c358a3088618526f68cd3f642cca339066eec3ee55b095180"
+    },
+    {
+      "path": "data\\validated\\part2\\global-benchmarks.json",
+      "bytes": 85831,
+      "sha256": "69b8b18aa6f7e6f0622706332a47428526a0be062178e3661af8d053a7258cf4"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\aerospace-and-defense.json",
+      "bytes": 270507,
+      "sha256": "b3f7b9006360e03bb448d18ff65635d7f06efedc9ecd941ff89551e4a4b91053"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\agriculture-food-and-beverage.json",
+      "bytes": 274563,
+      "sha256": "4de1004bf6afe1772d6e2de8122d82d3252b6258fd2f0c0cc190d65eeadf3f00"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\automotive.json",
+      "bytes": 266045,
+      "sha256": "5ad022a11a16fecd6550621527221bc41f179413020a1aca8e77d6b8bba1d919"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\aviation.json",
+      "bytes": 261554,
+      "sha256": "9e1f022fbb69a4bd9e00dcf59c0b8941816bbbfdcd46804023d599a30e85c28b"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\banking-and-capital-markets.json",
+      "bytes": 273646,
+      "sha256": "e131b97aa1b5657812203d44b3b8b4a481569fd97f5ad13f1649c583385baac8"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\care-personal-and-social-services.json",
+      "bytes": 275868,
+      "sha256": "d86a19320d38ce2da4f76ee716cda79c5f95da62f5781ace983558cd59492847"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\chemicals.json",
+      "bytes": 265782,
+      "sha256": "5c67cd7ffbd6dd02c8ab638ef9a327471530feea738d25c61b615bac59fc4c0c"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\consumer-goods-retail-and-wholesale.json",
+      "bytes": 277117,
+      "sha256": "a6e9ed058f58721db652fdc36102c7ad9760b3cafc9e16f2c0b73d5ec4c71d74"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\education-training-and-employment-services.json",
+      "bytes": 279189,
+      "sha256": "5e4fcbd2c4440e66f196cb2728816d03d39d82ba12e4938c6505fdf9a988928e"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\electricity.json",
+      "bytes": 266602,
+      "sha256": "8b1e22d9cf8ad457906f443e5c1ae2afbd5d95dde9f857f10457b5c49ab39539"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\electronics.json",
+      "bytes": 266945,
+      "sha256": "4c07e2d63d42cc05013d886362f025eb563b524b2052ad0d1a3e05f76b75c22b"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\energy-technology.json",
+      "bytes": 270120,
+      "sha256": "15bad6dad027cdf09207195500f8f23106a0c060eafc3aa709a6ca6346b07d2b"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\engineering-construction-and-built-environment.json",
+      "bytes": 280250,
+      "sha256": "7f16cfbce4ba1214960d0430e111e4f6fdb751907efb15a25ae1e2e59eeae61f"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\government-public-sector-and-nonprofit-organizations.json",
+      "bytes": 282515,
+      "sha256": "2d683aba77368073e82da6fb440e080c1886ea2b527603b979bf627f6851aa0c"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\healthcare.json",
+      "bytes": 266199,
+      "sha256": "388265e441af39a06d9899e5ee95ad5287da82e16750e15ece5f733cb6bac2e8"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\industrial-solutions-and-manufacturing.json",
+      "bytes": 277298,
+      "sha256": "0aa800925380b91abac125a40ad535c4964c35cae5b4c552602dd69de43fcec4"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\information-and-technology-services.json",
+      "bytes": 276407,
+      "sha256": "f1fce78d3f2c33103f2e7a3d7ff77d971cdd17fd933a387a1eec80caf5f0fae2"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\institutional-and-private-investors.json",
+      "bytes": 260508,
+      "sha256": "fb1d0f86dd8c1c3b3597b4db6b5f102a17acc2e01d59148b8eae8a5a9b1686e2"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\insurance-and-asset-management.json",
+      "bytes": 274745,
+      "sha256": "4ef62fc5ab7fd001b2d4f2bc8e8dbbbedbf6ed61f1be3f01212f3d7851920db6"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\media-entertainment-and-sport.json",
+      "bytes": 274416,
+      "sha256": "2d0da1e9952dd912004746834de7506cede00a106805adc0df57f6ba4317ec98"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\mining-and-metals.json",
+      "bytes": 270449,
+      "sha256": "c0705a192e3748fe7f00e1508f22fff16188835cbd66fde8c677c362ff48d681"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\oil-and-gas.json",
+      "bytes": 266729,
+      "sha256": "74a13534cd9106f50f8bad034ecba4915a1380fecae64a06160099b996e6203c"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\professional-services.json",
+      "bytes": 271954,
+      "sha256": "ba13f1c85e47f0f3bcf776b4e2cbeb3c75b56a2c8f3e85990adb669fe9962b09"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\real-estate.json",
+      "bytes": 266714,
+      "sha256": "83cb01dcd69dc932e6dd2373d20604734a894276f1ced8855279a9cfdd3b65e8"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\supply-chain-logistics-and-transportation.json",
+      "bytes": 278867,
+      "sha256": "b0cee88e2e431b63def1949cb7b536ec20bee4d9767da8f4d0a0ff8b61ad0bd7"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\telecommunications.json",
+      "bytes": 270454,
+      "sha256": "96cb3e40044d994c1675128f505ab2d65d41a504911a1c95c848c45071f71eb3"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\travel-and-tourism.json",
+      "bytes": 270685,
+      "sha256": "f62d2b995858eeea09eccf33b9209012e02ca7cdb031b09c4edfb41ae3fbb2e0"
+    },
+    {
+      "path": "data\\validated\\part2\\industries\\water-and-waste-management.json",
+      "bytes": 250763,
+      "sha256": "c1628ff459e64ab9436de253c4549d2b6fbc633c57a9f2b8b3579106a5faea68"
+    },
+    {
+      "path": "data\\validated\\part2\\metric-registry.json",
+      "bytes": 32115,
+      "sha256": "5f0428c5a5c4784821e38040a6ee22edcef6c4f2ee427c46087b55e5b202df7f"
+    },
+    {
+      "path": "data\\validated\\part2\\profile-registry.json",
+      "bytes": 136037,
+      "sha256": "6aab52306cd2d47aa2860dbc0c4161f0bcec3e43f6eee757b4a056b29a260ec9"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\central-asia.json",
+      "bytes": 263230,
+      "sha256": "5900c2da006a53295122303a150f4e35e1b008c2d0726050ba45e604ffe42e06"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\eastern-asia.json",
+      "bytes": 264569,
+      "sha256": "f7dc878156e7abc975a27b62202176ae5c49e1c01f1503fc512c528cf88d2fc3"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\europe.json",
+      "bytes": 261435,
+      "sha256": "23707ce3e999cc03734465f018bfb7e7cb6d62a146f0a7be78ad916293d907ab"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\latin-america-and-the-caribbean.json",
+      "bytes": 272185,
+      "sha256": "e20ae131ff07cf3dda559407dbbb5c2a1ad0e3cde2e43392ddbe688bb5ee7b37"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\middle-east-and-northern-africa.json",
+      "bytes": 272565,
+      "sha256": "8fd15cc4b6f8a7881fec62aacb59125a6feed307049db661cdfbbbe175ea68b0"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\northern-america.json",
+      "bytes": 267123,
+      "sha256": "b092a5f19293e2cdc52c2f8c2c8e4a97dfca60af6e8e49951af7435e9cc54d0c"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\south-eastern-asia.json",
+      "bytes": 268209,
+      "sha256": "0ac474c332f7ff04a80158697ab79d3de8021fc4effe20a1336093afaad50ba1"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\southern-asia.json",
+      "bytes": 265195,
+      "sha256": "aa58d86d98915a8d7aefa92d4a7f3a288b1a65a0b61ef8be537f68fc6175ec14"
+    },
+    {
+      "path": "data\\validated\\part2\\regions\\sub-saharan-africa.json",
+      "bytes": 268001,
+      "sha256": "288428ed57eaf127c24275ada23085f4edef9038cfdc5f4cc6ba27aa5fda5eaf"
+    }
+  ]
+}

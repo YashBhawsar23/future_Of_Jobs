@@ -1,0 +1,769 @@
+{
+  "totalProfiles": 109,
+  "anomalies": [],
+  "profiles": [
+    {
+      "type": "Economy profile",
+      "name": "Argentina",
+      "pages": "119-120",
+      "p1Drawings": 168,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Australia",
+      "pages": "121-122",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Austria",
+      "pages": "123-124",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Bahrain",
+      "pages": "125-126",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Belgium",
+      "pages": "127-128",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Brazil",
+      "pages": "129-130",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Canada",
+      "pages": "131-132",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "China",
+      "pages": "133-134",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Colombia",
+      "pages": "135-136",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Denmark",
+      "pages": "137-138",
+      "p1Drawings": 172,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Egypt",
+      "pages": "139-140",
+      "p1Drawings": 168,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Estonia",
+      "pages": "141-142",
+      "p1Drawings": 169,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Finland",
+      "pages": "143-144",
+      "p1Drawings": 169,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "France",
+      "pages": "145-146",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Germany",
+      "pages": "147-148",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Greece",
+      "pages": "149-150",
+      "p1Drawings": 169,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Hong Kong SAR, China",
+      "pages": "151-152",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "India",
+      "pages": "153-154",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Indonesia",
+      "pages": "155-156",
+      "p1Drawings": 168,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Ireland",
+      "pages": "157-158",
+      "p1Drawings": 171,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Israel",
+      "pages": "159-160",
+      "p1Drawings": 168,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Italy",
+      "pages": "161-162",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Japan",
+      "pages": "163-164",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Kazakhstan",
+      "pages": "165-166",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Kenya",
+      "pages": "167-168",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Latvia",
+      "pages": "169-170",
+      "p1Drawings": 169,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Lithuania",
+      "pages": "171-172",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Malaysia",
+      "pages": "173-174",
+      "p1Drawings": 170,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Mexico",
+      "pages": "175-176",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Morocco",
+      "pages": "177-178",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Netherlands",
+      "pages": "179-180",
+      "p1Drawings": 168,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Niger",
+      "pages": "181-182",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Nigeria",
+      "pages": "183-184",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Norway",
+      "pages": "185-186",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Oman",
+      "pages": "187-188",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Peru",
+      "pages": "189-190",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Philippines",
+      "pages": "191-192",
+      "p1Drawings": 168,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Poland",
+      "pages": "193-194",
+      "p1Drawings": 172,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Portugal",
+      "pages": "195-196",
+      "p1Drawings": 170,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Qatar",
+      "pages": "197-198",
+      "p1Drawings": 171,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Romania",
+      "pages": "199-200",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Saudi Arabia",
+      "pages": "201-202",
+      "p1Drawings": 170,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Singapore",
+      "pages": "203-204",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "South Africa",
+      "pages": "205-206",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "South Korea",
+      "pages": "207-208",
+      "p1Drawings": 170,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Economy profile",
+      "name": "Spain",
+      "pages": "209-210",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Sweden",
+      "pages": "211-212",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Switzerland",
+      "pages": "213-214",
+      "p1Drawings": 168,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Thailand",
+      "pages": "215-216",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Türkiye",
+      "pages": "217-218",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Ukraine",
+      "pages": "219-220",
+      "p1Drawings": 168,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "United Arab Emirates",
+      "pages": "221-222",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "United Kingdom",
+      "pages": "223-224",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "United States of America",
+      "pages": "225-226",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Economy profile",
+      "name": "Zimbabwe",
+      "pages": "227-228",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Central Asia",
+      "pages": "230-231",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Eastern Asia",
+      "pages": "232-233",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Europe",
+      "pages": "234-235",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Latin America and the Caribbean",
+      "pages": "236-237",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Middle East and Northern Africa",
+      "pages": "238-239",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Northern America",
+      "pages": "240-241",
+      "p1Drawings": 171,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Region profile",
+      "name": "South-eastern Asia",
+      "pages": "242-243",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Southern Asia",
+      "pages": "244-245",
+      "p1Drawings": 168,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Region profile",
+      "name": "Sub-Saharan Africa",
+      "pages": "246-247",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Aerospace and defense",
+      "pages": "249-250",
+      "p1Drawings": 169,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Industry profile",
+      "name": "Agriculture, food and beverage",
+      "pages": "251-252",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Automotive",
+      "pages": "253-254",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Aviation",
+      "pages": "255-256",
+      "p1Drawings": 166,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Banking and capital markets",
+      "pages": "257-258",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Care, personal and social services",
+      "pages": "259-260",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Chemicals",
+      "pages": "261-262",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Consumer goods, retail and wholesale",
+      "pages": "263-264",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Education, training and employment services",
+      "pages": "265-266",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Electricity",
+      "pages": "267-268",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Electronics",
+      "pages": "269-270",
+      "p1Drawings": 169,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Industry profile",
+      "name": "Energy technology",
+      "pages": "271-272",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Engineering, construction and built environment",
+      "pages": "273-274",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Government, public sector and nonprofit organizations",
+      "pages": "275-276",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Healthcare",
+      "pages": "277-278",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Industrial solutions and manufacturing",
+      "pages": "279-280",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Information and technology services",
+      "pages": "281-282",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Institutional and private investors",
+      "pages": "283-284",
+      "p1Drawings": 158,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Insurance and asset management",
+      "pages": "285-286",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Media, entertainment and sport",
+      "pages": "287-288",
+      "p1Drawings": 171,
+      "p2Drawings": 319
+    },
+    {
+      "type": "Industry profile",
+      "name": "Mining and metals",
+      "pages": "289-290",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Oil and gas",
+      "pages": "291-292",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Professional services",
+      "pages": "293-294",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Real estate",
+      "pages": "295-296",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Supply chain, logistics and transportation",
+      "pages": "297-298",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Telecommunications",
+      "pages": "299-300",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Travel and tourism",
+      "pages": "301-302",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry profile",
+      "name": "Water and waste management",
+      "pages": "303-304",
+      "p1Drawings": 152,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Advanced industrials",
+      "pages": "306-307",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Built environment",
+      "pages": "308-309",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Chemicals and advanced materials",
+      "pages": "310-311",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Communication and technology",
+      "pages": "312-313",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Consumers",
+      "pages": "314-315",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Electric power",
+      "pages": "316-317",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Financial services",
+      "pages": "318-319",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Fuels and conventional energy",
+      "pages": "320-321",
+      "p1Drawings": 169,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Government, public sector and nonprofit organizations",
+      "pages": "322-323",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Healthcare",
+      "pages": "324-325",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Investors",
+      "pages": "326-327",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Media and entertainment",
+      "pages": "328-329",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Mining and metals",
+      "pages": "330-331",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Professional services",
+      "pages": "332-333",
+      "p1Drawings": 170,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Talent",
+      "pages": "334-335",
+      "p1Drawings": 171,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Transport",
+      "pages": "336-337",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    },
+    {
+      "type": "Industry cluster profile",
+      "name": "Travel and tourism",
+      "pages": "338-339",
+      "p1Drawings": 172,
+      "p2Drawings": 320
+    }
+  ]
+}

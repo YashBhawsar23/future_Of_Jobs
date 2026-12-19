@@ -1,0 +1,2236 @@
+{
+  "generatedAt": "2026-12-14T05:14:34Z",
+  "totalProfiles": 109,
+  "all15MetricGroupsExtractedCount": 109,
+  "fewerThan6KeyRolesProfiles": [
+    "IND-INSTITUTIONAL-AND--082",
+    "IND-WATER-AND-WASTE-MA-092"
+  ],
+  "profiles": [
+    {
+      "profileId": "ECON-ARGENTINA-001",
+      "name": "Argentina",
+      "type": "economy",
+      "sourcePages": [
+        119,
+        120
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-AUSTRALIA-002",
+      "name": "Australia",
+      "type": "economy",
+      "sourcePages": [
+        121,
+        122
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-AUSTRIA-003",
+      "name": "Austria",
+      "type": "economy",
+      "sourcePages": [
+        123,
+        124
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-BAHRAIN-004",
+      "name": "Bahrain",
+      "type": "economy",
+      "sourcePages": [
+        125,
+        126
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-BELGIUM-005",
+      "name": "Belgium",
+      "type": "economy",
+      "sourcePages": [
+        127,
+        128
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-BRAZIL-006",
+      "name": "Brazil",
+      "type": "economy",
+      "sourcePages": [
+        129,
+        130
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-CANADA-007",
+      "name": "Canada",
+      "type": "economy",
+      "sourcePages": [
+        131,
+        132
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-CHINA-008",
+      "name": "China",
+      "type": "economy",
+      "sourcePages": [
+        133,
+        134
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-COLOMBIA-009",
+      "name": "Colombia",
+      "type": "economy",
+      "sourcePages": [
+        135,
+        136
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-DENMARK-010",
+      "name": "Denmark",
+      "type": "economy",
+      "sourcePages": [
+        137,
+        138
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-EGYPT-011",
+      "name": "Egypt",
+      "type": "economy",
+      "sourcePages": [
+        139,
+        140
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-ESTONIA-012",
+      "name": "Estonia",
+      "type": "economy",
+      "sourcePages": [
+        141,
+        142
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-FINLAND-013",
+      "name": "Finland",
+      "type": "economy",
+      "sourcePages": [
+        143,
+        144
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-FRANCE-014",
+      "name": "France",
+      "type": "economy",
+      "sourcePages": [
+        145,
+        146
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-GERMANY-015",
+      "name": "Germany",
+      "type": "economy",
+      "sourcePages": [
+        147,
+        148
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-GREECE-016",
+      "name": "Greece",
+      "type": "economy",
+      "sourcePages": [
+        149,
+        150
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-HONG-KONG-SAR-CHIN-017",
+      "name": "Hong Kong SAR, China",
+      "type": "economy",
+      "sourcePages": [
+        151,
+        152
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-INDIA-018",
+      "name": "India",
+      "type": "economy",
+      "sourcePages": [
+        153,
+        154
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "visually_verified"
+    },
+    {
+      "profileId": "ECON-INDONESIA-019",
+      "name": "Indonesia",
+      "type": "economy",
+      "sourcePages": [
+        155,
+        156
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-IRELAND-020",
+      "name": "Ireland",
+      "type": "economy",
+      "sourcePages": [
+        157,
+        158
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-ISRAEL-021",
+      "name": "Israel",
+      "type": "economy",
+      "sourcePages": [
+        159,
+        160
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-ITALY-022",
+      "name": "Italy",
+      "type": "economy",
+      "sourcePages": [
+        161,
+        162
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-JAPAN-023",
+      "name": "Japan",
+      "type": "economy",
+      "sourcePages": [
+        163,
+        164
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-KAZAKHSTAN-024",
+      "name": "Kazakhstan",
+      "type": "economy",
+      "sourcePages": [
+        165,
+        166
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-KENYA-025",
+      "name": "Kenya",
+      "type": "economy",
+      "sourcePages": [
+        167,
+        168
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-LATVIA-026",
+      "name": "Latvia",
+      "type": "economy",
+      "sourcePages": [
+        169,
+        170
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-LITHUANIA-027",
+      "name": "Lithuania",
+      "type": "economy",
+      "sourcePages": [
+        171,
+        172
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-MALAYSIA-028",
+      "name": "Malaysia",
+      "type": "economy",
+      "sourcePages": [
+        173,
+        174
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-MEXICO-029",
+      "name": "Mexico",
+      "type": "economy",
+      "sourcePages": [
+        175,
+        176
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-MOROCCO-030",
+      "name": "Morocco",
+      "type": "economy",
+      "sourcePages": [
+        177,
+        178
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-NETHERLANDS-031",
+      "name": "Netherlands",
+      "type": "economy",
+      "sourcePages": [
+        179,
+        180
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-NIGER-032",
+      "name": "Niger",
+      "type": "economy",
+      "sourcePages": [
+        181,
+        182
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-NIGERIA-033",
+      "name": "Nigeria",
+      "type": "economy",
+      "sourcePages": [
+        183,
+        184
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-NORWAY-034",
+      "name": "Norway",
+      "type": "economy",
+      "sourcePages": [
+        185,
+        186
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-OMAN-035",
+      "name": "Oman",
+      "type": "economy",
+      "sourcePages": [
+        187,
+        188
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-PERU-036",
+      "name": "Peru",
+      "type": "economy",
+      "sourcePages": [
+        189,
+        190
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-PHILIPPINES-037",
+      "name": "Philippines",
+      "type": "economy",
+      "sourcePages": [
+        191,
+        192
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-POLAND-038",
+      "name": "Poland",
+      "type": "economy",
+      "sourcePages": [
+        193,
+        194
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-PORTUGAL-039",
+      "name": "Portugal",
+      "type": "economy",
+      "sourcePages": [
+        195,
+        196
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-QATAR-040",
+      "name": "Qatar",
+      "type": "economy",
+      "sourcePages": [
+        197,
+        198
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-ROMANIA-041",
+      "name": "Romania",
+      "type": "economy",
+      "sourcePages": [
+        199,
+        200
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-SAUDI-ARABIA-042",
+      "name": "Saudi Arabia",
+      "type": "economy",
+      "sourcePages": [
+        201,
+        202
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-SINGAPORE-043",
+      "name": "Singapore",
+      "type": "economy",
+      "sourcePages": [
+        203,
+        204
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-SOUTH-AFRICA-044",
+      "name": "South Africa",
+      "type": "economy",
+      "sourcePages": [
+        205,
+        206
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-SOUTH-KOREA-045",
+      "name": "South Korea",
+      "type": "economy",
+      "sourcePages": [
+        207,
+        208
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-SPAIN-046",
+      "name": "Spain",
+      "type": "economy",
+      "sourcePages": [
+        209,
+        210
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-SWEDEN-047",
+      "name": "Sweden",
+      "type": "economy",
+      "sourcePages": [
+        211,
+        212
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-SWITZERLAND-048",
+      "name": "Switzerland",
+      "type": "economy",
+      "sourcePages": [
+        213,
+        214
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-THAILAND-049",
+      "name": "Thailand",
+      "type": "economy",
+      "sourcePages": [
+        215,
+        216
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-TURKIYE-050",
+      "name": "Türkiye",
+      "type": "economy",
+      "sourcePages": [
+        217,
+        218
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-UKRAINE-051",
+      "name": "Ukraine",
+      "type": "economy",
+      "sourcePages": [
+        219,
+        220
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-UNITED-ARAB-EMIRAT-052",
+      "name": "United Arab Emirates",
+      "type": "economy",
+      "sourcePages": [
+        221,
+        222
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-UNITED-KINGDOM-053",
+      "name": "United Kingdom",
+      "type": "economy",
+      "sourcePages": [
+        223,
+        224
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-UNITED-STATES-OF-A-054",
+      "name": "United States of America",
+      "type": "economy",
+      "sourcePages": [
+        225,
+        226
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "ECON-ZIMBABWE-055",
+      "name": "Zimbabwe",
+      "type": "economy",
+      "sourcePages": [
+        227,
+        228
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-CENTRAL-ASIA-056",
+      "name": "Central Asia",
+      "type": "region",
+      "sourcePages": [
+        230,
+        231
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "visually_verified"
+    },
+    {
+      "profileId": "REG-EASTERN-ASIA-057",
+      "name": "Eastern Asia",
+      "type": "region",
+      "sourcePages": [
+        232,
+        233
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-EUROPE-058",
+      "name": "Europe",
+      "type": "region",
+      "sourcePages": [
+        234,
+        235
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-LATIN-AMERICA-AND--059",
+      "name": "Latin America and the Caribbean",
+      "type": "region",
+      "sourcePages": [
+        236,
+        237
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-MIDDLE-EAST-AND-NO-060",
+      "name": "Middle East and Northern Africa",
+      "type": "region",
+      "sourcePages": [
+        238,
+        239
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-NORTHERN-AMERICA-061",
+      "name": "Northern America",
+      "type": "region",
+      "sourcePages": [
+        240,
+        241
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-SOUTH-EASTERN-ASIA-062",
+      "name": "South-eastern Asia",
+      "type": "region",
+      "sourcePages": [
+        242,
+        243
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-SOUTHERN-ASIA-063",
+      "name": "Southern Asia",
+      "type": "region",
+      "sourcePages": [
+        244,
+        245
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "REG-SUB-SAHARAN-AFRICA-064",
+      "name": "Sub-Saharan Africa",
+      "type": "region",
+      "sourcePages": [
+        246,
+        247
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-AEROSPACE-AND-DEFE-065",
+      "name": "Aerospace and defense",
+      "type": "industry",
+      "sourcePages": [
+        249,
+        250
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "visually_verified"
+    },
+    {
+      "profileId": "IND-AGRICULTURE-FOOD-A-066",
+      "name": "Agriculture, food and beverage",
+      "type": "industry",
+      "sourcePages": [
+        251,
+        252
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-AUTOMOTIVE-067",
+      "name": "Automotive",
+      "type": "industry",
+      "sourcePages": [
+        253,
+        254
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-AVIATION-068",
+      "name": "Aviation",
+      "type": "industry",
+      "sourcePages": [
+        255,
+        256
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 216,
+      "publishedRecords": 76,
+      "geometryEstimatedRecords": 138,
+      "missingOrUnavailableRecords": 2,
+      "unresolvedEntityLabels": [
+        "Commercial pilots",
+        "Flight attendants"
+      ],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-BANKING-AND-CAPITA-069",
+      "name": "Banking and capital markets",
+      "type": "industry",
+      "sourcePages": [
+        257,
+        258
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-CARE-PERSONAL-AND--070",
+      "name": "Care, personal and social services",
+      "type": "industry",
+      "sourcePages": [
+        259,
+        260
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-CHEMICALS-071",
+      "name": "Chemicals",
+      "type": "industry",
+      "sourcePages": [
+        261,
+        262
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-CONSUMER-GOODS-RET-072",
+      "name": "Consumer goods, retail and wholesale",
+      "type": "industry",
+      "sourcePages": [
+        263,
+        264
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-EDUCATION-TRAINING-073",
+      "name": "Education, training and employment services",
+      "type": "industry",
+      "sourcePages": [
+        265,
+        266
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-ELECTRICITY-074",
+      "name": "Electricity",
+      "type": "industry",
+      "sourcePages": [
+        267,
+        268
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-ELECTRONICS-075",
+      "name": "Electronics",
+      "type": "industry",
+      "sourcePages": [
+        269,
+        270
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-ENERGY-TECHNOLOGY-076",
+      "name": "Energy technology",
+      "type": "industry",
+      "sourcePages": [
+        271,
+        272
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-ENGINEERING-CONSTR-077",
+      "name": "Engineering, construction and built environment",
+      "type": "industry",
+      "sourcePages": [
+        273,
+        274
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-GOVERNMENT-PUBLIC--078",
+      "name": "Government, public sector and nonprofit organizations",
+      "type": "industry",
+      "sourcePages": [
+        275,
+        276
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-HEALTHCARE-079",
+      "name": "Healthcare",
+      "type": "industry",
+      "sourcePages": [
+        277,
+        278
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-INDUSTRIAL-SOLUTIO-080",
+      "name": "Industrial solutions and manufacturing",
+      "type": "industry",
+      "sourcePages": [
+        279,
+        280
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-INFORMATION-AND-TE-081",
+      "name": "Information and technology services",
+      "type": "industry",
+      "sourcePages": [
+        281,
+        282
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-INSTITUTIONAL-AND--082",
+      "name": "Institutional and private investors",
+      "type": "industry",
+      "sourcePages": [
+        283,
+        284
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 4,
+      "totalProvenanceRecords": 206,
+      "publishedRecords": 74,
+      "geometryEstimatedRecords": 132,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Only 4 key roles met statistical reporting threshold on p. 283 (standard is 6)."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-INSURANCE-AND-ASSE-083",
+      "name": "Insurance and asset management",
+      "type": "industry",
+      "sourcePages": [
+        285,
+        286
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-MEDIA-ENTERTAINMEN-084",
+      "name": "Media, entertainment and sport",
+      "type": "industry",
+      "sourcePages": [
+        287,
+        288
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-MINING-AND-METALS-085",
+      "name": "Mining and metals",
+      "type": "industry",
+      "sourcePages": [
+        289,
+        290
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-OIL-AND-GAS-086",
+      "name": "Oil and gas",
+      "type": "industry",
+      "sourcePages": [
+        291,
+        292
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-PROFESSIONAL-SERVI-087",
+      "name": "Professional services",
+      "type": "industry",
+      "sourcePages": [
+        293,
+        294
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-REAL-ESTATE-088",
+      "name": "Real estate",
+      "type": "industry",
+      "sourcePages": [
+        295,
+        296
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-SUPPLY-CHAIN-LOGIS-089",
+      "name": "Supply chain, logistics and transportation",
+      "type": "industry",
+      "sourcePages": [
+        297,
+        298
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-TELECOMMUNICATIONS-090",
+      "name": "Telecommunications",
+      "type": "industry",
+      "sourcePages": [
+        299,
+        300
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-TRAVEL-AND-TOURISM-091",
+      "name": "Travel and tourism",
+      "type": "industry",
+      "sourcePages": [
+        301,
+        302
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "IND-WATER-AND-WASTE-MA-092",
+      "name": "Water and waste management",
+      "type": "industry",
+      "sourcePages": [
+        303,
+        304
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 3,
+      "totalProvenanceRecords": 200,
+      "publishedRecords": 72,
+      "geometryEstimatedRecords": 128,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [
+        "Only 3 key roles met statistical reporting threshold on p. 303 (standard is 6)."
+      ],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-ADVANCED-INDUSTRIA-093",
+      "name": "Advanced industrials",
+      "type": "industry_cluster",
+      "sourcePages": [
+        306,
+        307
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "visually_verified"
+    },
+    {
+      "profileId": "CLUST-BUILT-ENVIRONMENT-094",
+      "name": "Built environment",
+      "type": "industry_cluster",
+      "sourcePages": [
+        308,
+        309
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-CHEMICALS-AND-ADVA-095",
+      "name": "Chemicals and advanced materials",
+      "type": "industry_cluster",
+      "sourcePages": [
+        310,
+        311
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-COMMUNICATION-AND--096",
+      "name": "Communication and technology",
+      "type": "industry_cluster",
+      "sourcePages": [
+        312,
+        313
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-CONSUMERS-097",
+      "name": "Consumers",
+      "type": "industry_cluster",
+      "sourcePages": [
+        314,
+        315
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-ELECTRIC-POWER-098",
+      "name": "Electric power",
+      "type": "industry_cluster",
+      "sourcePages": [
+        316,
+        317
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-FINANCIAL-SERVICES-099",
+      "name": "Financial services",
+      "type": "industry_cluster",
+      "sourcePages": [
+        318,
+        319
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-FUELS-AND-CONVENTI-100",
+      "name": "Fuels and conventional energy",
+      "type": "industry_cluster",
+      "sourcePages": [
+        320,
+        321
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-GOVERNMENT-PUBLIC--101",
+      "name": "Government, public sector and nonprofit organizations",
+      "type": "industry_cluster",
+      "sourcePages": [
+        322,
+        323
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-HEALTHCARE-102",
+      "name": "Healthcare",
+      "type": "industry_cluster",
+      "sourcePages": [
+        324,
+        325
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-INVESTORS-103",
+      "name": "Investors",
+      "type": "industry_cluster",
+      "sourcePages": [
+        326,
+        327
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-MEDIA-AND-ENTERTAI-104",
+      "name": "Media and entertainment",
+      "type": "industry_cluster",
+      "sourcePages": [
+        328,
+        329
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-MINING-AND-METALS-105",
+      "name": "Mining and metals",
+      "type": "industry_cluster",
+      "sourcePages": [
+        330,
+        331
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-PROFESSIONAL-SERVI-106",
+      "name": "Professional services",
+      "type": "industry_cluster",
+      "sourcePages": [
+        332,
+        333
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-TALENT-107",
+      "name": "Talent",
+      "type": "industry_cluster",
+      "sourcePages": [
+        334,
+        335
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-TRANSPORT-108",
+      "name": "Transport",
+      "type": "industry_cluster",
+      "sourcePages": [
+        336,
+        337
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    },
+    {
+      "profileId": "CLUST-TRAVEL-AND-TOURISM-109",
+      "name": "Travel and tourism",
+      "type": "industry_cluster",
+      "sourcePages": [
+        338,
+        339
+      ],
+      "expectedMetricGroups": 15,
+      "extractedMetricGroups": 15,
+      "expectedKeyRoles": 6,
+      "extractedKeyRoles": 6,
+      "totalProvenanceRecords": 218,
+      "publishedRecords": 78,
+      "geometryEstimatedRecords": 140,
+      "missingOrUnavailableRecords": 0,
+      "unresolvedEntityLabels": [],
+      "exceptions": [],
+      "verificationStatus": "automatically_validated"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-14T05:17:24Z",
+  "datasetVersion": "2027.2.0-stage2b",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "scripts": [
+    "scripts/extraction/extract_part2_profiles.py",
+    "scripts/transformation/integrate_part2.py",
+    "scripts/audit/render_part2_samples.py",
+    "scripts/validation/audit_consolidated.py"
+  ],
+  "totalProfiles": 109,
+  "byProfileType": {
+    "economy": {
+      "profiles": 55,
+      "provenanceRecords": 11990,
+      "explicitPublished": 4290,
+      "geometryEstimated": 7700,
+      "unavailable": 0,
+      "automaticallyValidatedRecords": 11336,
+      "visuallyVerifiedProfiles": 3,
+      "visuallyVerifiedRecords": 654
+    },
+    "region": {
+      "profiles": 9,
+      "provenanceRecords": 1962,
+      "explicitPublished": 702,
+      "geometryEstimated": 1260,
+      "unavailable": 0,
+      "automaticallyValidatedRecords": 1744,
+      "visuallyVerifiedProfiles": 1,
+      "visuallyVerifiedRecords": 218
+    },
+    "industry": {
+      "profiles": 28,
+      "provenanceRecords": 6072,
+      "explicitPublished": 2172,
+      "geometryEstimated": 3898,
+      "unavailable": 2,
+      "automaticallyValidatedRecords": 5232,
+      "visuallyVerifiedProfiles": 4,
+      "visuallyVerifiedRecords": 840
+    },
+    "industry_cluster": {
+      "profiles": 17,
+      "provenanceRecords": 3706,
+      "explicitPublished": 1326,
+      "geometryEstimated": 2380,
+      "unavailable": 0,
+      "automaticallyValidatedRecords": 3270,
+      "visuallyVerifiedProfiles": 2,
+      "visuallyVerifiedRecords": 436
+    }
+  },
+  "part2Totals": {
+    "provenanceRecords": 23730,
+    "byExtractionMethod": {
+      "explicit_text": 7194,
+      "vector_geometry": 15238,
+      "chart_label": 1298
+    },
+    "byPrecision": {
+      "explicitly_published": 8490,
+      "geometry_estimated": 15238,
+      "unavailable": 2
+    },
+    "byVerificationStatus": {
+      "automatically_validated": 21582,
+      "visually_verified": 2148
+    }
+  }
+}

@@ -1,0 +1,4496 @@
+{
+  "datasetId": "DS-PROFILE-REGISTRY",
+  "datasetVersion": "2027.2.0-stage2b",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T05:14:20Z",
+  "description": "Canonical registry of all 109 Part II profiles (55 economies, 9 regions, 28 industries, 17 industry clusters).",
+  "totalProfiles": 109,
+  "countsByType": {
+    "economy": 55,
+    "region": 9,
+    "industry": 28,
+    "industry_cluster": 17
+  },
+  "profiles": [
+    {
+      "profileId": "ECON-ARGENTINA-001",
+      "slug": "argentina",
+      "name": "Argentina",
+      "type": "economy",
+      "sourcePages": [
+        119,
+        120
+      ],
+      "sourceOrder": 1,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Latin America and the Caribbean",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-AUSTRALIA-002",
+      "slug": "australia",
+      "name": "Australia",
+      "type": "economy",
+      "sourcePages": [
+        121,
+        122
+      ],
+      "sourceOrder": 2,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Oceania (not among 9 WEF profiled regions)",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-AUSTRIA-003",
+      "slug": "austria",
+      "name": "Austria",
+      "type": "economy",
+      "sourcePages": [
+        123,
+        124
+      ],
+      "sourceOrder": 3,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-BAHRAIN-004",
+      "slug": "bahrain",
+      "name": "Bahrain",
+      "type": "economy",
+      "sourcePages": [
+        125,
+        126
+      ],
+      "sourceOrder": 4,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-BELGIUM-005",
+      "slug": "belgium",
+      "name": "Belgium",
+      "type": "economy",
+      "sourcePages": [
+        127,
+        128
+      ],
+      "sourceOrder": 5,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-BRAZIL-006",
+      "slug": "brazil",
+      "name": "Brazil",
+      "type": "economy",
+      "sourcePages": [
+        129,
+        130
+      ],
+      "sourceOrder": 6,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Latin America and the Caribbean",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-CANADA-007",
+      "slug": "canada",
+      "name": "Canada",
+      "type": "economy",
+      "sourcePages": [
+        131,
+        132
+      ],
+      "sourceOrder": 7,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Northern America",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-CHINA-008",
+      "slug": "china",
+      "name": "China",
+      "type": "economy",
+      "sourcePages": [
+        133,
+        134
+      ],
+      "sourceOrder": 8,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-COLOMBIA-009",
+      "slug": "colombia",
+      "name": "Colombia",
+      "type": "economy",
+      "sourcePages": [
+        135,
+        136
+      ],
+      "sourceOrder": 9,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Latin America and the Caribbean",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-DENMARK-010",
+      "slug": "denmark",
+      "name": "Denmark",
+      "type": "economy",
+      "sourcePages": [
+        137,
+        138
+      ],
+      "sourceOrder": 10,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-EGYPT-011",
+      "slug": "egypt",
+      "name": "Egypt",
+      "type": "economy",
+      "sourcePages": [
+        139,
+        140
+      ],
+      "sourceOrder": 11,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-ESTONIA-012",
+      "slug": "estonia",
+      "name": "Estonia",
+      "type": "economy",
+      "sourcePages": [
+        141,
+        142
+      ],
+      "sourceOrder": 12,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-FINLAND-013",
+      "slug": "finland",
+      "name": "Finland",
+      "type": "economy",
+      "sourcePages": [
+        143,
+        144
+      ],
+      "sourceOrder": 13,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-FRANCE-014",
+      "slug": "france",
+      "name": "France",
+      "type": "economy",
+      "sourcePages": [
+        145,
+        146
+      ],
+      "sourceOrder": 14,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-GERMANY-015",
+      "slug": "germany",
+      "name": "Germany",
+      "type": "economy",
+      "sourcePages": [
+        147,
+        148
+      ],
+      "sourceOrder": 15,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-GREECE-016",
+      "slug": "greece",
+      "name": "Greece",
+      "type": "economy",
+      "sourcePages": [
+        149,
+        150
+      ],
+      "sourceOrder": 16,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-HONG-KONG-SAR-CHIN-017",
+      "slug": "hong-kong-sar-china",
+      "name": "Hong Kong SAR, China",
+      "type": "economy",
+      "sourcePages": [
+        151,
+        152
+      ],
+      "sourceOrder": 17,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-INDIA-018",
+      "slug": "india",
+      "name": "India",
+      "type": "economy",
+      "sourcePages": [
+        153,
+        154
+      ],
+      "sourceOrder": 18,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Southern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-INDONESIA-019",
+      "slug": "indonesia",
+      "name": "Indonesia",
+      "type": "economy",
+      "sourcePages": [
+        155,
+        156
+      ],
+      "sourceOrder": 19,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "South-eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-IRELAND-020",
+      "slug": "ireland",
+      "name": "Ireland",
+      "type": "economy",
+      "sourcePages": [
+        157,
+        158
+      ],
+      "sourceOrder": 20,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-ISRAEL-021",
+      "slug": "israel",
+      "name": "Israel",
+      "type": "economy",
+      "sourcePages": [
+        159,
+        160
+      ],
+      "sourceOrder": 21,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-ITALY-022",
+      "slug": "italy",
+      "name": "Italy",
+      "type": "economy",
+      "sourcePages": [
+        161,
+        162
+      ],
+      "sourceOrder": 22,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-JAPAN-023",
+      "slug": "japan",
+      "name": "Japan",
+      "type": "economy",
+      "sourcePages": [
+        163,
+        164
+      ],
+      "sourceOrder": 23,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-KAZAKHSTAN-024",
+      "slug": "kazakhstan",
+      "name": "Kazakhstan",
+      "type": "economy",
+      "sourcePages": [
+        165,
+        166
+      ],
+      "sourceOrder": 24,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Central Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-KENYA-025",
+      "slug": "kenya",
+      "name": "Kenya",
+      "type": "economy",
+      "sourcePages": [
+        167,
+        168
+      ],
+      "sourceOrder": 25,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Sub-Saharan Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-LATVIA-026",
+      "slug": "latvia",
+      "name": "Latvia",
+      "type": "economy",
+      "sourcePages": [
+        169,
+        170
+      ],
+      "sourceOrder": 26,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-LITHUANIA-027",
+      "slug": "lithuania",
+      "name": "Lithuania",
+      "type": "economy",
+      "sourcePages": [
+        171,
+        172
+      ],
+      "sourceOrder": 27,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-MALAYSIA-028",
+      "slug": "malaysia",
+      "name": "Malaysia",
+      "type": "economy",
+      "sourcePages": [
+        173,
+        174
+      ],
+      "sourceOrder": 28,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "South-eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-MEXICO-029",
+      "slug": "mexico",
+      "name": "Mexico",
+      "type": "economy",
+      "sourcePages": [
+        175,
+        176
+      ],
+      "sourceOrder": 29,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Latin America and the Caribbean",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-MOROCCO-030",
+      "slug": "morocco",
+      "name": "Morocco",
+      "type": "economy",
+      "sourcePages": [
+        177,
+        178
+      ],
+      "sourceOrder": 30,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-NETHERLANDS-031",
+      "slug": "netherlands",
+      "name": "Netherlands",
+      "type": "economy",
+      "sourcePages": [
+        179,
+        180
+      ],
+      "sourceOrder": 31,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-NIGER-032",
+      "slug": "niger",
+      "name": "Niger",
+      "type": "economy",
+      "sourcePages": [
+        181,
+        182
+      ],
+      "sourceOrder": 32,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Sub-Saharan Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-NIGERIA-033",
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "type": "economy",
+      "sourcePages": [
+        183,
+        184
+      ],
+      "sourceOrder": 33,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Sub-Saharan Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-NORWAY-034",
+      "slug": "norway",
+      "name": "Norway",
+      "type": "economy",
+      "sourcePages": [
+        185,
+        186
+      ],
+      "sourceOrder": 34,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-OMAN-035",
+      "slug": "oman",
+      "name": "Oman",
+      "type": "economy",
+      "sourcePages": [
+        187,
+        188
+      ],
+      "sourceOrder": 35,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-PERU-036",
+      "slug": "peru",
+      "name": "Peru",
+      "type": "economy",
+      "sourcePages": [
+        189,
+        190
+      ],
+      "sourceOrder": 36,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Latin America and the Caribbean",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-PHILIPPINES-037",
+      "slug": "philippines",
+      "name": "Philippines",
+      "type": "economy",
+      "sourcePages": [
+        191,
+        192
+      ],
+      "sourceOrder": 37,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "South-eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-POLAND-038",
+      "slug": "poland",
+      "name": "Poland",
+      "type": "economy",
+      "sourcePages": [
+        193,
+        194
+      ],
+      "sourceOrder": 38,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-PORTUGAL-039",
+      "slug": "portugal",
+      "name": "Portugal",
+      "type": "economy",
+      "sourcePages": [
+        195,
+        196
+      ],
+      "sourceOrder": 39,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-QATAR-040",
+      "slug": "qatar",
+      "name": "Qatar",
+      "type": "economy",
+      "sourcePages": [
+        197,
+        198
+      ],
+      "sourceOrder": 40,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-ROMANIA-041",
+      "slug": "romania",
+      "name": "Romania",
+      "type": "economy",
+      "sourcePages": [
+        199,
+        200
+      ],
+      "sourceOrder": 41,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-SAUDI-ARABIA-042",
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "type": "economy",
+      "sourcePages": [
+        201,
+        202
+      ],
+      "sourceOrder": 42,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-SINGAPORE-043",
+      "slug": "singapore",
+      "name": "Singapore",
+      "type": "economy",
+      "sourcePages": [
+        203,
+        204
+      ],
+      "sourceOrder": 43,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "South-eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-SOUTH-AFRICA-044",
+      "slug": "south-africa",
+      "name": "South Africa",
+      "type": "economy",
+      "sourcePages": [
+        205,
+        206
+      ],
+      "sourceOrder": 44,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Sub-Saharan Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-SOUTH-KOREA-045",
+      "slug": "south-korea",
+      "name": "South Korea",
+      "type": "economy",
+      "sourcePages": [
+        207,
+        208
+      ],
+      "sourceOrder": 45,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-SPAIN-046",
+      "slug": "spain",
+      "name": "Spain",
+      "type": "economy",
+      "sourcePages": [
+        209,
+        210
+      ],
+      "sourceOrder": 46,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-SWEDEN-047",
+      "slug": "sweden",
+      "name": "Sweden",
+      "type": "economy",
+      "sourcePages": [
+        211,
+        212
+      ],
+      "sourceOrder": 47,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-SWITZERLAND-048",
+      "slug": "switzerland",
+      "name": "Switzerland",
+      "type": "economy",
+      "sourcePages": [
+        213,
+        214
+      ],
+      "sourceOrder": 48,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-THAILAND-049",
+      "slug": "thailand",
+      "name": "Thailand",
+      "type": "economy",
+      "sourcePages": [
+        215,
+        216
+      ],
+      "sourceOrder": 49,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "South-eastern Asia",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-TURKIYE-050",
+      "slug": "turkiye",
+      "name": "Türkiye",
+      "type": "economy",
+      "sourcePages": [
+        217,
+        218
+      ],
+      "sourceOrder": 50,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-UKRAINE-051",
+      "slug": "ukraine",
+      "name": "Ukraine",
+      "type": "economy",
+      "sourcePages": [
+        219,
+        220
+      ],
+      "sourceOrder": 51,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-UNITED-ARAB-EMIRAT-052",
+      "slug": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "type": "economy",
+      "sourcePages": [
+        221,
+        222
+      ],
+      "sourceOrder": 52,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Middle East and Northern Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-UNITED-KINGDOM-053",
+      "slug": "united-kingdom",
+      "name": "United Kingdom",
+      "type": "economy",
+      "sourcePages": [
+        223,
+        224
+      ],
+      "sourceOrder": 53,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Europe",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-UNITED-STATES-OF-A-054",
+      "slug": "united-states-of-america",
+      "name": "United States of America",
+      "type": "economy",
+      "sourcePages": [
+        225,
+        226
+      ],
+      "sourceOrder": 54,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Northern America",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "ECON-ZIMBABWE-055",
+      "slug": "zimbabwe",
+      "name": "Zimbabwe",
+      "type": "economy",
+      "sourcePages": [
+        227,
+        228
+      ],
+      "sourceOrder": 55,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": "Sub-Saharan Africa",
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-CENTRAL-ASIA-056",
+      "slug": "central-asia",
+      "name": "Central Asia",
+      "type": "region",
+      "sourcePages": [
+        230,
+        231
+      ],
+      "sourceOrder": 56,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-EASTERN-ASIA-057",
+      "slug": "eastern-asia",
+      "name": "Eastern Asia",
+      "type": "region",
+      "sourcePages": [
+        232,
+        233
+      ],
+      "sourceOrder": 57,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-EUROPE-058",
+      "slug": "europe",
+      "name": "Europe",
+      "type": "region",
+      "sourcePages": [
+        234,
+        235
+      ],
+      "sourceOrder": 58,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-LATIN-AMERICA-AND--059",
+      "slug": "latin-america-and-the-caribbean",
+      "name": "Latin America and the Caribbean",
+      "type": "region",
+      "sourcePages": [
+        236,
+        237
+      ],
+      "sourceOrder": 59,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-MIDDLE-EAST-AND-NO-060",
+      "slug": "middle-east-and-northern-africa",
+      "name": "Middle East and Northern Africa",
+      "type": "region",
+      "sourcePages": [
+        238,
+        239
+      ],
+      "sourceOrder": 60,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-NORTHERN-AMERICA-061",
+      "slug": "northern-america",
+      "name": "Northern America",
+      "type": "region",
+      "sourcePages": [
+        240,
+        241
+      ],
+      "sourceOrder": 61,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-SOUTH-EASTERN-ASIA-062",
+      "slug": "south-eastern-asia",
+      "name": "South-eastern Asia",
+      "type": "region",
+      "sourcePages": [
+        242,
+        243
+      ],
+      "sourceOrder": 62,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-SOUTHERN-ASIA-063",
+      "slug": "southern-asia",
+      "name": "Southern Asia",
+      "type": "region",
+      "sourcePages": [
+        244,
+        245
+      ],
+      "sourceOrder": 63,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "REG-SUB-SAHARAN-AFRICA-064",
+      "slug": "sub-saharan-africa",
+      "name": "Sub-Saharan Africa",
+      "type": "region",
+      "sourcePages": [
+        246,
+        247
+      ],
+      "sourceOrder": 64,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "IND-AEROSPACE-AND-DEFE-065",
+      "slug": "aerospace-and-defense",
+      "name": "Aerospace and defense",
+      "type": "industry",
+      "sourcePages": [
+        249,
+        250
+      ],
+      "sourceOrder": 65,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-ADVANCED-INDUSTRIA-093"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-AGRICULTURE-FOOD-A-066",
+      "slug": "agriculture-food-and-beverage",
+      "name": "Agriculture, food and beverage",
+      "type": "industry",
+      "sourcePages": [
+        251,
+        252
+      ],
+      "sourceOrder": 66,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-CONSUMERS-097"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-AUTOMOTIVE-067",
+      "slug": "automotive",
+      "name": "Automotive",
+      "type": "industry",
+      "sourcePages": [
+        253,
+        254
+      ],
+      "sourceOrder": 67,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-ADVANCED-INDUSTRIA-093"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-AVIATION-068",
+      "slug": "aviation",
+      "name": "Aviation",
+      "type": "industry",
+      "sourcePages": [
+        255,
+        256
+      ],
+      "sourceOrder": 68,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-TRANSPORT-108"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-BANKING-AND-CAPITA-069",
+      "slug": "banking-and-capital-markets",
+      "name": "Banking and capital markets",
+      "type": "industry",
+      "sourcePages": [
+        257,
+        258
+      ],
+      "sourceOrder": 69,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-FINANCIAL-SERVICES-099"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-CARE-PERSONAL-AND--070",
+      "slug": "care-personal-and-social-services",
+      "name": "Care, personal and social services",
+      "type": "industry",
+      "sourcePages": [
+        259,
+        260
+      ],
+      "sourceOrder": 70,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-HEALTHCARE-102"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-CHEMICALS-071",
+      "slug": "chemicals",
+      "name": "Chemicals",
+      "type": "industry",
+      "sourcePages": [
+        261,
+        262
+      ],
+      "sourceOrder": 71,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-CHEMICALS-AND-ADVA-095"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-CONSUMER-GOODS-RET-072",
+      "slug": "consumer-goods-retail-and-wholesale",
+      "name": "Consumer goods, retail and wholesale",
+      "type": "industry",
+      "sourcePages": [
+        263,
+        264
+      ],
+      "sourceOrder": 72,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-CONSUMERS-097"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-EDUCATION-TRAINING-073",
+      "slug": "education-training-and-employment-services",
+      "name": "Education, training and employment services",
+      "type": "industry",
+      "sourcePages": [
+        265,
+        266
+      ],
+      "sourceOrder": 73,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-TALENT-107"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-ELECTRICITY-074",
+      "slug": "electricity",
+      "name": "Electricity",
+      "type": "industry",
+      "sourcePages": [
+        267,
+        268
+      ],
+      "sourceOrder": 74,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-ELECTRIC-POWER-098"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-ELECTRONICS-075",
+      "slug": "electronics",
+      "name": "Electronics",
+      "type": "industry",
+      "sourcePages": [
+        269,
+        270
+      ],
+      "sourceOrder": 75,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-CONSUMERS-097"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-ENERGY-TECHNOLOGY-076",
+      "slug": "energy-technology",
+      "name": "Energy technology",
+      "type": "industry",
+      "sourcePages": [
+        271,
+        272
+      ],
+      "sourceOrder": 76,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-ELECTRIC-POWER-098"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-ENGINEERING-CONSTR-077",
+      "slug": "engineering-construction-and-built-environment",
+      "name": "Engineering, construction and built environment",
+      "type": "industry",
+      "sourcePages": [
+        273,
+        274
+      ],
+      "sourceOrder": 77,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-BUILT-ENVIRONMENT-094"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-GOVERNMENT-PUBLIC--078",
+      "slug": "government-public-sector-and-nonprofit-organizations",
+      "name": "Government, public sector and nonprofit organizations",
+      "type": "industry",
+      "sourcePages": [
+        275,
+        276
+      ],
+      "sourceOrder": 78,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-GOVERNMENT-PUBLIC--101"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-HEALTHCARE-079",
+      "slug": "healthcare",
+      "name": "Healthcare",
+      "type": "industry",
+      "sourcePages": [
+        277,
+        278
+      ],
+      "sourceOrder": 79,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-HEALTHCARE-102"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-INDUSTRIAL-SOLUTIO-080",
+      "slug": "industrial-solutions-and-manufacturing",
+      "name": "Industrial solutions and manufacturing",
+      "type": "industry",
+      "sourcePages": [
+        279,
+        280
+      ],
+      "sourceOrder": 80,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-ADVANCED-INDUSTRIA-093"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-INFORMATION-AND-TE-081",
+      "slug": "information-and-technology-services",
+      "name": "Information and technology services",
+      "type": "industry",
+      "sourcePages": [
+        281,
+        282
+      ],
+      "sourceOrder": 81,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-COMMUNICATION-AND--096"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-INSTITUTIONAL-AND--082",
+      "slug": "institutional-and-private-investors",
+      "name": "Institutional and private investors",
+      "type": "industry",
+      "sourcePages": [
+        283,
+        284
+      ],
+      "sourceOrder": 82,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-INVESTORS-103"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [
+        "Only 4 key roles met statistical reporting threshold on p. 283 (standard is 6)."
+      ],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002",
+        "VL-017"
+      ]
+    },
+    {
+      "profileId": "IND-INSURANCE-AND-ASSE-083",
+      "slug": "insurance-and-asset-management",
+      "name": "Insurance and asset management",
+      "type": "industry",
+      "sourcePages": [
+        285,
+        286
+      ],
+      "sourceOrder": 83,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-FINANCIAL-SERVICES-099"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-MEDIA-ENTERTAINMEN-084",
+      "slug": "media-entertainment-and-sport",
+      "name": "Media, entertainment and sport",
+      "type": "industry",
+      "sourcePages": [
+        287,
+        288
+      ],
+      "sourceOrder": 84,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-MEDIA-AND-ENTERTAI-104"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [
+        "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+      ],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-MINING-AND-METALS-085",
+      "slug": "mining-and-metals",
+      "name": "Mining and metals",
+      "type": "industry",
+      "sourcePages": [
+        289,
+        290
+      ],
+      "sourceOrder": 85,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-MINING-AND-METALS-105"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-OIL-AND-GAS-086",
+      "slug": "oil-and-gas",
+      "name": "Oil and gas",
+      "type": "industry",
+      "sourcePages": [
+        291,
+        292
+      ],
+      "sourceOrder": 86,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-FUELS-AND-CONVENTI-100"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-PROFESSIONAL-SERVI-087",
+      "slug": "professional-services",
+      "name": "Professional services",
+      "type": "industry",
+      "sourcePages": [
+        293,
+        294
+      ],
+      "sourceOrder": 87,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-PROFESSIONAL-SERVI-106"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-REAL-ESTATE-088",
+      "slug": "real-estate",
+      "name": "Real estate",
+      "type": "industry",
+      "sourcePages": [
+        295,
+        296
+      ],
+      "sourceOrder": 88,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-INVESTORS-103"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-SUPPLY-CHAIN-LOGIS-089",
+      "slug": "supply-chain-logistics-and-transportation",
+      "name": "Supply chain, logistics and transportation",
+      "type": "industry",
+      "sourcePages": [
+        297,
+        298
+      ],
+      "sourceOrder": 89,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-TRANSPORT-108"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-TELECOMMUNICATIONS-090",
+      "slug": "telecommunications",
+      "name": "Telecommunications",
+      "type": "industry",
+      "sourcePages": [
+        299,
+        300
+      ],
+      "sourceOrder": 90,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-COMMUNICATION-AND--096"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-TRAVEL-AND-TOURISM-091",
+      "slug": "travel-and-tourism",
+      "name": "Travel and tourism",
+      "type": "industry",
+      "sourcePages": [
+        301,
+        302
+      ],
+      "sourceOrder": 91,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-TRAVEL-AND-TOURISM-109"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002"
+      ]
+    },
+    {
+      "profileId": "IND-WATER-AND-WASTE-MA-092",
+      "slug": "water-and-waste-management",
+      "name": "Water and waste management",
+      "type": "industry",
+      "sourcePages": [
+        303,
+        304
+      ],
+      "sourceOrder": 92,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [],
+      "relatedClusterIds": [
+        "CLUST-BUILT-ENVIRONMENT-094"
+      ],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [
+        "sector_headcount_estimates"
+      ],
+      "exceptions": [
+        "Only 3 key roles met statistical reporting threshold on p. 303 (standard is 6)."
+      ],
+      "ledgerIds": [
+        "VL-005",
+        "VL-002",
+        "VL-017"
+      ]
+    },
+    {
+      "profileId": "CLUST-ADVANCED-INDUSTRIA-093",
+      "slug": "advanced-industrials",
+      "name": "Advanced industrials",
+      "type": "industry_cluster",
+      "sourcePages": [
+        306,
+        307
+      ],
+      "sourceOrder": 93,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-AEROSPACE-AND-DEFE-065",
+        "IND-AUTOMOTIVE-067",
+        "IND-INDUSTRIAL-SOLUTIO-080"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-BUILT-ENVIRONMENT-094",
+      "slug": "built-environment",
+      "name": "Built environment",
+      "type": "industry_cluster",
+      "sourcePages": [
+        308,
+        309
+      ],
+      "sourceOrder": 94,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-ENGINEERING-CONSTR-077",
+        "IND-WATER-AND-WASTE-MA-092"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-CHEMICALS-AND-ADVA-095",
+      "slug": "chemicals-and-advanced-materials",
+      "name": "Chemicals and advanced materials",
+      "type": "industry_cluster",
+      "sourcePages": [
+        310,
+        311
+      ],
+      "sourceOrder": 95,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-CHEMICALS-071"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-COMMUNICATION-AND--096",
+      "slug": "communication-and-technology",
+      "name": "Communication and technology",
+      "type": "industry_cluster",
+      "sourcePages": [
+        312,
+        313
+      ],
+      "sourceOrder": 96,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-INFORMATION-AND-TE-081",
+        "IND-TELECOMMUNICATIONS-090"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-CONSUMERS-097",
+      "slug": "consumers",
+      "name": "Consumers",
+      "type": "industry_cluster",
+      "sourcePages": [
+        314,
+        315
+      ],
+      "sourceOrder": 97,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-AGRICULTURE-FOOD-A-066",
+        "IND-CONSUMER-GOODS-RET-072",
+        "IND-ELECTRONICS-075"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-ELECTRIC-POWER-098",
+      "slug": "electric-power",
+      "name": "Electric power",
+      "type": "industry_cluster",
+      "sourcePages": [
+        316,
+        317
+      ],
+      "sourceOrder": 98,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-ELECTRICITY-074",
+        "IND-ENERGY-TECHNOLOGY-076"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-FINANCIAL-SERVICES-099",
+      "slug": "financial-services",
+      "name": "Financial services",
+      "type": "industry_cluster",
+      "sourcePages": [
+        318,
+        319
+      ],
+      "sourceOrder": 99,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-BANKING-AND-CAPITA-069",
+        "IND-INSURANCE-AND-ASSE-083"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-FUELS-AND-CONVENTI-100",
+      "slug": "fuels-and-conventional-energy",
+      "name": "Fuels and conventional energy",
+      "type": "industry_cluster",
+      "sourcePages": [
+        320,
+        321
+      ],
+      "sourceOrder": 100,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-OIL-AND-GAS-086"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-GOVERNMENT-PUBLIC--101",
+      "slug": "government-public-sector-and-nonprofit-organizations",
+      "name": "Government, public sector and nonprofit organizations",
+      "type": "industry_cluster",
+      "sourcePages": [
+        322,
+        323
+      ],
+      "sourceOrder": 101,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-GOVERNMENT-PUBLIC--078"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-HEALTHCARE-102",
+      "slug": "healthcare",
+      "name": "Healthcare",
+      "type": "industry_cluster",
+      "sourcePages": [
+        324,
+        325
+      ],
+      "sourceOrder": 102,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-CARE-PERSONAL-AND--070",
+        "IND-HEALTHCARE-079"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-INVESTORS-103",
+      "slug": "investors",
+      "name": "Investors",
+      "type": "industry_cluster",
+      "sourcePages": [
+        326,
+        327
+      ],
+      "sourceOrder": 103,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-INSTITUTIONAL-AND--082",
+        "IND-REAL-ESTATE-088"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-MEDIA-AND-ENTERTAI-104",
+      "slug": "media-and-entertainment",
+      "name": "Media and entertainment",
+      "type": "industry_cluster",
+      "sourcePages": [
+        328,
+        329
+      ],
+      "sourceOrder": 104,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-MEDIA-ENTERTAINMEN-084"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-MINING-AND-METALS-105",
+      "slug": "mining-and-metals",
+      "name": "Mining and metals",
+      "type": "industry_cluster",
+      "sourcePages": [
+        330,
+        331
+      ],
+      "sourceOrder": 105,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-MINING-AND-METALS-085"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-PROFESSIONAL-SERVI-106",
+      "slug": "professional-services",
+      "name": "Professional services",
+      "type": "industry_cluster",
+      "sourcePages": [
+        332,
+        333
+      ],
+      "sourceOrder": 106,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-PROFESSIONAL-SERVI-087"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-TALENT-107",
+      "slug": "talent",
+      "name": "Talent",
+      "type": "industry_cluster",
+      "sourcePages": [
+        334,
+        335
+      ],
+      "sourceOrder": 107,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-EDUCATION-TRAINING-073"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-TRANSPORT-108",
+      "slug": "transport",
+      "name": "Transport",
+      "type": "industry_cluster",
+      "sourcePages": [
+        336,
+        337
+      ],
+      "sourceOrder": 108,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-AVIATION-068",
+        "IND-SUPPLY-CHAIN-LOGIS-089"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "automatically_validated",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    },
+    {
+      "profileId": "CLUST-TRAVEL-AND-TOURISM-109",
+      "slug": "travel-and-tourism",
+      "name": "Travel and tourism",
+      "type": "industry_cluster",
+      "sourcePages": [
+        338,
+        339
+      ],
+      "sourceOrder": 109,
+      "reportEdition": "Future of Jobs Report 2027 (6th Edition)",
+      "associatedRegion": null,
+      "relatedIndustryIds": [
+        "IND-TRAVEL-AND-TOURISM-091"
+      ],
+      "relatedClusterIds": [],
+      "extractionStatus": "automatically_validated",
+      "verificationStatus": "visually_verified",
+      "availableMetricGroups": [
+        "notable_trends",
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "missingMetricGroups": [],
+      "exceptions": [],
+      "ledgerIds": [
+        "VL-005"
+      ]
+    }
+  ]
+}

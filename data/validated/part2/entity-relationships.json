@@ -1,0 +1,1191 @@
+{
+  "datasetId": "DS-ENTITY-LINKS",
+  "datasetVersion": "2027.2.0-stage2b",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T05:14:34Z",
+  "description": "Cross-entity resolution linking 109 Part II profiles to Part I occupations (158), skills (34), macrotrends (25), and Table A1 clusters (17).",
+  "links": [
+    {
+      "part2Label": "Ageing and declining working-age populations",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "ageing-and-declining-working-age-populations",
+      "matchedPart1Name": "Ageing and declining working-age populations",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Decreasing migration and labour mobility",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "decreasing-migration-and-labour-mobility",
+      "matchedPart1Name": "Decreasing migration and labour mobility",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Diverging incomes and rising societal polarization",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "diverging-incomes-and-rising-societal-polarizati",
+      "matchedPart1Name": "Diverging incomes and rising societal polarization",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Escalation of geopolitical tensions and armed conflicts",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "escalation-of-geopolitical-tensions-and-armed-co",
+      "matchedPart1Name": "Escalation of geopolitical tensions and armed conflicts",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Expanding digital infrastructure, access and connectivity",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "expanding-digital-infrastructure-access-and-conn",
+      "matchedPart1Name": "Expanding digital infrastructure, access and connectivity",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Expansion of industrial policy and state intervention in markets",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "expansion-of-industrial-policy-and-state-interve",
+      "matchedPart1Name": "Expansion of industrial policy and state intervention in markets",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Growing working-age and youth populations",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "growing-working-age-and-youth-populations",
+      "matchedPart1Name": "Growing working-age and youth populations",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Growth in cross-border trade in services, including remote work and digitally delivered services",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "growth-in-cross-border-trade-in-services-includi",
+      "matchedPart1Name": "Growth in cross-border trade in services, including remote work and digitally delivered services",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Higher interest rates and cost of capital",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "higher-interest-rates-and-cost-of-capital",
+      "matchedPart1Name": "Higher interest rates and cost of capital",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in biotechnology and health technologies",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-biotechno",
+      "matchedPart1Name": "Increasing adoption of and advances in biotechnology and health technologies",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in cloud, edge and compute infrastructure",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-cloud-edg",
+      "matchedPart1Name": "Increasing adoption of and advances in cloud, edge and compute infrastructure",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in cybersecurity and digital trust technologies",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-cybersecu",
+      "matchedPart1Name": "Increasing adoption of and advances in cybersecurity and digital trust technologies",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in fossil-fuel energy, including oil, natural gas and coal",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-fossil-fu",
+      "matchedPart1Name": "Increasing adoption of and advances in fossil fuel energy (oil, natural gas, coal)",
+      "matchMethod": "alias",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in generative and agentic artificial intelligence",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-generativ",
+      "matchedPart1Name": "Increasing adoption of and advances in generative and agentic Artificial Intelligence (AI)",
+      "matchMethod": "alias",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in newer energy and energy technologies, including renewable, nuclear and emerging technologies",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-newer-ene",
+      "matchedPart1Name": "Increasing adoption of and advances in newer energy and energy technologies (renewable, nuclear, emerging)",
+      "matchMethod": "alias",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in other frontier technologies, such as quantum, space technologies and new materials",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-other-fro",
+      "matchedPart1Name": "Increasing adoption of and advances in other frontier technologies (e.g. quantum, space technologies, new materials, etc.)",
+      "matchMethod": "alias",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in physical automation, robotics and sensing technologies",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-physical-",
+      "matchedPart1Name": "Increasing adoption of and advances in physical automation, robotics and sensing technologies",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing adoption of and advances in semiconductor and advanced computing technologies",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-adoption-of-and-advances-in-semicondu",
+      "matchedPart1Name": "Increasing adoption of and advances in semiconductor and advanced computing technologies",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Increasing migration and labour mobility",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "increasing-migration-and-labour-mobility",
+      "matchedPart1Name": "Increasing migration and labour mobility",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Low or uneven global economic growth",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "low-or-uneven-global-economic-growth",
+      "matchedPart1Name": "Low or uneven global economic growth",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Restrictions on foreign investments and technology flows",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "restrictions-on-foreign-investments-and-technolo",
+      "matchedPart1Name": "Restrictions on foreign investments and technology flows",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Rising climate adaptation, mitigation and energy-market regulation",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "rising-climate-adaptation-mitigation-and-energy-",
+      "matchedPart1Name": "Rising climate adaptation, mitigation and energy-market regulation",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Rising export controls and barriers",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "rising-export-controls-and-barriers",
+      "matchedPart1Name": "Rising export controls and barriers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Rising market concentration and dominance of large platforms and technology ecosystems",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "rising-market-concentration-and-dominance-of-lar",
+      "matchedPart1Name": "Rising market concentration and dominance of large platforms and technology ecosystems",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "Rising tariffs and import barriers",
+      "entityType": "macrotrend",
+      "matchedPart1Id": "rising-tariffs-and-import-barriers",
+      "matchedPart1Name": "Rising tariffs and import barriers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 109
+    },
+    {
+      "part2Label": "AI and machine learning specialists",
+      "entityType": "occupation",
+      "matchedPart1Id": "ai-and-machine-learning-specialists",
+      "matchedPart1Name": "AI and machine learning specialists",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 98
+    },
+    {
+      "part2Label": "Accountants and auditors",
+      "entityType": "occupation",
+      "matchedPart1Id": "accountants-and-auditors",
+      "matchedPart1Name": "Accountants and auditors",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 33
+    },
+    {
+      "part2Label": "Accounting, bookkeeping and payroll clerks",
+      "entityType": "occupation",
+      "matchedPart1Id": "accounting-bookkeeping-and-payroll-clerks",
+      "matchedPart1Name": "Accounting, bookkeeping and payroll clerks",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 38
+    },
+    {
+      "part2Label": "Administrative assistants",
+      "entityType": "occupation",
+      "matchedPart1Id": "administrative-assistants",
+      "matchedPart1Name": "Administrative assistants",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 92
+    },
+    {
+      "part2Label": "Agricultural workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "agricultural-workers",
+      "matchedPart1Name": "Agricultural workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 4
+    },
+    {
+      "part2Label": "Arbitrators, mediators, and conciliators",
+      "entityType": "occupation",
+      "matchedPart1Id": "arbitrators-mediators-and-conciliators",
+      "matchedPart1Name": "Arbitrators, mediators, and conciliators",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Assembly and factory workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "assembly-and-factory-workers",
+      "matchedPart1Name": "Assembly and factory workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 20
+    },
+    {
+      "part2Label": "Broadcasting technicians",
+      "entityType": "occupation",
+      "matchedPart1Id": "broadcasting-technicians",
+      "matchedPart1Name": "Broadcasting technicians",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Business intelligence analysts",
+      "entityType": "occupation",
+      "matchedPart1Id": "business-intelligence-analysts",
+      "matchedPart1Name": "Business intelligence analysts",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 10
+    },
+    {
+      "part2Label": "Business services and administration managers",
+      "entityType": "occupation",
+      "matchedPart1Id": "business-services-and-administration-managers",
+      "matchedPart1Name": "Business services and administration managers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 10
+    },
+    {
+      "part2Label": "Chefs and cooks",
+      "entityType": "occupation",
+      "matchedPart1Id": "chefs-and-cooks",
+      "matchedPart1Name": "Chefs and cooks",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Chemical engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "chemical-engineers",
+      "matchedPart1Name": "Chemical engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Chemical processing plant operators",
+      "entityType": "occupation",
+      "matchedPart1Id": "chemical-processing-plant-operators",
+      "matchedPart1Name": "Chemical processing plant operators",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Civil engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "civil-engineers",
+      "matchedPart1Name": "Civil engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Commercial pilots",
+      "entityType": "occupation",
+      "matchedPart1Id": null,
+      "matchedPart1Name": null,
+      "matchMethod": "unmatched_profile_specific",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Compliance officers",
+      "entityType": "occupation",
+      "matchedPart1Id": "compliance-officers",
+      "matchedPart1Name": "Compliance officers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 4
+    },
+    {
+      "part2Label": "Construction laborers",
+      "entityType": "occupation",
+      "matchedPart1Id": "construction-laborers",
+      "matchedPart1Name": "Construction laborers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Construction trades workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "construction-trades-workers",
+      "matchedPart1Name": "Construction trades workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 6
+    },
+    {
+      "part2Label": "Credit and loans officers",
+      "entityType": "occupation",
+      "matchedPart1Id": "credit-and-loans-officers",
+      "matchedPart1Name": "Credit and loans officers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 4
+    },
+    {
+      "part2Label": "Customer service workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "customer-service-workers",
+      "matchedPart1Name": "Customer service workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 10
+    },
+    {
+      "part2Label": "Data analysts and scientists",
+      "entityType": "occupation",
+      "matchedPart1Id": "data-analysts-and-scientists",
+      "matchedPart1Name": "Data analysts and scientists",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 32
+    },
+    {
+      "part2Label": "Data engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "data-engineers",
+      "matchedPart1Name": "Data engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 9
+    },
+    {
+      "part2Label": "Data entry clerks",
+      "entityType": "occupation",
+      "matchedPart1Id": "data-entry-clerks",
+      "matchedPart1Name": "Data entry clerks",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 35
+    },
+    {
+      "part2Label": "Digital marketing and strategy specialists",
+      "entityType": "occupation",
+      "matchedPart1Id": "digital-marketing-and-strategy-specialists",
+      "matchedPart1Name": "Digital marketing and strategy specialists",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Digital transformation specialists",
+      "entityType": "occupation",
+      "matchedPart1Id": "digital-transformation-specialists",
+      "matchedPart1Name": "Digital transformation specialists",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 6
+    },
+    {
+      "part2Label": "Electrical engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "electrical-engineers",
+      "matchedPart1Name": "Electrical engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Electronics and telecommunications installers and repairers",
+      "entityType": "occupation",
+      "matchedPart1Id": "electronics-and-telecommunications-installers-and-repairers",
+      "matchedPart1Name": "Electronics and telecommunications installers and repairers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Energy engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "energy-engineers",
+      "matchedPart1Name": "Energy engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Environmental protection professionals",
+      "entityType": "occupation",
+      "matchedPart1Id": "environmental-protection-professionals",
+      "matchedPart1Name": "Environmental protection professionals",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Financial analysts",
+      "entityType": "occupation",
+      "matchedPart1Id": "financial-analysts",
+      "matchedPart1Name": "Financial analysts",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 10
+    },
+    {
+      "part2Label": "Flight attendants",
+      "entityType": "occupation",
+      "matchedPart1Id": null,
+      "matchedPart1Name": null,
+      "matchMethod": "unmatched_profile_specific",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Food and beverage serving workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "food-and-beverage-serving-workers",
+      "matchedPart1Name": "Food and beverage serving workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Food processing workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "food-processing-workers",
+      "matchedPart1Name": "Food processing workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Full stack engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "full-stack-engineers",
+      "matchedPart1Name": "Full stack engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "General and operations managers",
+      "entityType": "occupation",
+      "matchedPart1Id": "general-and-operations-managers",
+      "matchedPart1Name": "General and operations managers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 33
+    },
+    {
+      "part2Label": "Graphic designers",
+      "entityType": "occupation",
+      "matchedPart1Id": "graphic-designers",
+      "matchedPart1Name": "Graphic designers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Human resources professionals",
+      "entityType": "occupation",
+      "matchedPart1Id": "human-resources-professionals",
+      "matchedPart1Name": "Human resources professionals",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 8
+    },
+    {
+      "part2Label": "Law enforcement workers, including police officers and immigration inspectors",
+      "entityType": "occupation",
+      "matchedPart1Id": "law-enforcement-workers",
+      "matchedPart1Name": "Law enforcement workers*",
+      "matchMethod": "alias",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Lawyers",
+      "entityType": "occupation",
+      "matchedPart1Id": "lawyers",
+      "matchedPart1Name": "Lawyers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 15
+    },
+    {
+      "part2Label": "Managing directors and chief executives",
+      "entityType": "occupation",
+      "matchedPart1Id": "managing-directors-and-chief-executives",
+      "matchedPart1Name": "Managing directors and chief executives",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 38
+    },
+    {
+      "part2Label": "Media and communication workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "media-and-communication-workers",
+      "matchedPart1Name": "Media and communication workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Mining, petroleum and other extraction workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "mining-petroleum-and-other-extraction-workers",
+      "matchedPart1Name": "Mining, petroleum and other extraction workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Nurses",
+      "entityType": "occupation",
+      "matchedPart1Id": "nurses",
+      "matchedPart1Name": "Nurses",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Paralegals and legal assistants",
+      "entityType": "occupation",
+      "matchedPart1Id": "paralegals-and-legal-assistants",
+      "matchedPart1Name": "Paralegals and legal assistants",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Personal care workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "personal-care-workers",
+      "matchedPart1Name": "Personal care workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Power production plant operators",
+      "entityType": "occupation",
+      "matchedPart1Id": "power-production-plant-operators",
+      "matchedPart1Name": "Power production plant operators",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Primary school and early childhood teachers",
+      "entityType": "occupation",
+      "matchedPart1Id": "primary-school-and-early-childhood-teachers",
+      "matchedPart1Name": "Primary school and early childhood teachers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Product managers",
+      "entityType": "occupation",
+      "matchedPart1Id": "product-managers",
+      "matchedPart1Name": "Product managers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Project managers",
+      "entityType": "occupation",
+      "matchedPart1Id": "project-managers",
+      "matchedPart1Name": "Project managers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 4
+    },
+    {
+      "part2Label": "Renewable energy engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "renewable-energy-engineers",
+      "matchedPart1Name": "Renewable energy engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Sales, account, and relationship managers",
+      "entityType": "occupation",
+      "matchedPart1Id": "sales-account-and-relationship-managers",
+      "matchedPart1Name": "Sales, account, and relationship managers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 56
+    },
+    {
+      "part2Label": "Secondary education teachers",
+      "entityType": "occupation",
+      "matchedPart1Id": "secondary-education-teachers",
+      "matchedPart1Name": "Secondary education teachers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Security guards",
+      "entityType": "occupation",
+      "matchedPart1Id": "security-guards",
+      "matchedPart1Name": "Security guards",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Social scientists and related workers",
+      "entityType": "occupation",
+      "matchedPart1Id": "social-scientists-and-related-workers",
+      "matchedPart1Name": "Social scientists and related workers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Social work and counselling professionals",
+      "entityType": "occupation",
+      "matchedPart1Id": "social-work-and-counselling-professionals",
+      "matchedPart1Name": "Social work and counselling professionals",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Software and applications developers",
+      "entityType": "occupation",
+      "matchedPart1Id": "software-and-applications-developers",
+      "matchedPart1Name": "Software and applications developers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Special education teachers",
+      "entityType": "occupation",
+      "matchedPart1Id": "special-education-teachers",
+      "matchedPart1Name": "Special education teachers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Specialist medical practitioners",
+      "entityType": "occupation",
+      "matchedPart1Id": "specialist-medical-practitioners",
+      "matchedPart1Name": "Specialist medical practitioners",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Strategic advisors",
+      "entityType": "occupation",
+      "matchedPart1Id": "strategic-advisors",
+      "matchedPart1Name": "Strategic advisors",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Supply chain and logistics specialists",
+      "entityType": "occupation",
+      "matchedPart1Id": "supply-chain-and-logistics-specialists",
+      "matchedPart1Name": "Supply chain and logistics specialists",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 6
+    },
+    {
+      "part2Label": "System engineers",
+      "entityType": "occupation",
+      "matchedPart1Id": "system-engineers",
+      "matchedPart1Name": "System engineers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "University and higher education teachers",
+      "entityType": "occupation",
+      "matchedPart1Id": "university-and-higher-education-teachers",
+      "matchedPart1Name": "University and higher education teachers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 8
+    },
+    {
+      "part2Label": "Vocational education teachers",
+      "entityType": "occupation",
+      "matchedPart1Id": "vocational-education-teachers",
+      "matchedPart1Name": "Vocational education teachers",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Writers and authors",
+      "entityType": "occupation",
+      "matchedPart1Id": "writers-and-authors",
+      "matchedPart1Name": "Writers and authors",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "AI literacy",
+      "entityType": "skill",
+      "matchedPart1Id": "ai-literacy",
+      "matchedPart1Name": "AI literacy",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 204
+    },
+    {
+      "part2Label": "AI, automation and data application",
+      "entityType": "skill",
+      "matchedPart1Id": "ai-automation-and-data-application",
+      "matchedPart1Name": "AI, automation and data application",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 202
+    },
+    {
+      "part2Label": "Active listening and empathy",
+      "entityType": "skill",
+      "matchedPart1Id": "active-listening-and-empathy",
+      "matchedPart1Name": "Active listening and empathy",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Agility, flexibility and resilience",
+      "entityType": "skill",
+      "matchedPart1Id": "agility-flexibility-and-resilience",
+      "matchedPart1Name": "Agility, flexibility and resilience",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 127
+    },
+    {
+      "part2Label": "Analytical and systems thinking",
+      "entityType": "skill",
+      "matchedPart1Id": "analytical-and-systems-thinking",
+      "matchedPart1Name": "Analytical and systems thinking",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 101
+    },
+    {
+      "part2Label": "Attention to detail and dependability",
+      "entityType": "skill",
+      "matchedPart1Id": "attention-to-detail-and-dependability",
+      "matchedPart1Name": "Attention to detail and dependability",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Autonomous systems application and design",
+      "entityType": "skill",
+      "matchedPart1Id": "autonomous-systems-application-and-design",
+      "matchedPart1Name": "Autonomous systems application and design",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 4
+    },
+    {
+      "part2Label": "Business ethics and governance",
+      "entityType": "skill",
+      "matchedPart1Id": "business-ethics-and-governance",
+      "matchedPart1Name": "Business ethics and governance",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Collaboration",
+      "entityType": "skill",
+      "matchedPart1Id": "collaboration",
+      "matchedPart1Name": "Collaboration",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 27
+    },
+    {
+      "part2Label": "Creative thinking",
+      "entityType": "skill",
+      "matchedPart1Id": "creative-thinking",
+      "matchedPart1Name": "Creative thinking",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 118
+    },
+    {
+      "part2Label": "Curiosity and lifelong learning",
+      "entityType": "skill",
+      "matchedPart1Id": "curiosity-and-lifelong-learning",
+      "matchedPart1Name": "Curiosity and lifelong learning",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 39
+    },
+    {
+      "part2Label": "Customer service and service orientation",
+      "entityType": "skill",
+      "matchedPart1Id": "customer-service-and-service-orientation",
+      "matchedPart1Name": "Customer service and service orientation",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 13
+    },
+    {
+      "part2Label": "Cybersecurity and networks",
+      "entityType": "skill",
+      "matchedPart1Id": "cybersecurity-and-networks",
+      "matchedPart1Name": "Cybersecurity and networks",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 105
+    },
+    {
+      "part2Label": "Economic and financial literacy",
+      "entityType": "skill",
+      "matchedPart1Id": "economic-and-financial-literacy",
+      "matchedPart1Name": "Economic and financial literacy",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Energy and environmental systems literacy",
+      "entityType": "skill",
+      "matchedPart1Id": "energy-and-environmental-systems-literacy",
+      "matchedPart1Name": "Energy and environmental systems literacy",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Financial and operations management",
+      "entityType": "skill",
+      "matchedPart1Id": "financial-and-operations-management",
+      "matchedPart1Name": "Financial and operations management",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 2
+    },
+    {
+      "part2Label": "Leadership and social influence",
+      "entityType": "skill",
+      "matchedPart1Id": "leadership-and-social-influence",
+      "matchedPart1Name": "Leadership and social influence",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 45
+    },
+    {
+      "part2Label": "Mathematical and statistical thinking",
+      "entityType": "skill",
+      "matchedPart1Id": "mathematical-and-statistical-thinking",
+      "matchedPart1Name": "Mathematical and statistical thinking",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Mentoring and teaching",
+      "entityType": "skill",
+      "matchedPart1Id": "mentoring-and-teaching",
+      "matchedPart1Name": "Mentoring and teaching",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Multilingualism",
+      "entityType": "skill",
+      "matchedPart1Id": "multilingualism",
+      "matchedPart1Name": "Multilingualism",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Operating equipment and machinery",
+      "entityType": "skill",
+      "matchedPart1Id": "operating-equipment-and-machinery",
+      "matchedPart1Name": "Operating equipment and machinery",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Programming",
+      "entityType": "skill",
+      "matchedPart1Id": "programming",
+      "matchedPart1Name": "Programming",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 1
+    },
+    {
+      "part2Label": "Quality and risk management",
+      "entityType": "skill",
+      "matchedPart1Id": "quality-and-risk-management",
+      "matchedPart1Name": "Quality and risk management",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 4
+    },
+    {
+      "part2Label": "Sustainable resource management",
+      "entityType": "skill",
+      "matchedPart1Id": "sustainable-resource-management",
+      "matchedPart1Name": "Sustainable resource management",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 3
+    },
+    {
+      "part2Label": "Talent management",
+      "entityType": "skill",
+      "matchedPart1Id": "talent-management",
+      "matchedPart1Name": "Talent management",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 5
+    },
+    {
+      "part2Label": "Technological literacy (excluding AI)",
+      "entityType": "skill",
+      "matchedPart1Id": "technological-literacy-excluding-ai",
+      "matchedPart1Name": "Technological literacy (excluding AI)",
+      "matchMethod": "exact",
+      "occurrenceCountAcross109Profiles": 76
+    }
+  ],
+  "clusterToIndustryMap": [
+    {
+      "clusterProfileId": "CLUST-ADVANCED-INDUSTRIA-093",
+      "clusterName": "Advanced industrials",
+      "memberIndustryProfileIds": [
+        "IND-AEROSPACE-AND-DEFE-065",
+        "IND-AUTOMOTIVE-067",
+        "IND-INDUSTRIAL-SOLUTIO-080"
+      ],
+      "memberIndustryNames": [
+        "Aerospace and defense",
+        "Automotive",
+        "Industrial solutions and manufacturing"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-BUILT-ENVIRONMENT-094",
+      "clusterName": "Built environment",
+      "memberIndustryProfileIds": [
+        "IND-ENGINEERING-CONSTR-077",
+        "IND-WATER-AND-WASTE-MA-092"
+      ],
+      "memberIndustryNames": [
+        "Engineering, construction and built environment",
+        "Water and waste management"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-CHEMICALS-AND-ADVA-095",
+      "clusterName": "Chemicals and advanced materials",
+      "memberIndustryProfileIds": [
+        "IND-CHEMICALS-071"
+      ],
+      "memberIndustryNames": [
+        "Chemicals"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-COMMUNICATION-AND--096",
+      "clusterName": "Communication and technology",
+      "memberIndustryProfileIds": [
+        "IND-INFORMATION-AND-TE-081",
+        "IND-TELECOMMUNICATIONS-090"
+      ],
+      "memberIndustryNames": [
+        "Information and technology services",
+        "Telecommunications"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-CONSUMERS-097",
+      "clusterName": "Consumers",
+      "memberIndustryProfileIds": [
+        "IND-AGRICULTURE-FOOD-A-066",
+        "IND-CONSUMER-GOODS-RET-072",
+        "IND-ELECTRONICS-075"
+      ],
+      "memberIndustryNames": [
+        "Agriculture, food and beverage",
+        "Consumer goods, retail and wholesale",
+        "Electronics"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-ELECTRIC-POWER-098",
+      "clusterName": "Electric power",
+      "memberIndustryProfileIds": [
+        "IND-ELECTRICITY-074",
+        "IND-ENERGY-TECHNOLOGY-076"
+      ],
+      "memberIndustryNames": [
+        "Electricity",
+        "Energy technology"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-FINANCIAL-SERVICES-099",
+      "clusterName": "Financial services",
+      "memberIndustryProfileIds": [
+        "IND-BANKING-AND-CAPITA-069",
+        "IND-INSURANCE-AND-ASSE-083"
+      ],
+      "memberIndustryNames": [
+        "Banking and capital markets",
+        "Insurance and asset management"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-FUELS-AND-CONVENTI-100",
+      "clusterName": "Fuels and conventional energy",
+      "memberIndustryProfileIds": [
+        "IND-OIL-AND-GAS-086"
+      ],
+      "memberIndustryNames": [
+        "Oil and gas"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-GOVERNMENT-PUBLIC--101",
+      "clusterName": "Government, public sector and nonprofit organizations",
+      "memberIndustryProfileIds": [
+        "IND-GOVERNMENT-PUBLIC--078"
+      ],
+      "memberIndustryNames": [
+        "Government, public sector and nonprofit organizations"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-HEALTHCARE-102",
+      "clusterName": "Healthcare",
+      "memberIndustryProfileIds": [
+        "IND-CARE-PERSONAL-AND--070",
+        "IND-HEALTHCARE-079"
+      ],
+      "memberIndustryNames": [
+        "Care, personal and social services",
+        "Healthcare"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-INVESTORS-103",
+      "clusterName": "Investors",
+      "memberIndustryProfileIds": [
+        "IND-INSTITUTIONAL-AND--082",
+        "IND-REAL-ESTATE-088"
+      ],
+      "memberIndustryNames": [
+        "Institutional and private investors",
+        "Real estate"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-MEDIA-AND-ENTERTAI-104",
+      "clusterName": "Media and entertainment",
+      "memberIndustryProfileIds": [
+        "IND-MEDIA-ENTERTAINMEN-084"
+      ],
+      "memberIndustryNames": [
+        "Media, entertainment and sport"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-MINING-AND-METALS-105",
+      "clusterName": "Mining and metals",
+      "memberIndustryProfileIds": [
+        "IND-MINING-AND-METALS-085"
+      ],
+      "memberIndustryNames": [
+        "Mining and metals"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-PROFESSIONAL-SERVI-106",
+      "clusterName": "Professional services",
+      "memberIndustryProfileIds": [
+        "IND-PROFESSIONAL-SERVI-087"
+      ],
+      "memberIndustryNames": [
+        "Professional services"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-TALENT-107",
+      "clusterName": "Talent",
+      "memberIndustryProfileIds": [
+        "IND-EDUCATION-TRAINING-073"
+      ],
+      "memberIndustryNames": [
+        "Education, training and employment services"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-TRANSPORT-108",
+      "clusterName": "Transport",
+      "memberIndustryProfileIds": [
+        "IND-AVIATION-068",
+        "IND-SUPPLY-CHAIN-LOGIS-089"
+      ],
+      "memberIndustryNames": [
+        "Aviation",
+        "Supply chain, logistics and transportation"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    },
+    {
+      "clusterProfileId": "CLUST-TRAVEL-AND-TOURISM-109",
+      "clusterName": "Travel and tourism",
+      "memberIndustryProfileIds": [
+        "IND-TRAVEL-AND-TOURISM-091"
+      ],
+      "memberIndustryNames": [
+        "Travel and tourism"
+      ],
+      "sourcePages": [
+        108,
+        109
+      ]
+    }
+  ]
+}

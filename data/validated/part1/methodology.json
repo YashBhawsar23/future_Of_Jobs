@@ -1,0 +1,149 @@
+{
+  "datasetId": "DS-METHODOLOGY",
+  "datasetVersion": "2027.1.0-part1",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T00:00:00Z",
+  "description": "Research methodology, survey sampling rules, projection equations, O*NET pathway exclusions, and Part II metric definitions from Annex (pp. 107-113) and User Guide (pp. 115-117).",
+  "surveyDesign": {
+    "overview": "Sixth edition of the Future of Jobs Survey (fielded in 2026 in collaboration with Dynata and WEF Global Industries Team) surveying CEOs, CSOs, CPOs, CLOs and senior executives across leading organizations.",
+    "fiveSurveyParts": [
+      {
+        "name": "Business Trends 2027-2032",
+        "focus": "Macrotrends expected to drive organizational transformation and positive vs negative business growth direction.",
+        "sourcePage": 107
+      },
+      {
+        "name": "Occupation Trends 2027-2032",
+        "focus": "Identification of up to five main growing, five main declining, five stable, and five small/strategically emerging roles with expected growth/decline estimates.",
+        "sourcePage": 109
+      },
+      {
+        "name": "Skill Trends 2027-2032",
+        "focus": "Current core skills, expected rising/declining skill use by 2032, hard-to-hire skills, and completed vs required training & ROI.",
+        "sourcePage": 107
+      },
+      {
+        "name": "Workforce Transformation & Strategies 2027-2032",
+        "focus": "Expected headcount change, human capital constraints, talent location factors, management practices, strategic pools, and public policies.",
+        "sourcePage": 107
+      },
+      {
+        "name": "Artificial Intelligence Deployment 2027-2032",
+        "focus": "Expected AI productivity gains by role, new AI tasks, operational deployment depth models, AI productivity strategies, and perceived AI risks.",
+        "sourcePage": 107
+      }
+    ],
+    "sampleCriteria": [
+      "Minimum company size threshold: 500 or more employees globally (p. 107).",
+      "Multi-country attribution rule: companies may associate with up to 5 economies where they employ >=100 staff and up to 3 industries of operation (p. 109); 60% operate in >1 economy (p. 107).",
+      "Publication threshold: minimum 20 valid company responses required per economy or industry (pp. 107-108).",
+      "Final validated survey sample: 28 industries (mapped to 17 clusters in Table A1), 55 economies, and 9 regions weighted by headquarters (p. 108).",
+      "Global formal employment benchmark for Part I Ch. 2 absolute extrapolations: 1.48 billion workers covered by the WEF jobs taxonomy (p. 110)."
+    ],
+    "classificationFrameworks": [
+      {
+        "name": "WEF New Economy Skills Framework & Global Skills Taxonomy",
+        "description": "34 skills organized across 5 thematic groups: AI, data and digital skills; Human-centric skills; Maker skills; Energy and resource transition skills; Business and management skills (Box 3.1, p. 34).",
+        "sourcePages": [
+          34,
+          116
+        ]
+      },
+      {
+        "name": "O*NET Importance Mapping & Exclusions (Section 4.4)",
+        "description": "O*NET importance ratings (1-5, threshold >=3 = important) mapped to WEF taxonomy. Five skills lacking O*NET ratings (AI literacy; AI, automation & data application; Autonomous systems application & design; Energy & utilities management; Sustainable resource management) and skills rated for <95% of roles or roles with <3 rated skills are excluded, yielding 29 skills across 119 roles (p. 112).",
+        "sourcePages": [
+          65,
+          112
+        ]
+      },
+      {
+        "name": "WEF Industry Clusters (Table A1)",
+        "description": "Mapping of 28 surveyed industries into 17 overarching industry clusters (p. 109).",
+        "sourcePages": [
+          108,
+          109
+        ]
+      },
+      {
+        "name": "Five-stage Workplace AI Operational Deployment Model (Table 5.2)",
+        "description": "Ordinal 0-4 scale from No/limited deployment to End-to-end automation with limited human intervention (p. 95).",
+        "sourcePages": [
+          95,
+          96,
+          97
+        ]
+      }
+    ],
+    "derivations": [
+      {
+        "topic": "Net Employment Growth & Structural Churn (2027-2032)",
+        "formulaSummary": "Net growth = weighted average growth minus decline (stable roles imputed as 0); scaled globally across the 1.48B formal employment base covered by the taxonomy to yield 217M created, 128M displaced, +89M net (+6.0%), and 23.3% churn.",
+        "limitations": "Captures employer expectations of structural workforce shifts across covered formal employers, not economy-wide informal jobs or guaranteed hiring outcomes.",
+        "sourcePages": [
+          22,
+          23,
+          109,
+          110
+        ]
+      },
+      {
+        "topic": "Core Skill Disruption & OLS Adaptability Regression",
+        "formulaSummary": "Skill disruption = 100 minus share of core skills remaining unchanged by 2032 (global mean = 40%). OLS regressions (N=1 observation/org) regress disruption on standardized workforce size change (-2 to +2) and adaptability index (-100 to +100), controlling for industry & HQ economy.",
+        "limitations": "Measures expected rate of change rather than exact skill direction; regression coefficients compare relative standardized effect sizes across firms.",
+        "sourcePages": [
+          35,
+          36,
+          111,
+          116
+        ]
+      },
+      {
+        "topic": "Future Transition Pathways (2027 -> 2032)",
+        "formulaSummary": "2032 importance = O*NET base score + net expected expansion share (-1 to +1, min 5 selections and >=10th percentile threshold). Converging pathways shift one relatedness tier closer; diverging pathways shift one tier further away.",
+        "limitations": "Models skill-profile overlap thresholds (rating >=3), not empirical transition probabilities or required proficiency depth (pp. 112-113).",
+        "sourcePages": [
+          75,
+          76,
+          112,
+          113
+        ]
+      }
+    ],
+    "part2UserGuideMetrics": [
+      {
+        "section": "Section 1 — Business Transformation",
+        "metric": "Macrotrend share & NET impact",
+        "surveyQuestionOrFormula": "Select-all-that-apply impact by 2032 minus net negative from net positive among selectors (p. 115).",
+        "sourcePages": [
+          115
+        ]
+      },
+      {
+        "section": "Section 2 — Workforce & Jobs Outlook",
+        "metric": "Fastest-growing / declining roles & workforce size evolution",
+        "surveyQuestionOrFormula": "Net growth % derived from weighted growing/stable/declining allocations; AI productivity expectations by role (pp. 115-116).",
+        "sourcePages": [
+          115,
+          116
+        ]
+      },
+      {
+        "section": "Section 3 — Skills Outlook",
+        "metric": "Skill disruption, core skills today, skills on the rise, 100-worker training mix",
+        "surveyQuestionOrFormula": "Average expected % core skill change plus top 5 core and rising skills and 4-category 100-worker breakdown (p. 116).",
+        "sourcePages": [
+          116
+        ]
+      },
+      {
+        "section": "Section 4 — Workforce & AI Strategies",
+        "metric": "Talent attraction practices, public policies, workforce & AI productivity strategies",
+        "surveyQuestionOrFormula": "Top 5 ranked policies/practices and top 3 workforce & AI-productivity strategies vs global averages (p. 117).",
+        "sourcePages": [
+          117
+        ]
+      }
+    ]
+  }
+}

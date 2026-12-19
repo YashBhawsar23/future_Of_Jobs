@@ -1,0 +1,121 @@
+{
+  "generatedAt": "2026-12-14T05:17:24Z",
+  "stageScope": "Consolidated Stage 2A (Part I) + Stage 2B (Part II)",
+  "part1Summary": {
+    "provenanceRecords": 2679,
+    "heatmapCells": 2856,
+    "byMethod": {
+      "vector_geometry": 861,
+      "explicit_text": 1348,
+      "chart_label": 328,
+      "table_value": 117,
+      "derived_calculation": 25
+    },
+    "byPrecision": {
+      "geometry_estimated": 842,
+      "explicitly_published": 1790,
+      "unavailable": 3,
+      "derived": 25,
+      "independently_corroborated": 19
+    },
+    "byVerificationStatus": {
+      "automatically_validated": 2645,
+      "visually_verified": 31,
+      "extracted": 3
+    },
+    "artifactsBreakdown": {
+      "automatically_validated": 52,
+      "visually_verified": 12,
+      "partially_extracted": 7
+    }
+  },
+  "part2Summary": {
+    "profiles": 109,
+    "provenanceRecords": 23730,
+    "byProfileType": {
+      "economy": {
+        "profiles": 55,
+        "provenanceRecords": 11990,
+        "explicitPublished": 4290,
+        "geometryEstimated": 7700,
+        "unavailable": 0,
+        "automaticallyValidatedRecords": 11336,
+        "visuallyVerifiedProfiles": 3,
+        "visuallyVerifiedRecords": 654
+      },
+      "region": {
+        "profiles": 9,
+        "provenanceRecords": 1962,
+        "explicitPublished": 702,
+        "geometryEstimated": 1260,
+        "unavailable": 0,
+        "automaticallyValidatedRecords": 1744,
+        "visuallyVerifiedProfiles": 1,
+        "visuallyVerifiedRecords": 218
+      },
+      "industry": {
+        "profiles": 28,
+        "provenanceRecords": 6072,
+        "explicitPublished": 2172,
+        "geometryEstimated": 3898,
+        "unavailable": 2,
+        "automaticallyValidatedRecords": 5232,
+        "visuallyVerifiedProfiles": 4,
+        "visuallyVerifiedRecords": 840
+      },
+      "industry_cluster": {
+        "profiles": 17,
+        "provenanceRecords": 3706,
+        "explicitPublished": 1326,
+        "geometryEstimated": 2380,
+        "unavailable": 0,
+        "automaticallyValidatedRecords": 3270,
+        "visuallyVerifiedProfiles": 2,
+        "visuallyVerifiedRecords": 436
+      }
+    },
+    "byMethod": {
+      "explicit_text": 7194,
+      "vector_geometry": 15238,
+      "chart_label": 1298
+    },
+    "byPrecision": {
+      "explicitly_published": 8490,
+      "geometry_estimated": 15238,
+      "unavailable": 2
+    },
+    "byVerificationStatus": {
+      "automatically_validated": 21582,
+      "visually_verified": 2148
+    },
+    "benchmarksChecked": 105,
+    "benchmarksExceedingTolerance": 0
+  },
+  "consolidatedTotals": {
+    "totalProvenanceRecords": 26409,
+    "uniqueRecordIds": 26409,
+    "duplicateRecordIds": 0,
+    "totalHeatmapCells": 2856,
+    "combinedTotalDatapoints": 29265,
+    "byExtractionMethodProvenanceOnly": {
+      "vector_geometry": 16099,
+      "explicit_text": 8542,
+      "chart_label": 1626,
+      "table_value": 117,
+      "derived_calculation": 25
+    },
+    "byPrecisionCombined": {
+      "explicitly_published": 10280,
+      "independently_corroborated": 19,
+      "geometry_estimated": 16080,
+      "colour_estimated": 2856,
+      "derived": 25,
+      "unavailable": 5
+    },
+    "byVerificationStatusProvenanceOnly": {
+      "automatically_validated": 24227,
+      "visually_verified": 2179,
+      "extracted": 3
+    }
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "datasetId": "DS-METRIC-REGISTRY",
+  "datasetVersion": "2027.2.0-stage2b",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T05:14:20Z",
+  "description": "Canonical registry of all recurring Part II profile metric groups across Economy, Region, Industry, and Industry Cluster profiles.",
+  "metrics": [
+    {
+      "metricId": "profile_macrotrend_share_pct",
+      "metricGroup": "Macrotrends",
+      "originalLabel": "Share of employers citing trend (0-100%)",
+      "simplifiedLabel": "Employers Expecting Trend (%)",
+      "description": "% of employers identifying each of the 25 macrotrends as a transformation driver by 2032.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Surveyed employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global share diamond marker",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-profile-type",
+      "sourceLocation": "Part II User Guide p. 115",
+      "educational": {
+        "level1Eli5": "How many bosses out of 100 think this big world change will shake up their company.",
+        "level2Simplified": "Percentage of employers expecting a macrotrend to reshape business growth.",
+        "level3Detailed": "Citation share from multi-select macrotrend battery compared against global diamond.",
+        "commonMisunderstanding": "High citation share does not specify whether the trend helps or hurts business (check Net dif. separately).",
+        "methodologicalLimitation": "Reflects 2026 employer expectations rather than realized macroeconomic growth."
+      }
+    },
+    {
+      "metricId": "profile_macrotrend_net_impact_pp",
+      "metricGroup": "Macrotrends",
+      "originalLabel": "Net dif. / GLO dif.",
+      "simplifiedLabel": "Net Positive vs Negative Impact (pp)",
+      "description": "Share expecting net positive impact minus share expecting net negative impact among trend selectors.",
+      "unit": "percentage points",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers selecting that trend",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global net difference (GLO dif.)",
+      "extractionMethod": "explicit_text",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-profile-type (selectors subset)",
+      "sourceLocation": "Part II User Guide p. 115",
+      "educational": {
+        "level1Eli5": "Do more bosses think this change helps them (+) or hurts them (-)?",
+        "level2Simplified": "Balance score from -100 to +100 showing expected positive vs negative business impact.",
+        "level3Detailed": "Calculated as (% net positive minus % net negative) restricted to respondents selecting that macrotrend.",
+        "commonMisunderstanding": "Using global employer sample as denominator instead of trend selectors.",
+        "methodologicalLimitation": "In niche trends with lower selection share, selector count may be smaller."
+      }
+    },
+    {
+      "metricId": "structural_labour_market_churn_pct",
+      "metricGroup": "Jobs Outlook",
+      "originalLabel": "Labour-market churn (%)",
+      "simplifiedLabel": "5-Year Structural Job Churn (%)",
+      "description": "Expected new roles created plus displaced roles as share of covered workforce over 2027-2032.",
+      "unit": "% of covered roles",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Covered formal jobs in profile roles",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global 23% benchmark",
+      "extractionMethod": "explicit_text",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Cross-profile compatible (same survey formula)",
+      "sourceLocation": "Part II User Guide p. 115",
+      "educational": {
+        "level1Eli5": "How big a portion of jobs are rotating — adding up both newly opened seats and fading seats.",
+        "level2Simplified": "Total expected job turnover (new roles + shrinking roles) over five years.",
+        "level3Detailed": "Calculated from weighted growth/decline expectations across growing, stable (0%), and declining allocations.",
+        "commonMisunderstanding": "Reading 28% churn as 28% layoffs; churn sums both creation and displacement.",
+        "methodologicalLimitation": "Excludes natural voluntary turnover and informal economy dynamics."
+      }
+    },
+    {
+      "metricId": "key_role_growth_components",
+      "metricGroup": "Jobs Outlook",
+      "originalLabel": "Key roles for business transformation",
+      "simplifiedLabel": "Top Selected Roles (Creation, Displacement, Net)",
+      "description": "Up to 6 most selected roles ranked by net growth with creation (+%), displacement (-%), and global net growth.",
+      "unit": "% of role employment",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers reporting that role",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global net growth integer & diamond",
+      "extractionMethod": "vector_geometry + chart_label",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Compatible per role within same profile type",
+      "sourceLocation": "Part II User Guide p. 115",
+      "educational": {
+        "level1Eli5": "The 6 jobs bosses talk about most here — showing how many new ones open vs fade away.",
+        "level2Simplified": "Job creation minus displacement for the top reported roles.",
+        "level3Detailed": "Dynamic X-axis bounds tailored per profile (-40..+80 etc.); fewer than 6 roles shown when statistical criteria unmet.",
+        "commonMisunderstanding": "Assuming fewer than 6 roles implies other jobs don't exist.",
+        "methodologicalLimitation": "Profiles with smaller subsamples (e.g. Water & Waste 3 roles; Investors 4 roles) report fewer roles."
+      }
+    },
+    {
+      "metricId": "core_skill_disruption_pct",
+      "metricGroup": "Skills Outlook",
+      "originalLabel": "Skill disruption (%)",
+      "simplifiedLabel": "Core Skills Shifting by 2032 (%)",
+      "description": "100 minus average employer estimate of core skills remaining unchanged by 2032.",
+      "unit": "% of core skills",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "All employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global 40% benchmark",
+      "extractionMethod": "explicit_text",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Cross-profile compatible",
+      "sourceLocation": "Part II User Guide p. 116",
+      "educational": {
+        "level1Eli5": "How much of what a worker needs to know today will be different by 2032.",
+        "level2Simplified": "Average share of workers' everyday core skills expected to change in five years.",
+        "level3Detailed": "Computed as 100 - E[% core skills remaining unchanged].",
+        "commonMisunderstanding": "Interpreting 40% disruption as 40% of workers losing jobs.",
+        "methodologicalLimitation": "Captures magnitude of skill change rather than positive/negative direction."
+      }
+    },
+    {
+      "metricId": "core_skills_today_top5",
+      "metricGroup": "Skills Outlook",
+      "originalLabel": "Core skills today",
+      "simplifiedLabel": "Top 5 Core Skills Required Now (%)",
+      "description": "Top 5 skills ranked by share of employers identifying them as core today (2027), colored by New Economy taxonomy.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global share diamond",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-metric group (Core 2027)",
+      "sourceLocation": "Part II User Guide p. 116",
+      "educational": {
+        "level1Eli5": "The top 5 everyday superpowers workers need most right now.",
+        "level2Simplified": "Most widely needed current core skills across surveyed firms.",
+        "level3Detailed": "Top 5 of 34 taxonomy skills ranked by selection share, colored by 5 skill groups.",
+        "commonMisunderstanding": "Mixing 'Core today' shares with 'Skills on the rise' growth percentages.",
+        "methodologicalLimitation": "Skills outside the entity's Top 5 are omitted from bars rather than zero."
+      }
+    },
+    {
+      "metricId": "skills_on_the_rise_top5",
+      "metricGroup": "Skills Outlook",
+      "originalLabel": "Skills on the rise",
+      "simplifiedLabel": "Top 5 Fastest-Rising Skills (2027-2032 %)",
+      "description": "Top 5 skills expected to increase in importance over 2027-2032, colored by New Economy taxonomy.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global share diamond",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-metric group (Rising 2027-2032)",
+      "sourceLocation": "Part II User Guide p. 116",
+      "educational": {
+        "level1Eli5": "The top 5 skills bosses expect teams to need much more over the next five years.",
+        "level2Simplified": "Fastest-growing skill demands expected by employers through 2032.",
+        "level3Detailed": "Share selecting 'Increase' for growing/stable/emerging roles vs global diamond.",
+        "commonMisunderstanding": "Confusing 'Increase %' with Part I net increase percentage points (Increase - Decrease).",
+        "methodologicalLimitation": "Ranks 6-34 are omitted from each profile card."
+      }
+    },
+    {
+      "metricId": "upskilling_100_workers",
+      "metricGroup": "Skills Outlook",
+      "originalLabel": "Workforce upskilling outlook",
+      "simplifiedLabel": "Training Outlook per 100 Workers",
+      "description": "Four-bucket allocation of a typical 100-worker workforce vs global 36/31/19/14 benchmarks.",
+      "unit": "% of workforce (100 workers)",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Total workforce represented",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global 36% / 31% / 19% / 14%",
+      "extractionMethod": "explicit_text",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Cross-profile compatible",
+      "sourceLocation": "Part II User Guide p. 116",
+      "educational": {
+        "level1Eli5": "For every 100 workers, how many don't need classes, get trained in place, train for a new seat, or may miss out.",
+        "level2Simplified": "Expected split between no training, in-role upskilling, cross-role reskilling, and unmet needs.",
+        "level3Detailed": "Four mutually exclusive buckets summing to ~100% (±1–2 pp published integer rounding).",
+        "commonMisunderstanding": "Expecting exact 100.0 sum where printed integers round independently.",
+        "methodologicalLimitation": "Employer intention rather than guaranteed funded L&D completion."
+      }
+    },
+    {
+      "metricId": "workforce_size_outlook_pct",
+      "metricGroup": "Workforce Strategy",
+      "originalLabel": "Workforce size outlook",
+      "simplifiedLabel": "Employers Expecting Headcount Expansion (%)",
+      "description": "Share of employers expecting their organization's workforce size to increase moderately or significantly by 2032.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global 49% benchmark",
+      "extractionMethod": "explicit_text",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Cross-profile compatible",
+      "sourceLocation": "Part II User Guide p. 116",
+      "educational": {
+        "level1Eli5": "How many companies plan to grow bigger teams over the next five years.",
+        "level2Simplified": "Employer optimism on hiring expansion by 2032 relative to global 49% benchmark.",
+        "level3Detailed": "Aggregates 'Increase moderately' + 'Increase significantly' out of 5-point size scale.",
+        "commonMisunderstanding": "Equating headcount expansion share with percentage employment growth.",
+        "methodologicalLimitation": "Excludes contraction and stable headcount shares."
+      }
+    },
+    {
+      "metricId": "human_capital_constraints_pct",
+      "metricGroup": "Workforce Strategy",
+      "originalLabel": "Human-capital constraints",
+      "simplifiedLabel": "Talent Shortage Barrier Severity (%)",
+      "description": "Share of employers rating human capital constraints (skill gaps, shortages) as high or very high barrier.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global 71% benchmark",
+      "extractionMethod": "explicit_text",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Cross-profile compatible",
+      "sourceLocation": "Part II User Guide pp. 116-117",
+      "educational": {
+        "level1Eli5": "How many bosses say finding skilled workers is a big roadblock for their plans.",
+        "level2Simplified": "Severity of talent gaps constraining transformation relative to 71% global benchmark.",
+        "level3Detailed": "Combines 'High' + 'Very high' importance ratings on human capital barriers.",
+        "commonMisunderstanding": "Assuming barriers vary identically across small firms excluded from sample.",
+        "methodologicalLimitation": "Part II prints combined rounded 71% vs Part I rounded components (23% + 49%)."
+      }
+    },
+    {
+      "metricId": "talent_management_practices_top5",
+      "metricGroup": "Workforce Strategy",
+      "originalLabel": "Talent management practices to increase talent availability",
+      "simplifiedLabel": "Top 5 Internal Talent Practices (%)",
+      "description": "Top 5 employer practices to improve internal/external talent availability vs global diamonds.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global share diamond",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-metric group",
+      "sourceLocation": "Part II User Guide pp. 116-117",
+      "educational": {
+        "level1Eli5": "The top 5 steps companies plan themselves — like promotions, training, or pay.",
+        "level2Simplified": "Priority internal attraction, retention, and training actions.",
+        "level3Detailed": "Compare against ADP employee Box 5.2 (workers rank higher wages #1).",
+        "commonMisunderstanding": "Confusing employer strategy preferences with employee retention priorities.",
+        "methodologicalLimitation": "Displays Top 5 ranks only per profile."
+      }
+    },
+    {
+      "metricId": "public_policy_measures_top5",
+      "metricGroup": "Workforce Strategy",
+      "originalLabel": "Public-policy measures to increase talent availability",
+      "simplifiedLabel": "Top 5 Desired Public Policies (%)",
+      "description": "Top 5 government/public-policy measures employers expect to boost talent supply by 2032.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global share diamond",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-metric group",
+      "sourceLocation": "Part II User Guide p. 117",
+      "educational": {
+        "level1Eli5": "The top 5 laws or school/training programs businesses ask governments for.",
+        "level2Simplified": "Most frequently requested public workforce interventions vs global benchmark.",
+        "level3Detailed": "Measures employer advocacy priorities across education, visas, and reskilling subsidies.",
+        "commonMisunderstanding": "Interpreting employer policy requests as enacted government law.",
+        "methodologicalLimitation": "Displays Top 5 ranks only per profile."
+      }
+    },
+    {
+      "metricId": "workforce_strategy_priorities_top3",
+      "metricGroup": "Workforce & AI Strategy",
+      "originalLabel": "Workforce strategy priorities",
+      "simplifiedLabel": "Top 3 Workforce Strategy Plans (%)",
+      "description": "Top 3 overarching workforce transformation strategies (Redeployment, Expansion, Contraction) vs global diamond.",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global share diamond",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-metric group",
+      "sourceLocation": "Part II User Guide p. 117",
+      "educational": {
+        "level1Eli5": "The top 3 people-planning moves companies pick (retrain, hire, or shrink).",
+        "level2Simplified": "Headline strategic direction in workforce restructuring by 2032.",
+        "level3Detailed": "Lollipop markers along 0-100 track categorized into Redeployment, Expansion, or Contraction.",
+        "commonMisunderstanding": "Comparing top-3 shares across mutually exclusive strategies.",
+        "methodologicalLimitation": "Displays Top 3 ranks only per profile."
+      }
+    },
+    {
+      "metricId": "ai_productivity_strategy_priorities_top3",
+      "metricGroup": "Workforce & AI Strategy",
+      "originalLabel": "AI-productivity strategy priorities",
+      "simplifiedLabel": "Top 3 AI Productivity Strategies (%)",
+      "description": "Top 3 organizational levers chosen to turn AI adoption into productivity gains (4 categories).",
+      "unit": "% of employers surveyed",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employers in profile",
+      "timePeriod": "2027-2032",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global share diamond",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Same-metric group",
+      "sourceLocation": "Part II User Guide p. 117",
+      "educational": {
+        "level1Eli5": "The top 3 tricks companies plan to use so AI actually makes teams faster and better.",
+        "level2Simplified": "Leading execution priorities bridging AI tools and business productivity.",
+        "level3Detailed": "Respondents selected up to 3 strategies across 4 taxonomy buckets.",
+        "commonMisunderstanding": "Treating selected priorities as proven productivity impact.",
+        "methodologicalLimitation": "Displays Top 3 ranks only per profile."
+      }
+    },
+    {
+      "metricId": "ai_workforce_productivity",
+      "metricGroup": "Workforce Productivity",
+      "originalLabel": "Workforce productivity (7 buckets)",
+      "simplifiedLabel": "Expected AI Impact on Role Productivity (%)",
+      "description": "Equal-employer-weighted distribution across 7 AI productivity change buckets vs global distribution.",
+      "unit": "% of reported roles (weighted)",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Employer-weighted reported roles",
+      "timePeriod": "Next 5 years (2027-2032)",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Global 7-bucket distribution (approx 3/4/12/18/23/30/10)",
+      "extractionMethod": "vector_geometry",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Cross-profile compatible",
+      "sourceLocation": "Part II User Guide p. 117",
+      "educational": {
+        "level1Eli5": "How bosses split roles across shrinking productivity, staying flat, or getting faster with AI.",
+        "level2Simplified": "Distribution of expected 5-year AI productivity impacts across reported company roles.",
+        "level3Detailed": "Each firm carries total weight 1 divided equally across reported roles; 0% segments omitted from PDF rects.",
+        "commonMisunderstanding": "Mixing employer-reported role distributions with ADP individual employee surveys.",
+        "methodologicalLimitation": "Represents employer expectations; many firms mark 'Not measured' (~10% globally)."
+      }
+    },
+    {
+      "metricId": "sector_headcount_estimates",
+      "metricGroup": "Workforce Scale (Absent Gap)",
+      "originalLabel": "Employees per sector (referenced in Annex p. 110)",
+      "simplifiedLabel": "Total Workers in Industry (Unavailable)",
+      "description": "Annex p. 110 states Industry Profiles contain employee estimates, yet none appear in pp. 249-304 (VL-002).",
+      "unit": "millions of employees",
+      "populationByProfileType": {
+        "economy": "Surveyed employers operating in the economy (>=100 employees locally; >=20 responses threshold)",
+        "region": "Surveyed employers headquartered in the region (weighted by HQ location)",
+        "industry": "Surveyed employers operating in the industry (>=20 responses threshold)",
+        "industry_cluster": "Surveyed employers across constituent Table A1 industries of the cluster"
+      },
+      "denominator": "Not applicable (not published in Part II)",
+      "timePeriod": "2026 baseline",
+      "applicableProfileTypes": [
+        "economy",
+        "region",
+        "industry",
+        "industry_cluster"
+      ],
+      "benchmarkDefinition": "Unavailable",
+      "extractionMethod": "not_applicable (VL-002)",
+      "missingValueBehavior": "Explicit null / 0% omission documented without imputation",
+      "comparisonCompatibilityGroup": "Incompatible / Unavailable",
+      "sourceLocation": "Annex p. 110 vs Industry Profiles pp. 249-304",
+      "educational": {
+        "level1Eli5": "Total worker count for a whole industry is not printed inside the industry sheets.",
+        "level2Simplified": "Sector headcount estimates referenced in the Annex are missing from Part II Industry Profiles.",
+        "level3Detailed": "Preserved explicitly as unavailable per VL-002; zero headcount imputation permitted.",
+        "commonMisunderstanding": "Attempting to divide Part I totals across 28 industries to fabricate headcounts.",
+        "methodologicalLimitation": "Non-recoverable source omission logged in VL-002."
+      }
+    }
+  ]
+}

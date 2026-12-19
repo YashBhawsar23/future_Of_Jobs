@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "Stage 3C",
+  "visualizations": [
+    { "vizId": "VIZ-HERO-WAFFLE", "routes": ["/", "/overview"], "chartType": "HeadlineWaterfall + Waffle100Grid", "datasets": ["DS-GLOBAL-EMP"], "precision": ["explicitly_published", "derived"], "caveats": ["VL-006"] },
+    { "vizId": "VIZ-MACRO-BUBBLE", "routes": ["/overview", "/trends"], "chartType": "DivergingBarChart + CombinationMatrix", "datasets": ["DS-MACRO"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-005"] },
+    { "vizId": "VIZ-JOBS-DUMBBELL", "routes": ["/jobs", "/jobs/:occupationId"], "chartType": "OccupationBarbell", "datasets": ["DS-JOBS"], "precision": ["geometry_estimated", "unavailable"], "caveats": ["VL-005", "VL-011", "VL-018"] },
+    { "vizId": "VIZ-SKILLS-QUAD", "routes": ["/skills"], "chartType": "QuadrantScatter", "datasets": ["DS-SKILLS"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-005"] },
+    { "vizId": "VIZ-SKILLS-HEATMAP", "routes": ["/skills", "/skills/:skillId"], "chartType": "SkillHeatmapMatrix", "datasets": ["DS-SKILLS"], "precision": ["colour_estimated"], "caveats": ["VL-003"] },
+    { "vizId": "VIZ-WORKERS-100", "routes": ["/", "/overview", "/workforce", "/stories"], "chartType": "Waffle100Grid + StackedBar", "datasets": ["DS-TRAINING"], "precision": ["explicitly_published"], "caveats": ["VL-006"] },
+    { "vizId": "VIZ-TRANS-PATHWAYS", "routes": ["/transitions"], "chartType": "SankeyTransitionFlow + Slopegraph + DivergingBar", "datasets": ["DS-TRANSITIONS"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-004", "VL-008"] },
+    { "vizId": "VIZ-AI-DEPTH-STRIP", "routes": ["/", "/ai"], "chartType": "StripScatter2to4 + StackedBar", "datasets": ["DS-AI"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-004", "VL-007"] },
+    { "vizId": "VIZ-PARTNER-CARDS", "routes": ["/trends", "/skills", "/ai", "/transitions", "/workforce"], "chartType": "IsolatedSmallMultiples", "datasets": ["DS-PARTNERS"], "precision": ["explicitly_published"], "caveats": ["VL-009"] },
+    { "vizId": "VIZ-GEO-MAP", "routes": ["/economies"], "chartType": "WorldChoroplethMap + AccessibleDirectory", "datasets": ["DS-GEO-META", "DS-PROFILE-REGISTRY"], "precision": ["explicitly_published", "geometry_estimated", "unavailable"], "caveats": ["VL-010"] },
+    { "vizId": "VIZ-PROFILE-MACRO", "routes": ["/economies/:id", "/regions/:id", "/industries/:id", "/clusters/:id"], "chartType": "GlobalBenchmarkBullet", "datasets": ["DS-P2-ECONOMY", "DS-P2-REGION", "DS-P2-INDUSTRY", "DS-P2-INDUSTRY_CLUSTER"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-019"] },
+    { "vizId": "VIZ-PROFILE-ROLES", "routes": ["/economies/:id", "/regions/:id", "/industries/:id", "/clusters/:id"], "chartType": "OccupationBarbell", "datasets": ["DS-P2-ECONOMY", "DS-P2-REGION", "DS-P2-INDUSTRY", "DS-P2-INDUSTRY_CLUSTER"], "precision": ["geometry_estimated", "unavailable"], "caveats": ["VL-017", "VL-018"] },
+    { "vizId": "VIZ-PROFILE-SKILLS-STRATS", "routes": ["/economies/:id", "/regions/:id", "/industries/:id", "/clusters/:id"], "chartType": "RankedHorizontalBar", "datasets": ["DS-P2-ECONOMY", "DS-P2-REGION", "DS-P2-INDUSTRY", "DS-P2-INDUSTRY_CLUSTER"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-016"] },
+    { "vizId": "VIZ-PROFILE-WORKFORCE-100", "routes": ["/economies/:id", "/regions/:id", "/industries/:id", "/clusters/:id", "/compare"], "chartType": "Waffle100Grid + 7Bucket100Bar", "datasets": ["DS-P2-ECONOMY", "DS-P2-REGION", "DS-P2-INDUSTRY", "DS-P2-INDUSTRY_CLUSTER"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-020"] },
+    { "vizId": "VIZ-COMPARE-CENTRE", "routes": ["/compare"], "chartType": "SynchronizedSmallMultiples", "datasets": ["DS-COMPATIBILITY", "DS-BENCHMARKS"], "precision": ["explicitly_published", "geometry_estimated"], "caveats": ["VL-002", "VL-009", "VL-019"] }
+  ]
+}

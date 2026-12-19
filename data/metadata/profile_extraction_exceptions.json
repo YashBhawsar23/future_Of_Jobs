@@ -1,0 +1,215 @@
+{
+  "totalExceptions": 21,
+  "exceptions": [
+    {
+      "profileId": "ECON-DENMARK-010",
+      "name": "Denmark",
+      "type": "economy",
+      "pages": [
+        137,
+        138
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-ESTONIA-012",
+      "name": "Estonia",
+      "type": "economy",
+      "pages": [
+        141,
+        142
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-FINLAND-013",
+      "name": "Finland",
+      "type": "economy",
+      "pages": [
+        143,
+        144
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-GREECE-016",
+      "name": "Greece",
+      "type": "economy",
+      "pages": [
+        149,
+        150
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-INDONESIA-019",
+      "name": "Indonesia",
+      "type": "economy",
+      "pages": [
+        155,
+        156
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-IRELAND-020",
+      "name": "Ireland",
+      "type": "economy",
+      "pages": [
+        157,
+        158
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-LATVIA-026",
+      "name": "Latvia",
+      "type": "economy",
+      "pages": [
+        169,
+        170
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-MALAYSIA-028",
+      "name": "Malaysia",
+      "type": "economy",
+      "pages": [
+        173,
+        174
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-NETHERLANDS-031",
+      "name": "Netherlands",
+      "type": "economy",
+      "pages": [
+        179,
+        180
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-PHILIPPINES-037",
+      "name": "Philippines",
+      "type": "economy",
+      "pages": [
+        191,
+        192
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Not measured -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-POLAND-038",
+      "name": "Poland",
+      "type": "economy",
+      "pages": [
+        193,
+        194
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-PORTUGAL-039",
+      "name": "Portugal",
+      "type": "economy",
+      "pages": [
+        195,
+        196
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-QATAR-040",
+      "name": "Qatar",
+      "type": "economy",
+      "pages": [
+        197,
+        198
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-SAUDI-ARABIA-042",
+      "name": "Saudi Arabia",
+      "type": "economy",
+      "pages": [
+        201,
+        202
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "ECON-SOUTH-KOREA-045",
+      "name": "South Korea",
+      "type": "economy",
+      "pages": [
+        207,
+        208
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "REG-NORTHERN-AMERICA-061",
+      "name": "Northern America",
+      "type": "region",
+      "pages": [
+        240,
+        241
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "IND-AEROSPACE-AND-DEFE-065",
+      "name": "Aerospace and defense",
+      "type": "industry",
+      "pages": [
+        249,
+        250
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by 1% to 5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "IND-ELECTRONICS-075",
+      "name": "Electronics",
+      "type": "industry",
+      "pages": [
+        269,
+        270
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "IND-INSTITUTIONAL-AND--082",
+      "name": "Institutional and private investors",
+      "type": "industry",
+      "pages": [
+        283,
+        284
+      ],
+      "issue": "Only 4 key roles met statistical reporting threshold on p. 283 (standard is 6)."
+    },
+    {
+      "profileId": "IND-MEDIA-ENTERTAINMEN-084",
+      "name": "Media, entertainment and sport",
+      "type": "industry",
+      "pages": [
+        287,
+        288
+      ],
+      "issue": "Omitted zero-width rectangle(s) in Workforce productivity stacked bar for bucket(s): Decrease by >5% -> explicitly represented as 0.0%."
+    },
+    {
+      "profileId": "IND-WATER-AND-WASTE-MA-092",
+      "name": "Water and waste management",
+      "type": "industry",
+      "pages": [
+        303,
+        304
+      ],
+      "issue": "Only 3 key roles met statistical reporting threshold on p. 303 (standard is 6)."
+    }
+  ]
+}

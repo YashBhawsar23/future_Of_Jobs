@@ -1,0 +1,126 @@
+{
+  "datasetId": "DS-COMPATIBILITY",
+  "datasetVersion": "2027.2.0-stage2b",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "extractedAt": "2026-12-14T05:14:34Z",
+  "description": "Explicit statistical and denominator rules governing valid vs prohibited cross-profile and Part I comparisons.",
+  "rules": [
+    {
+      "ruleId": "COMP-ECON-ECON",
+      "leftType": "economy",
+      "rightType": "economy",
+      "compatible": true,
+      "metricGroups": [
+        "macrotrends_25",
+        "labour_market_churn",
+        "key_roles",
+        "skill_disruption",
+        "core_skills_top5",
+        "skills_on_rise_top5",
+        "upskilling_100_workers",
+        "workforce_size_outlook",
+        "human_capital_constraints",
+        "talent_management_top5",
+        "public_policies_top5",
+        "workforce_strategies_top3",
+        "ai_productivity_strategies_top3",
+        "workforce_productivity_7buckets"
+      ],
+      "rationale": "Both economies reflect employers operating locally (>=100 local employees, >=20 responses) under the same 2026 survey wave and 2027-2032 horizon.",
+      "requiredDisclaimers": [
+        "Multi-country firms may appear in up to 5 economies where they employ >=100 staff (Annex p. 109).",
+        "Top-N lists (top 5 skills/practices/policies, top 3 strategies) only allow overlap comparison for items ranked in both entities' top N."
+      ]
+    },
+    {
+      "ruleId": "COMP-ECON-GLOBAL",
+      "leftType": "economy",
+      "rightType": "global_benchmark",
+      "compatible": true,
+      "metricGroups": [
+        "all_profile_groups"
+      ],
+      "rationale": "Every profile chart embeds exact WEF Global diamond / integer benchmarks derived from the same survey instrument.",
+      "requiredDisclaimers": [
+        "Global averages cover all 55 economies and 28 industries, whereas economy figures reflect local-operating firms meeting >=20 responses."
+      ]
+    },
+    {
+      "ruleId": "COMP-REG-REG",
+      "leftType": "region",
+      "rightType": "region",
+      "compatible": true,
+      "metricGroups": [
+        "all_profile_groups"
+      ],
+      "rationale": "All 9 regions share identical headquarters-weighted sampling rules (Annex p. 108, User Guide p. 115).",
+      "requiredDisclaimers": [
+        "Regions aggregate companies headquartered in that region, NOT unweighted averages of national economy profiles."
+      ]
+    },
+    {
+      "ruleId": "COMP-IND-IND",
+      "leftType": "industry",
+      "rightType": "industry",
+      "compatible": true,
+      "metricGroups": [
+        "all_profile_groups"
+      ],
+      "rationale": "All 28 industries share identical industry-operating survey denominators (>=20 responses, up to 3 sectors/company).",
+      "requiredDisclaimers": [
+        "Top-N skills/roles vary by industry; missing items outside top 5/6 are not 0%. Water & waste (3 roles) and Investors (4 roles) have truncated Key Roles lists."
+      ]
+    },
+    {
+      "ruleId": "COMP-CLUST-CLUST",
+      "leftType": "industry_cluster",
+      "rightType": "industry_cluster",
+      "compatible": true,
+      "metricGroups": [
+        "all_profile_groups"
+      ],
+      "rationale": "All 17 Table A1 industry clusters share consistent cluster aggregation rules.",
+      "requiredDisclaimers": [
+        "Clusters are Table A1 WEF groupings (p. 109); multi-industry firms can span clusters."
+      ]
+    },
+    {
+      "ruleId": "COMP-ECON-PARTNER",
+      "leftType": "economy",
+      "rightType": "external_partner",
+      "compatible": false,
+      "metricGroups": [],
+      "rationale": "Partner datasets (ADP, Indeed, Coursera, Workhuman, LinkedIn, Handshake, BetterUp, NVIDIA) use distinct non-WEF populations, time windows, and definitions (VL-009).",
+      "requiredDisclaimers": [
+        "Display partner metrics alongside WEF benchmarks only as separate contextual cards, never pooled in the same axis or delta calculation."
+      ]
+    }
+  ],
+  "prohibitedComparisons": [
+    {
+      "id": "NO-ECON-TO-REG-AVG",
+      "description": "Computing a regional value by averaging economy profiles, or comparing HQ-weighted region shares directly as aggregates of operating-in economy shares.",
+      "reason": "User Guide p. 115 & Annex p. 108 define Regions by company HQ whereas Economies include all operating firms with >=100 local staff."
+    },
+    {
+      "id": "NO-IND-HEADCOUNT",
+      "description": "Comparing industry profiles by total sector employment headcounts.",
+      "reason": "No sector employee headcounts appear in Part II Industry Profiles (VL-002)."
+    },
+    {
+      "id": "NO-UNCOVERED-ZERO",
+      "description": "Treating non-covered countries (~140+ countries outside the 55) as 0% growth/churn.",
+      "reason": "Absence reflects the >=20 response publication threshold (VL-010)."
+    },
+    {
+      "id": "NO-CITATION-VS-NETDIF",
+      "description": "Directly subtracting Macrotrend Citation Share (%) from Net dif. (pp).",
+      "reason": "Citation share uses all surveyed firms as denominator; Net dif. uses only firms that selected that trend."
+    },
+    {
+      "id": "NO-TRUNCATED-TOPN-AS-ZERO",
+      "description": "Assuming a skill/practice/policy absent from an entity's Top 5 or Top 3 equals 0%.",
+      "reason": "Part II profiles display only Top 5 (or Top 3) ranked items; non-top-N shares are unprinted."
+    }
+  ]
+}

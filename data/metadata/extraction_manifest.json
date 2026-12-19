@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-13T20:23:01Z",
+  "sourcePdfSha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+  "scripts": [
+    "scripts/extraction/extract_pages.py",
+    "scripts/extraction/extract_part1_meta_macro.py",
+    "scripts/extraction/extract_part1_jobs.py",
+    "scripts/extraction/extract_part1_skills_heatmaps.py",
+    "scripts/extraction/extract_part1_transitions.py",
+    "scripts/extraction/extract_part1_strategies_ai.py",
+    "scripts/extraction/extract_part1_partners_glossary.py",
+    "scripts/transformation/enrich_part1.py",
+    "scripts/validation/audit_part1.py"
+  ],
+  "recordCounts": {
+    "totalProvenanceRecords": 2679,
+    "uniqueRecordIds": 2679,
+    "duplicateRecordIds": [],
+    "heatmapCellsTotal": 2856,
+    "byExtractionMethodProvenanceOnly": {
+      "vector_geometry": 861,
+      "explicit_text": 1348,
+      "chart_label": 328,
+      "table_value": 117,
+      "derived_calculation": 25
+    },
+    "combinedWithHeatmapCells": {
+      "explicitPublishedTextTableChart": 1793,
+      "vectorGeometry": 861,
+      "colourInterpolation": 2856,
+      "derivedCalculation": 25,
+      "manualTranscription": 0,
+      "missingOrUnavailable": 3,
+      "grandTotalDataPoints": 5535
+    },
+    "byPrecisionClassProvenanceOnly": {
+      "geometry_estimated": 842,
+      "explicitly_published": 1790,
+      "unavailable": 3,
+      "derived": 25,
+      "independently_corroborated": 19
+    },
+    "byVerificationStatusProvenanceOnly": {
+      "automatically_validated": 2645,
+      "visually_verified": 31,
+      "extracted": 3
+    }
+  },
+  "datasetsSummary": {
+    "DS-AI": {
+      "file": "data/validated/part1/ai-transformation.json",
+      "sizeBytes": 130785,
+      "provenanceRecords": 118,
+      "structuredNonProvenanceRows": 15,
+      "extractionMethods": {
+        "vector_geometry": 39,
+        "explicit_text": 79
+      },
+      "precisionClasses": {
+        "geometry_estimated": 39,
+        "explicitly_published": 79
+      },
+      "verificationStatuses": {
+        "automatically_validated": 118
+      }
+    },
+    "DS-EDU-CONCEPTS": {
+      "file": "data/validated/part1/educational-concepts.json",
+      "sizeBytes": 13816,
+      "provenanceRecords": 0,
+      "structuredNonProvenanceRows": 8,
+      "extractionMethods": {},
+      "precisionClasses": {},
+      "verificationStatuses": {}
+    },
+    "DS-PARTNERS": {
+      "file": "data/validated/part1/external-research.json",
+      "sizeBytes": 521004,
+      "provenanceRecords": 388,
+      "structuredNonProvenanceRows": 0,
+      "extractionMethods": {
+        "chart_label": 196,
+        "explicit_text": 24,
+        "vector_geometry": 51,
+        "table_value": 117
+      },
+      "precisionClasses": {
+        "explicitly_published": 337,
+        "geometry_estimated": 51
+      },
+      "verificationStatuses": {
+        "visually_verified": 31,
+        "automatically_validated": 357
+      }
+    },
+    "DS-GLOBAL-EMP": {
+      "file": "data/validated/part1/global-employment.json",
+      "sizeBytes": 24505,
+      "provenanceRecords": 22,
+      "structuredNonProvenanceRows": 0,
+      "extractionMethods": {
+        "explicit_text": 22
+      },
+      "precisionClasses": {
+        "explicitly_published": 22
+      },
+      "verificationStatuses": {
+        "automatically_validated": 22
+      }
+    },
+    "DS-GLOSSARY": {
+      "file": "data/validated/part1/glossary.json",
+      "sizeBytes": 37918,
+      "provenanceRecords": 0,
+      "structuredNonProvenanceRows": 48,
+      "extractionMethods": {},
+      "precisionClasses": {},
+      "verificationStatuses": {}
+    },
+    "DS-TRANSITIONS": {
+      "file": "data/validated/part1/job-transitions.json",
+      "sizeBytes": 177492,
+      "provenanceRecords": 139,
+      "structuredNonProvenanceRows": 52,
+      "extractionMethods": {
+        "explicit_text": 76,
+        "vector_geometry": 63
+      },
+      "precisionClasses": {
+        "explicitly_published": 76,
+        "geometry_estimated": 63
+      },
+      "verificationStatuses": {
+        "automatically_validated": 139
+      }
+    },
+    "DS-MACRO": {
+      "file": "data/validated/part1/macrotrends.json",
+      "sizeBytes": 237065,
+      "provenanceRecords": 215,
+      "structuredNonProvenanceRows": 0,
+      "extractionMethods": {
+        "explicit_text": 172,
+        "derived_calculation": 25,
+        "vector_geometry": 18
+      },
+      "precisionClasses": {
+        "explicitly_published": 171,
+        "unavailable": 1,
+        "derived": 25,
+        "geometry_estimated": 18
+      },
+      "verificationStatuses": {
+        "automatically_validated": 214,
+        "extracted": 1
+      }
+    },
+    "DS-METHODOLOGY": {
+      "file": "data/validated/part1/methodology.json",
+      "sizeBytes": 7787,
+      "provenanceRecords": 0,
+      "structuredNonProvenanceRows": 0,
+      "extractionMethods": {},
+      "precisionClasses": {},
+      "verificationStatuses": {}
+    },
+    "DS-JOBS": {
+      "file": "data/validated/part1/occupations.json",
+      "sizeBytes": 742170,
+      "provenanceRecords": 597,
+      "structuredNonProvenanceRows": 0,
+      "extractionMethods": {
+        "vector_geometry": 597
+      },
+      "precisionClasses": {
+        "geometry_estimated": 578,
+        "independently_corroborated": 19
+      },
+      "verificationStatuses": {
+        "automatically_validated": 597
+      }
+    },
+    "DS-META": {
+      "file": "data/validated/part1/report-metadata.json",
+      "sizeBytes": 42205,
+      "provenanceRecords": 0,
+      "structuredNonProvenanceRows": 0,
+      "extractionMethods": {},
+      "precisionClasses": {},
+      "verificationStatuses": {}
+    },
+    "DS-CHAPTERS": {
+      "file": "data/validated/part1/report-structure.json",
+      "sizeBytes": 30676,
+      "provenanceRecords": 0,
+      "structuredNonProvenanceRows": 81,
+      "extractionMethods": {},
+      "precisionClasses": {},
+      "verificationStatuses": {}
+    },
+    "DS-SKILLS": {
+      "file": "data/validated/part1/skills.json",
+      "sizeBytes": 2179963,
+      "provenanceRecords": 880,
+      "structuredNonProvenanceRows": 2884,
+      "extractionMethods": {
+        "explicit_text": 846,
+        "vector_geometry": 34
+      },
+      "precisionClasses": {
+        "explicitly_published": 846,
+        "geometry_estimated": 34
+      },
+      "verificationStatuses": {
+        "automatically_validated": 880
+      }
+    },
+    "DS-TRAINING": {
+      "file": "data/validated/part1/training-and-roi.json",
+      "sizeBytes": 118851,
+      "provenanceRecords": 106,
+      "structuredNonProvenanceRows": 28,
+      "extractionMethods": {
+        "explicit_text": 47,
+        "vector_geometry": 59
+      },
+      "precisionClasses": {
+        "explicitly_published": 47,
+        "geometry_estimated": 59
+      },
+      "verificationStatuses": {
+        "automatically_validated": 106
+      }
+    },
+    "DS-STRATEGIES": {
+      "file": "data/validated/part1/workforce-strategies.json",
+      "sizeBytes": 246559,
+      "provenanceRecords": 214,
+      "structuredNonProvenanceRows": 29,
+      "extractionMethods": {
+        "explicit_text": 82,
+        "chart_label": 132
+      },
+      "precisionClasses": {
+        "explicitly_published": 212,
+        "unavailable": 2
+      },
+      "verificationStatuses": {
+        "automatically_validated": 212,
+        "extracted": 2
+      }
+    }
+  }
+}

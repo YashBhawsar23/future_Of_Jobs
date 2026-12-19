@@ -1,0 +1,225 @@
+{
+  "auditStage": "Stage 8A-GA",
+  "auditDate": "2026-12-16",
+  "scope": "Stages 1-8A-R implementation, 129 validated datasets, and Stages 8B-13 design/blueprint specs",
+  "datasetIntegrityChecksumsMatched": 129,
+  "datasetIntegrityMismatches": 0,
+  "progressionRecommendation": "Outcome B",
+  "severityCounts": {
+    "Critical": 0,
+    "High": 5,
+    "Medium": 7,
+    "Low": 2,
+    "Enhancement": 1,
+    "No Issue": 1
+  },
+  "findings": [
+    {
+      "id": "GA-001",
+      "title": "Broken Healthcare Occupation Link in AI Task Scenario (/jobs/nursing-professionals)",
+      "category": "Functional Defect & Personalization Side-Effect",
+      "severity": "High",
+      "remediationGroup": "Group A",
+      "evidence": [
+        "src/lib/data/stage8aAiAdapter.ts:1163 (linkedOccupationId: 'nursing-professionals')",
+        "data/validated/part1/occupations.json (canonical slug is 'nurses')",
+        "audit/general-audience-alignment/screenshots/05-nursing-professionals-404-state.png"
+      ],
+      "description": "Selecting Healthcare Professional in /ai and clicking 'Explore this occupation' routes to /jobs/nursing-professionals and displays 'Canonical occupation not found'."
+    },
+    {
+      "id": "GA-002",
+      "title": "Narrow 4-Axis Clustering Across Unsorted Defaults, Examples & Personas (India, Software Developer / IT, Customer Support, Students & Graduates)",
+      "category": "Personalization Bias",
+      "severity": "High",
+      "remediationGroup": "Group A",
+      "evidence": [
+        "src/routes/DiscoverPage.tsx:55,62,127",
+        "src/components/navigation/SearchModal.tsx:246",
+        "src/features/homepage/HomeWorldStoriesFooterSections.tsx:9",
+        "src/features/homepage/HomeSkillsTrainingAiSection.tsx:16,45",
+        "src/lib/data/stage8aAiAdapter.ts:909,975",
+        "src/routes/AiExplorerPage.tsx:376-381",
+        "src/components/charts/IndustryLandscapeScatter.tsx:123-128",
+        "src/routes/IndustryDetailPage.tsx:116-119",
+        "src/routes/ClusterDetailPage.tsx:116-119"
+      ],
+      "description": "Curated examples, default tabs, featured previews, and comparison anchors concentrate around India, Software Developers / IT, Customer Support, and Students despite zero user prompts requesting owner personalization."
+    },
+    {
+      "id": "GA-003",
+      "title": "Under-Representation of Large Frontline & Non-Tech Workforce Groups in Curated Examples",
+      "category": "Audience Representation",
+      "severity": "High",
+      "remediationGroup": "Group A",
+      "evidence": [
+        "data/validated/part1/occupations.json (Agricultural workers +12.0M, Construction trades +9.69M, Nurses +8.4M, Cashiers -11.0M)",
+        "src/features/homepage/HomeSkillsTrainingAiSection.tsx:14-36",
+        "src/lib/data/stage8aAiAdapter.ts:909-1225"
+      ],
+      "description": "Interactive task simulators feature zero agriculture, construction/trades, factory, retail, or logistics examples, while the only healthcare role link on /ai is broken."
+    },
+    {
+      "id": "GA-004",
+      "title": "Global Search Fails Everyday Worker Terms (Farmer, Retail worker, Software Developer) and Natural Questions",
+      "category": "Search & Discoverability",
+      "severity": "High",
+      "remediationGroup": "Group A",
+      "evidence": [
+        "src/components/navigation/SearchModal.tsx:146-228",
+        "audit/general-audience-alignment/screenshots/02-search-modal-farmer-empty.png"
+      ],
+      "description": "Live browser search against dist/ returned 'Entertainers and performers...' for 'Farmer', off-target entries for 'Retail worker', empty results for 'Software Developer', and empty results for natural questions ('Will AI take my job?', 'Which jobs are safest?', 'How can I prepare?', 'Best skills to learn')."
+    },
+    {
+      "id": "GA-005",
+      "title": "Stage 9 (ST-07, ST-10) & Stage 10 (/career-navigator, /compare) Blueprints Codify Single-Country & Single-Role Bias",
+      "category": "Future Stage Alignment",
+      "severity": "High",
+      "remediationGroup": "Group C",
+      "evidence": [
+        "data/design/stories.json:78-88,114-124",
+        "docs/STORYBOARDS.md:18,21",
+        "docs/wireframes/stories-navigator-library.md:38",
+        "docs/COMPARISON_UX.md:24,31,33",
+        "docs/wireframes/profiles-and-compare.md:66,68,73"
+      ],
+      "description": "Story ST-07 targets Software Development exclusively and ST-10 targets India exclusively across the 12-story lineup; Stage 10 wireframes default to India + Software Developers and India vs Germany vs USA / IT vs Finance."
+    },
+    {
+      "id": "GA-006",
+      "title": "Global Reading-Level Switcher Hidden Below 768px Inside Hamburger Drawer",
+      "category": "Mobile Accessibility & Inclusivity",
+      "severity": "Medium",
+      "remediationGroup": "Group B",
+      "evidence": [
+        "src/components/navigation/SiteHeader.tsx:211",
+        "audit/general-audience-alignment/screenshots/06-mobile-header-no-reading-level.png"
+      ],
+      "description": "Mobile header renders FutureWork 2032, Search button, Theme button, and Menu toggle, hiding the global reading-level control (hidden md:block)."
+    },
+    {
+      "id": "GA-007",
+      "title": "Unexplained 'ELI5' Acronym & Residual Technical/Ledger Jargon in Plain-Language Surfaces",
+      "category": "Readability & Terminology",
+      "severity": "Medium",
+      "remediationGroup": "Group B",
+      "evidence": [
+        "src/components/navigation/SiteHeader.tsx:21",
+        "src/components/education/ExplanationSystem.tsx:16",
+        "src/lib/data/stage8aAiAdapter.ts",
+        "audit/general-audience-alignment/screenshots/07-economies-default-comparison.png"
+      ],
+      "description": "Primary toggle uses insider acronym 'ELI5'; Economy Simplified hero displays raw '(VL-010)' ledger codes; AI scenario copy includes software jargon ('boilerplate API handlers', 'regex', 'CI gates', 'zero-trust governance')."
+    },
+    {
+      "id": "GA-008",
+      "title": "Default Geographic Spotlights and Comparison Presets Exclude Africa, Latin America & MENA",
+      "category": "Geographic Representation",
+      "severity": "Medium",
+      "remediationGroup": "Group A",
+      "evidence": [
+        "src/components/charts/WorldChoroplethMap.tsx:521-527",
+        "src/components/profiles/GeoComparisonPanel.tsx:85-96"
+      ],
+      "description": "Spotlights (India, US, Germany, Japan, Singapore) and presets (India/Germany/USA; South Asia/Europe/North America) omit Sub-Saharan Africa, Latin America, and MENA despite Niger & Nigeria leading global churn at 38%."
+    },
+    {
+      "id": "GA-009",
+      "title": "Duplicated Hero Reading-Level Controls & Unused Inline GlossaryTerm Popovers",
+      "category": "Educational UX",
+      "severity": "Medium",
+      "remediationGroup": "Group B",
+      "evidence": [
+        "src/components/education/ExplanationSystem.tsx:57-86,111-162",
+        "audit/general-audience-alignment/screenshots/03-discover-desktop-light.png"
+      ],
+      "description": "Hero sections duplicate the sticky header's reading-level segmented control while built-in GlossaryTerm click definitions remain unused across Home, Discover, Overview, and AI Explorer."
+    },
+    {
+      "id": "GA-010",
+      "title": "Primary Header & Footer Present 13 Pending PlaceholderPage Routes Without Preview Distinction",
+      "category": "Navigation Clarity",
+      "severity": "Medium",
+      "remediationGroup": "Group B / D",
+      "evidence": [
+        "src/app/router.tsx:102,111-124,127",
+        "audit/general-audience-alignment/screenshots/01-home-desktop-top.png"
+      ],
+      "description": "Top navigation links (Career Navigator, Stories, Report) and footer links point to PlaceholderPage routes scheduled for Stages 8B-11 without visual staging labels."
+    },
+    {
+      "id": "GA-011",
+      "title": "SearchModal Flashes Empty Result State Before Async Indexes Finish Loading",
+      "category": "Search UX State",
+      "severity": "Medium",
+      "remediationGroup": "Group B",
+      "evidence": [
+        "src/components/navigation/SearchModal.tsx:70-187,284-288"
+      ],
+      "description": "Opening Search and typing before dynamic datasets finish fetching displays 'No matching modules or glossary terms found' instead of an accessible loading state."
+    },
+    {
+      "id": "GA-012",
+      "title": "Keyboard Focus Trap, Touch Tooltips, Slider Steppers & Tablist Arrow Keys Incomplete",
+      "category": "Interaction Accessibility",
+      "severity": "Medium",
+      "remediationGroup": "Group B",
+      "evidence": [
+        "src/components/ui/Disclosure.tsx",
+        "src/components/data/PrecisionBadge.tsx",
+        "src/routes/OverviewPage.tsx",
+        "src/features/homepage/HomeSkillsTrainingAiSection.tsx"
+      ],
+      "description": "Drawer lacks Tab focus trapping; PrecisionBadge tooltips depend on hover; range sliders omit +/- stepper buttons; custom tablists omit Left/Right arrow navigation."
+    },
+    {
+      "id": "GA-013",
+      "title": "Self-Compare Query on Agricultural Workers Detail Page & Stale Footer Ledger Label",
+      "category": "Minor Defect",
+      "severity": "Low",
+      "remediationGroup": "Group A / B",
+      "evidence": [
+        "src/routes/OccupationDetailPage.tsx:134",
+        "audit/general-audience-alignment/screenshots/05-nursing-professionals-404-state.png"
+      ],
+      "description": "OccupationDetailPage constructs ?compare=agricultural-workers,agricultural-workers when viewing agricultural-workers; footer displays VL-001-VL-021 despite ledger extending to VL-023."
+    },
+    {
+      "id": "GA-014",
+      "title": "Coding-Specific Phrasing Inside General Students & Graduates Advice Box",
+      "category": "Content Readability",
+      "severity": "Low",
+      "remediationGroup": "Group B",
+      "evidence": [
+        "src/routes/OverviewPage.tsx:801"
+      ],
+      "description": "Advises general 'Students & Graduates' audience against 'narrow syntax skills alone'."
+    },
+    {
+      "id": "GA-015",
+      "title": "Lead Stage 8B & Stage 8C With Everyday Frontline Transition Examples",
+      "category": "Enhancement",
+      "severity": "Enhancement",
+      "remediationGroup": "Group C",
+      "evidence": [
+        "docs/IMPLEMENTATION_PLAN.md",
+        "docs/PAGE_BLUEPRINTS.md"
+      ],
+      "description": "Stage 8B/8C planning specs are neutral structurally; leading with everyday transitions (retail cashier, clerk, logistics, care) will balance prior tech skew."
+    },
+    {
+      "id": "GA-016",
+      "title": "Strong Data-Driven Sorting Neutrality, Strict Missingness Safeguards & Verified Immutable Datasets",
+      "category": "Verified Strength",
+      "severity": "No Issue",
+      "remediationGroup": "None",
+      "evidence": [
+        "audit/stage7b-dataset-checksums.json (129/129 matching hashes)",
+        "data/validated/part1/occupations.json",
+        "data/metadata/geoExplorerIndex.json"
+      ],
+      "description": "Underlying sort rankings, statistical precision badges, unavailable-country refusals, non-alarmist AI framing, and zero-tracking architecture strongly align with public educational neutrality."
+    }
+  ]
+}

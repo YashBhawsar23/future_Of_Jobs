@@ -1,0 +1,267 @@
+{
+  "generatedAt": "2026-12-14T05:17:24Z",
+  "datasetVersion": "2027.2.0-consolidated-stage2",
+  "sourcePdf": {
+    "path": "c:\\Users\\Yash\\Videos\\WEF_Future_of_Jobs_Report_2027.pdf",
+    "filename": "WEF_Future_of_Jobs_Report_2027.pdf",
+    "fileSizeBytes": 11066468,
+    "sha256": "cc11124e453ed6ef215d3e1376d0ee8539d908fa96c9243361a1ec2c2ff117d4",
+    "pageCount": 345,
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "",
+      "author": "",
+      "subject": "",
+      "keywords": "",
+      "creator": "Adobe InDesign 22.0 (Macintosh)",
+      "producer": "iLovePDF",
+      "creationDate": "D:20261201153734+01'00'",
+      "modDate": "D:20261201143949Z",
+      "trapped": "",
+      "encryption": null
+    },
+    "fingerprintVerified": true
+  },
+  "datasets": [
+    {
+      "datasetId": "DS-AI",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/ai-transformation.json",
+      "sizeBytes": 130785,
+      "provenanceRecords": 118,
+      "structuredRows": 0,
+      "description": "Chapter 5.3 AI workplace transformation: productivity expectations, 14 emerging task categories (Table 5.1), 5 deployment depth models (Table 5.2, Figs 5.11-5.12), productivity strategies (Fig 5.13), and AI workforce risks (Figs 5.14-5.15)."
+    },
+    {
+      "datasetId": "DS-EDU-CONCEPTS",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/educational-concepts.json",
+      "sizeBytes": 13816,
+      "provenanceRecords": 0,
+      "structuredRows": 0,
+      "description": "Structured educational concepts linking Part I findings to the three-level explanation system and interactive stories."
+    },
+    {
+      "datasetId": "DS-PARTNERS",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/external-research.json",
+      "sizeBytes": 521004,
+      "provenanceRecords": 388,
+      "structuredRows": 0,
+      "description": "External partner collaboration datasets (NVIDIA, Coursera, Workhuman, Indeed, BetterUp, LinkedIn, ADP Research, Handshake), strictly isolated from WEF survey metrics."
+    },
+    {
+      "datasetId": "DS-GLOBAL-EMP",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/global-employment.json",
+      "sizeBytes": 24505,
+      "provenanceRecords": 22,
+      "structuredRows": 0,
+      "description": "Global macroeconomic & ILO labour baselines (Introduction pp. 10-11) and 2027-2032 formal employment outlook (Section 2.2, Figure 2.4)."
+    },
+    {
+      "datasetId": "DS-GLOSSARY",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/glossary.json",
+      "sizeBytes": 37918,
+      "provenanceRecords": 0,
+      "structuredRows": 0,
+      "description": "Multilevel educational glossary (ELI5, Simplified, Detailed) covering all required FutureWork 2032 and WEF 2027 report terminology."
+    },
+    {
+      "datasetId": "DS-TRANSITIONS",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/job-transitions.json",
+      "sizeBytes": 177492,
+      "provenanceRecords": 139,
+      "structuredRows": 0,
+      "description": "Chapter 4 job transition pathways, O*NET skill bundles, skill gap comparisons, 27 declining role pathway maps, 24 declining role 2027->2032 viable pathway projections, and 25 skill gap drivers."
+    },
+    {
+      "datasetId": "DS-MACRO",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/macrotrends.json",
+      "sizeBytes": 237065,
+      "provenanceRecords": 215,
+      "structuredRows": 0,
+      "description": "All 5 macrotrend families, 25 individual macrotrends, income-group demographic splits, 20 trend combinations, and macrotrend employment attributions (Chapters 1 & 2.3)."
+    },
+    {
+      "datasetId": "DS-METHODOLOGY",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/methodology.json",
+      "sizeBytes": 7787,
+      "provenanceRecords": 0,
+      "structuredRows": 0,
+      "description": "Research methodology, survey sampling rules, projection equations, O*NET pathway exclusions, and Part II metric definitions from Annex (pp. 107-113) and User Guide (pp. 115-117)."
+    },
+    {
+      "datasetId": "DS-JOBS",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/occupations.json",
+      "sizeBytes": 742170,
+      "provenanceRecords": 597,
+      "structuredRows": 0,
+      "description": "All 158 occupations meeting survey thresholds in Figure 2.2 (creation %, displacement %, net growth %), Top 15 fastest-growing/declining (Fig 2.1), and Top 15 absolute job creation/displacement in millions (Fig 2.3)."
+    },
+    {
+      "datasetId": "DS-META",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/report-metadata.json",
+      "sizeBytes": 42205,
+      "provenanceRecords": 0,
+      "structuredRows": 0,
+      "description": "Report provenance, survey design parameters, participating economies/industries/clusters, partners, and 100 endnotes."
+    },
+    {
+      "datasetId": "DS-CHAPTERS",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/report-structure.json",
+      "sizeBytes": 30676,
+      "provenanceRecords": 0,
+      "structuredRows": 0,
+      "description": "Hierarchical map of WEF Future of Jobs Report 2027 (345 pages) and Part I visual/tabular artifact accountability."
+    },
+    {
+      "datasetId": "DS-SKILLS",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/skills.json",
+      "sizeBytes": 2179963,
+      "provenanceRecords": 880,
+      "structuredRows": 2884,
+      "description": "All 34 skills across 5 New Economy Skill categories, core share (Fig 3.3), evolution (Fig 3.6), hard-to-hire (Fig 3.10), regional matrices (Figs 3.7, 3.11), 28-industry archetypes (Fig 3.9), 2032 quadrant portfolio (Fig 3.13), and 3 calibrated 34x28 industry heatmaps (Figs 3.4, 3.8, 3.12)."
+    },
+    {
+      "datasetId": "DS-TRAINING",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/training-and-roi.json",
+      "sizeBytes": 118851,
+      "provenanceRecords": 106,
+      "structuredRows": 0,
+      "description": "Historical skill disruption (2016-2027), adaptability regression findings, training completion by industry, 100-worker upskilling outlook globally & across 28 industries, and training ROI timeframes."
+    },
+    {
+      "datasetId": "DS-STRATEGIES",
+      "stage": "2A",
+      "datasetVersion": "2027.1.0-part1",
+      "filePath": "data/validated/part1/workforce-strategies.json",
+      "sizeBytes": 246559,
+      "provenanceRecords": 214,
+      "structuredRows": 0,
+      "description": "Chapter 5.1-5.2 workforce size evolution across 28 industries, human-capital constraints, deployment strategies, talent location drivers, talent management practices, strategic talent pools, skill assessment evolution, and public policy preferences."
+    },
+    {
+      "datasetId": "DS-PROFILE-REGISTRY",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/profile-registry.json",
+      "sizeBytes": 136037,
+      "provenanceRecords": 0,
+      "structuredRows": 109,
+      "description": "Canonical registry of all 109 Part II profiles (55 economies, 9 regions, 28 industries, 17 industry clusters)."
+    },
+    {
+      "datasetId": "DS-METRIC-REGISTRY",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/metric-registry.json",
+      "sizeBytes": 32115,
+      "provenanceRecords": 0,
+      "structuredRows": 16,
+      "description": "Canonical registry of all recurring Part II profile metric groups across Economy, Region, Industry, and Industry Cluster profiles."
+    },
+    {
+      "datasetId": "DS-BENCHMARKS",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/global-benchmarks.json",
+      "sizeBytes": 85831,
+      "provenanceRecords": 0,
+      "structuredRows": 0,
+      "description": "Cross-profile global benchmark verification across all 109 profiles and against Part I datasets."
+    },
+    {
+      "datasetId": "DS-COMPATIBILITY",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/comparison-compatibility.json",
+      "sizeBytes": 5514,
+      "provenanceRecords": 0,
+      "structuredRows": 6,
+      "description": "Explicit statistical and denominator rules governing valid vs prohibited cross-profile and Part I comparisons."
+    },
+    {
+      "datasetId": "DS-GEO-META",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/geographic-metadata.json",
+      "sizeBytes": 23066,
+      "provenanceRecords": 0,
+      "structuredRows": 55,
+      "description": "Unambiguous ISO 3166-1 alpha-2/alpha-3/numeric mappings for the 55 report economies, kept separate from research survey figures."
+    },
+    {
+      "datasetId": "DS-ENTITY-LINKS",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/entity-relationships.json",
+      "sizeBytes": 43156,
+      "provenanceRecords": 0,
+      "structuredRows": 115,
+      "description": "Cross-entity resolution linking 109 Part II profiles to Part I occupations (158), skills (34), macrotrends (25), and Table A1 clusters (17)."
+    },
+    {
+      "datasetId": "DS-P2-ECONOMY",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/economies/*.json",
+      "sizeBytes": 14680226,
+      "provenanceRecords": 11990,
+      "structuredRows": 55,
+      "description": "55 individually loadable Part II economy profiles."
+    },
+    {
+      "datasetId": "DS-P2-REGION",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/regions/*.json",
+      "sizeBytes": 2402512,
+      "provenanceRecords": 1962,
+      "structuredRows": 9,
+      "description": "9 individually loadable Part II region profiles."
+    },
+    {
+      "datasetId": "DS-P2-INDUSTRY",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/industries/*.json",
+      "sizeBytes": 7586891,
+      "provenanceRecords": 6072,
+      "structuredRows": 28,
+      "description": "28 individually loadable Part II industry profiles."
+    },
+    {
+      "datasetId": "DS-P2-INDUSTRY_CLUSTER",
+      "stage": "2B",
+      "datasetVersion": "2027.2.0-stage2b",
+      "filePath": "data/validated/part2/clusters/*.json",
+      "sizeBytes": 4662395,
+      "provenanceRecords": 3706,
+      "structuredRows": 17,
+      "description": "17 individually loadable Part II industry_cluster profiles."
+    }
+  ]
+}

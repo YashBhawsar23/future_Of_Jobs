@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-14T05:17:24Z",
+  "totalReportPages": 345,
+  "pagesAccountedFor": 345,
+  "part1AndBackMatterExtractedPages": 123,
+  "part2ExtractedPages": 222,
+  "profilesAccountedAndExtracted": 109,
+  "economiesExtracted": 55,
+  "regionsExtracted": 9,
+  "industriesExtracted": 28,
+  "industryClustersExtracted": 17,
+  "occupationsPart1": 158,
+  "skillsPart1": 34,
+  "macrotrendsPart1": 25,
+  "heatmapsPart1": 3,
+  "externalPartnersPart1": 8
+}

@@ -1,0 +1,539 @@
+{
+  "schemaVersion": "1.0.0",
+  "stage": "Stage 3A",
+  "legacyRedirects": [
+    { "from": "/countries", "to": "/economies" },
+    { "from": "/countries/:economyId", "to": "/economies/:economyId" },
+    { "from": "/forces-of-change", "to": "/trends" },
+    { "from": "/ai-automation", "to": "/ai" },
+    { "from": "/strategies", "to": "/workforce" },
+    { "from": "/library", "to": "/report" },
+    { "from": "/navigator", "to": "/career-navigator" }
+  ],
+  "routes": [
+    {
+      "routeId": "RT-HOME",
+      "path": "/",
+      "titleTemplate": "FutureWork 2032 — Understand the Changing World of Work",
+      "mode": "A",
+      "purpose": "Immersive editorial entry introducing headline findings, interactive previews, and exploration pathways.",
+      "audience": ["Citizen", "Student", "Professional", "Educator"],
+      "requiredDataFiles": [
+        "data/validated/part1/report-metadata.json",
+        "data/validated/part1/global-employment.json",
+        "data/validated/part1/macrotrends.json",
+        "data/validated/part1/educational-concepts.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Key Findings (pp. 6–8), Ch. 1–5 headline datasets",
+      "plannedStage": "Stage 5"
+    },
+    {
+      "routeId": "RT-DISCOVER",
+      "path": "/discover",
+      "titleTemplate": "Discover — Guided Journeys Into 2032 | FutureWork 2032",
+      "mode": "A",
+      "purpose": "Structured guided-learning hub tailored to beginners, students, and career switchers.",
+      "audience": ["Citizen", "Student", "Career Changer"],
+      "requiredDataFiles": [
+        "data/validated/part1/educational-concepts.json",
+        "data/validated/part1/global-employment.json",
+        "data/validated/part1/glossary.json"
+      ],
+      "queryParams": ["track"],
+      "sourceCoverage": "Part I curated synthesis (pp. 6–100)",
+      "plannedStage": "Stage 5"
+    },
+    {
+      "routeId": "RT-OVERVIEW",
+      "path": "/overview",
+      "titleTemplate": "Global Employment Overview (2027–2032) | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Examine 217M created, 128M displaced, +89M net jobs, 1.48B formal baseline, macro contexts, and limitations.",
+      "audience": ["Citizen", "Researcher", "Business Leader"],
+      "requiredDataFiles": [
+        "data/validated/part1/global-employment.json",
+        "data/validated/part1/macrotrends.json",
+        "data/validated/part1/training-and-roi.json"
+      ],
+      "queryParams": ["view", "highlight"],
+      "sourceCoverage": "pp. 6–8, 12–13, 22–23, 27, 58, 110",
+      "plannedStage": "Stage 5"
+    },
+    {
+      "routeId": "RT-TRENDS",
+      "path": "/trends",
+      "titleTemplate": "Forces of Change — 25 Macrotrends | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Explore 5 macrotrend families, 25 trends, expected impacts, 21 combinations, and macrojob attributions.",
+      "audience": ["Student", "Business Leader", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part1/macrotrends.json",
+        "data/validated/part1/external-research.json"
+      ],
+      "queryParams": ["family", "sort", "impact"],
+      "sourceCoverage": "Chapter 1 & Chapter 2.3 (pp. 12–21, 28–33)",
+      "plannedStage": "Stage 6"
+    },
+    {
+      "routeId": "RT-TREND-DETAIL",
+      "path": "/trends/:trendId",
+      "titleTemplate": "{{trendName}} — Forces of Change | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Deep-dive on one macrotrend's positive/negative splits, income differences, job churn, and regional prevalence.",
+      "audience": ["Researcher", "Business Leader"],
+      "requiredDataFiles": [
+        "data/validated/part1/macrotrends.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Ch. 1–2 & Part II macrotrend profiles",
+      "plannedStage": "Stage 6"
+    },
+    {
+      "routeId": "RT-JOBS",
+      "path": "/jobs",
+      "titleTemplate": "Jobs Explorer — 158 Occupations | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Search and compare 158 verified occupations across relative % growth/decline and top-15 absolute millions.",
+      "audience": ["Student", "Graduate", "Career Changer", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part1/occupations.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "queryParams": ["q", "outlook", "metric", "sort", "family"],
+      "sourceCoverage": "Chapter 2 (pp. 24–27)",
+      "plannedStage": "Stage 6"
+    },
+    {
+      "routeId": "RT-JOB-DETAIL",
+      "path": "/jobs/:occupationId",
+      "titleTemplate": "{{occupationName}} — Jobs Explorer | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Inspect creation %, displacement %, net growth %, absolute millions (if Top 15), transition tier, and profile appearances.",
+      "audience": ["Student", "Worker", "Career Changer"],
+      "requiredDataFiles": [
+        "data/validated/part1/occupations.json",
+        "data/validated/part1/job-transitions.json",
+        "data/validated/part1/ai-transformation.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Ch. 2, Ch. 4, Ch. 5 & Part II Key Roles",
+      "plannedStage": "Stage 6"
+    },
+    {
+      "routeId": "RT-SKILLS",
+      "path": "/skills",
+      "titleTemplate": "Skills Explorer — 34 Skills & Heatmaps | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Explore core skills, rising vs declining skills, scarcity, 2032 quadrants, and 34x28 industry heatmaps.",
+      "audience": ["Student", "Developer", "Educator", "HR Leader"],
+      "requiredDataFiles": [
+        "data/validated/part1/skills.json",
+        "data/validated/part1/external-research.json"
+      ],
+      "queryParams": ["category", "quadrant", "heatmap", "industry", "region", "view"],
+      "sourceCoverage": "Chapter 3 (pp. 34–53)",
+      "plannedStage": "Stage 6"
+    },
+    {
+      "routeId": "RT-SKILL-DETAIL",
+      "path": "/skills/:skillId",
+      "titleTemplate": "{{skillName}} — Skills Explorer | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Plain-language meaning, practical application, demand trajectory, regional spread, and 28-industry heatmap slice.",
+      "audience": ["Student", "Developer", "Worker"],
+      "requiredDataFiles": [
+        "data/validated/part1/skills.json",
+        "data/validated/part1/glossary.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Ch. 3 & Part II Top-5 Skill Slices",
+      "plannedStage": "Stage 6"
+    },
+    {
+      "routeId": "RT-AI",
+      "path": "/ai",
+      "titleTemplate": "AI & Automation Explorer | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Inspect generative/agentic AI models, emerging tasks, 15-family depth scatter, risks, and educational task simulator.",
+      "audience": ["Citizen", "Worker", "Developer", "Business Leader"],
+      "requiredDataFiles": [
+        "data/validated/part1/ai-transformation.json",
+        "data/validated/part1/macrotrends.json",
+        "data/validated/part1/external-research.json"
+      ],
+      "queryParams": ["family", "simRole"],
+      "sourceCoverage": "Chapter 5.2–5.3 (pp. 91–100) + Box 1.1, 5.3",
+      "plannedStage": "Stage 8"
+    },
+    {
+      "routeId": "RT-TRANSITIONS",
+      "path": "/transitions",
+      "titleTemplate": "Career Transitions Explorer | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Explore Clear/Stretch/Limited move tiers, 2027->2032 convergence, and bridging vs unlocking skills with O*NET caveats.",
+      "audience": ["Career Changer", "Worker", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part1/job-transitions.json",
+        "data/validated/part1/occupations.json",
+        "data/validated/part1/external-research.json"
+      ],
+      "queryParams": ["role", "tier"],
+      "sourceCoverage": "Chapter 4 (pp. 64–78), Annex pp. 112–113",
+      "plannedStage": "Stage 8"
+    },
+    {
+      "routeId": "RT-ECONOMIES",
+      "path": "/economies",
+      "titleTemplate": "Economy Explorer — 55 Covered Economies | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Interactive choropleth map + searchable directory explicitly isolating covered vs uncovered jurisdictions.",
+      "audience": ["Graduate", "Researcher", "Business Leader"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/geographic-metadata.json",
+        "data/validated/part2/global-benchmarks.json"
+      ],
+      "queryParams": ["q", "region", "view"],
+      "sourceCoverage": "Part II Economies (pp. 119–228)",
+      "plannedStage": "Stage 7A"
+    },
+    {
+      "routeId": "RT-ECONOMY-DETAIL",
+      "path": "/economies/:economyId",
+      "titleTemplate": "{{economyName}} — Economy Profile | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Complete country profile covering churn, macrotrends, key roles, skills, upskilling, strategies, and global benchmarks.",
+      "audience": ["Job Seeker", "Researcher", "Educator"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/geographic-metadata.json",
+        "data/validated/part2/global-benchmarks.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "dynamicProfilePattern": "data/validated/part2/economies/{slug}.json",
+      "queryParams": ["benchmark"],
+      "sourceCoverage": "Part II 2-page Economy Profile",
+      "plannedStage": "Stage 7A"
+    },
+    {
+      "routeId": "RT-REGIONS",
+      "path": "/regions",
+      "titleTemplate": "Region Explorer — 9 Global Regions | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Compare headquarters-weighted regional profiles without conflating economy survey pools.",
+      "audience": ["Researcher", "Business Leader"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/global-benchmarks.json"
+      ],
+      "queryParams": ["sort"],
+      "sourceCoverage": "Part II Regions (pp. 229–246)",
+      "plannedStage": "Stage 7A"
+    },
+    {
+      "routeId": "RT-REGION-DETAIL",
+      "path": "/regions/:regionId",
+      "titleTemplate": "{{regionName}} — Regional Profile | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Inspect regional macrotrends, key roles, skills, workforce shifts, and associated economy links.",
+      "audience": ["Researcher", "Business Leader"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/global-benchmarks.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "dynamicProfilePattern": "data/validated/part2/regions/{slug}.json",
+      "queryParams": [],
+      "sourceCoverage": "Part II 2-page Regional Profile",
+      "plannedStage": "Stage 7A"
+    },
+    {
+      "routeId": "RT-INDUSTRIES",
+      "path": "/industries",
+      "titleTemplate": "Industry Explorer — 28 Sectors | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Explore 28 sectors, archetypes (Fig 3.9), 100-worker industry grids, and training ROI scatter.",
+      "audience": ["Business Leader", "Worker", "Graduate"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part1/skills.json",
+        "data/validated/part1/training-and-roi.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "queryParams": ["cluster", "archetype", "q"],
+      "sourceCoverage": "Ch. 3 & Part II Industries (pp. 247–304)",
+      "plannedStage": "Stage 7B"
+    },
+    {
+      "routeId": "RT-INDUSTRY-DETAIL",
+      "path": "/industries/:industryId",
+      "titleTemplate": "{{industryName}} — Industry Profile | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Complete 2-page industry profile with Table A1 parent cluster link and Part I heatmap cross-link.",
+      "audience": ["Business Leader", "Worker", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/global-benchmarks.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "dynamicProfilePattern": "data/validated/part2/industries/{slug}.json",
+      "queryParams": [],
+      "sourceCoverage": "Part II 2-page Industry Profile",
+      "plannedStage": "Stage 7B"
+    },
+    {
+      "routeId": "RT-CLUSTERS",
+      "path": "/clusters",
+      "titleTemplate": "Industry Cluster Explorer — 17 Clusters | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Explore 17 cluster ecosystems grouped per Table A1 without fabricating cluster averages.",
+      "audience": ["Business Leader", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Part II Clusters (pp. 305–339), Table A1 (p. 109)",
+      "plannedStage": "Stage 7B"
+    },
+    {
+      "routeId": "RT-CLUSTER-DETAIL",
+      "path": "/clusters/:clusterId",
+      "titleTemplate": "{{clusterName}} — Cluster Profile | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Inspect cluster profile metrics alongside constituent Table A1 industries.",
+      "audience": ["Business Leader", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/global-benchmarks.json",
+        "data/validated/part2/entity-relationships.json"
+      ],
+      "dynamicProfilePattern": "data/validated/part2/clusters/{slug}.json",
+      "queryParams": [],
+      "sourceCoverage": "Part II 2-page Cluster Profile",
+      "plannedStage": "Stage 7B"
+    },
+    {
+      "routeId": "RT-WORKFORCE",
+      "path": "/workforce",
+      "titleTemplate": "Workforce Strategies & Talent Planning | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Explore employer hiring, reskilling ROI, human capital constraints, talent pools, and public policy preferences.",
+      "audience": ["Business Leader", "Researcher", "Worker"],
+      "requiredDataFiles": [
+        "data/validated/part1/workforce-strategies.json",
+        "data/validated/part1/training-and-roi.json",
+        "data/validated/part1/external-research.json"
+      ],
+      "queryParams": ["tab"],
+      "sourceCoverage": "Chapter 3.4 & Chapter 5.1 (pp. 57–62, 79–90)",
+      "plannedStage": "Stage 8"
+    },
+    {
+      "routeId": "RT-COMPARE",
+      "path": "/compare",
+      "titleTemplate": "Comparison Centre | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Compare compatible economies, regions, industries, clusters, occupations, or skills with enforced compatibility guards.",
+      "audience": ["Job Seeker", "Business Leader", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part2/comparison-compatibility.json",
+        "data/validated/part2/profile-registry.json",
+        "data/validated/part2/global-benchmarks.json"
+      ],
+      "queryParams": ["type", "ids", "mode"],
+      "sourceCoverage": "Cross-report Part I & Part II compatible metrics",
+      "plannedStage": "Stage 10"
+    },
+    {
+      "routeId": "RT-NAVIGATOR",
+      "path": "/career-navigator",
+      "titleTemplate": "Career Navigator — Personal Exploration | FutureWork 2032",
+      "mode": "B",
+      "purpose": "Local-only deterministic explorer dividing WEF facts, gap guidance, learning plans, and external research gaps.",
+      "audience": ["Student", "Graduate", "Career Changer", "Worker"],
+      "requiredDataFiles": [
+        "data/validated/part1/occupations.json",
+        "data/validated/part1/skills.json",
+        "data/validated/part1/job-transitions.json",
+        "data/validated/part2/profile-registry.json"
+      ],
+      "queryParams": ["step", "country"],
+      "sourceCoverage": "Ch. 2, 3, 4 + optional Economy JSON",
+      "plannedStage": "Stage 10"
+    },
+    {
+      "routeId": "RT-STORIES",
+      "path": "/stories",
+      "titleTemplate": "Interactive Stories | FutureWork 2032",
+      "mode": "A",
+      "purpose": "Browse 12 scroll-driven educational documentaries turning headline findings into plain-language understanding.",
+      "audience": ["Citizen", "Student", "Educator"],
+      "requiredDataFiles": [
+        "data/validated/part1/educational-concepts.json",
+        "data/design/stories.json"
+      ],
+      "queryParams": ["theme"],
+      "sourceCoverage": "Cross-report narrative adaptations",
+      "plannedStage": "Stage 9"
+    },
+    {
+      "routeId": "RT-STORY-DETAIL",
+      "path": "/stories/:storyId",
+      "titleTemplate": "{{storyTitle}} — Interactive Story | FutureWork 2032",
+      "mode": "A",
+      "purpose": "Scroll-triggered visual narrative with inline checks, everyday analogies, takeaways, and deep links.",
+      "audience": ["Citizen", "Student", "Educator"],
+      "requiredDataFiles": [
+        "data/design/stories.json",
+        "data/validated/part1/global-employment.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Story-specific validated slices",
+      "plannedStage": "Stage 9"
+    },
+    {
+      "routeId": "RT-REPORT",
+      "path": "/report",
+      "titleTemplate": "Report Library — 345-Page Coverage Map | FutureWork 2032",
+      "mode": "C",
+      "purpose": "Navigate all 10 report divisions, Part I visual artifacts, and all 109 Part II profiles by page number.",
+      "audience": ["Researcher", "Educator"],
+      "requiredDataFiles": [
+        "data/validated/part1/report-structure.json",
+        "data/validated/part1/report-metadata.json",
+        "data/validated/part2/profile-registry.json"
+      ],
+      "queryParams": ["division", "status"],
+      "sourceCoverage": "Pages 1–345 full structural index",
+      "plannedStage": "Stage 11"
+    },
+    {
+      "routeId": "RT-REPORT-CHAPTER",
+      "path": "/report/:chapterId",
+      "titleTemplate": "{{chapterTitle}} — Report Library | FutureWork 2032",
+      "mode": "C",
+      "purpose": "Original educational synthesis, figure inventory, and provenance links for one report division.",
+      "audience": ["Researcher", "Educator"],
+      "requiredDataFiles": [
+        "data/validated/part1/report-structure.json",
+        "data/metadata/figure_extraction_status.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Matched chapter page span",
+      "plannedStage": "Stage 11"
+    },
+    {
+      "routeId": "RT-REPORT-SECTION",
+      "path": "/report/:chapterId/:sectionId",
+      "titleTemplate": "{{sectionTitle}} — Report Library | FutureWork 2032",
+      "mode": "C",
+      "purpose": "Focused section view linking prose summaries, interactive figures, and source references.",
+      "audience": ["Researcher", "Educator"],
+      "requiredDataFiles": [
+        "data/validated/part1/report-structure.json",
+        "data/metadata/source_reference_index.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Section-level page span",
+      "plannedStage": "Stage 11"
+    },
+    {
+      "routeId": "RT-GLOSSARY",
+      "path": "/glossary",
+      "titleTemplate": "Glossary — Workforce & AI Terms | FutureWork 2032",
+      "mode": "C",
+      "purpose": "Searchable glossary presenting 3-level explanations and source page citations for domain terms.",
+      "audience": ["Citizen", "Student", "Educator", "Researcher"],
+      "requiredDataFiles": [
+        "data/validated/part1/glossary.json",
+        "data/validated/part1/educational-concepts.json"
+      ],
+      "queryParams": ["q", "letter"],
+      "sourceCoverage": "Cross-report terminology",
+      "plannedStage": "Stage 9"
+    },
+    {
+      "routeId": "RT-METHODOLOGY",
+      "path": "/methodology",
+      "titleTemplate": "Research Methodology & Equations | FutureWork 2032",
+      "mode": "C",
+      "purpose": "Explain survey scope, sample thresholds, 1.48B scaling, O*NET exclusions, and 100 endnotes.",
+      "audience": ["Researcher", "Educator", "Business Leader"],
+      "requiredDataFiles": [
+        "data/validated/part1/methodology.json",
+        "data/validated/part1/report-metadata.json"
+      ],
+      "queryParams": ["tab"],
+      "sourceCoverage": "Annex (pp. 107–117) & Endnotes (pp. 103–106)",
+      "plannedStage": "Stage 11"
+    },
+    {
+      "routeId": "RT-SOURCES",
+      "path": "/sources",
+      "titleTemplate": "Sources, Verification & Ledger | FutureWork 2032",
+      "mode": "C",
+      "purpose": "Expose extraction pipeline, PDF SHA-256 verification summary, and full VL-001–VL-021 ledger.",
+      "audience": ["Researcher", "Auditor"],
+      "requiredDataFiles": [
+        "data/verification/verification_summary.json",
+        "data/verification/coverage_summary.json",
+        "data/metadata/source_pdf_fingerprint.json"
+      ],
+      "queryParams": ["status", "category"],
+      "sourceCoverage": "Full provenance audit & ledger",
+      "plannedStage": "Stage 11"
+    },
+    {
+      "routeId": "RT-ABOUT",
+      "path": "/about",
+      "titleTemplate": "About & Permissions | FutureWork 2032",
+      "mode": "C",
+      "purpose": "State project purpose, independent educational identity, copyright status (VL-001), and credits.",
+      "audience": ["All"],
+      "requiredDataFiles": [
+        "data/validated/part1/report-metadata.json"
+      ],
+      "queryParams": [],
+      "sourceCoverage": "Report front matter & VL-001",
+      "plannedStage": "Stage 4"
+    },
+    {
+      "routeId": "RT-BOOKMARKS",
+      "path": "/bookmarks",
+      "titleTemplate": "Saved Bookmarks & Progress | FutureWork 2032",
+      "mode": "All",
+      "purpose": "Manage locally stored bookmarks and report/story reading progress.",
+      "audience": ["Educator", "Researcher", "Student"],
+      "requiredDataFiles": [
+        "data/validated/part1/report-structure.json",
+        "data/validated/part2/profile-registry.json"
+      ],
+      "queryParams": ["filter"],
+      "sourceCoverage": "User local state",
+      "plannedStage": "Stage 4"
+    },
+    {
+      "routeId": "RT-SEARCH",
+      "path": "/search",
+      "titleTemplate": "Search | FutureWork 2032",
+      "mode": "All",
+      "purpose": "Dedicated search landing page with grouped filters across jobs, skills, profiles, stories, and terms.",
+      "audience": ["All"],
+      "requiredDataFiles": [
+        "data/validated/part1/occupations.json",
+        "data/validated/part1/skills.json",
+        "data/validated/part1/macrotrends.json",
+        "data/validated/part1/glossary.json",
+        "data/validated/part2/profile-registry.json"
+      ],
+      "queryParams": ["q", "type"],
+      "sourceCoverage": "Full cross-report index",
+      "plannedStage": "Stage 4"
+    }
+  ]
+}
