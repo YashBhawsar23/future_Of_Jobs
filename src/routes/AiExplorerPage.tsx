@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import { ArrowRight, Bot, Compass, FileText } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -400,6 +401,12 @@ export function AiExplorerPage() {
           </SectionBand>
         </>
       )}
+      <RelatedStoryCallout
+        storyId="ST-02"
+        slug="will-ai-take-everyones-job"
+        title="Will AI Take Everyone's Job?"
+        reason="Step through GenAI job balance, augmentation models, and separate worker vs employer surveys."
+      />
     </>
   );
 }

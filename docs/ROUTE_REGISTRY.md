@@ -42,8 +42,8 @@
 | `RT-WORKFORCE` | `/workforce` | Workforce Training & Strategies Explorer | B | `DS-STRATEGIES`, `DS-TRAINING`, `DS-PARTNERS` (`Indeed`, `Workhuman`, `ADP`), `geoExplorerIndex`, `sectorExplorerIndex`, lazy Part II profiles | Stage 8C (Live) |
 | `RT-COMPARE` | `/compare` | Comparison Centre — Side-by-Side Explorer | B | `DS-COMPATIBILITY`, `DS-BENCHMARKS`, lazy-loaded selected JSONs | Stage 10 |
 | `RT-NAVIGATOR` | `/career-navigator` | Career Navigator — Personal Exploration Guide | B | `DS-JOBS`, `DS-SKILLS`, `DS-TRANSITIONS`, `DS-TRAINING`, optional `economies/*.json` | Stage 10 |
-| `RT-STORIES` | `/stories` | Interactive Stories — Visual Journalism Hub | A | `stories/*.json`, `DS-EDU-CONCEPTS` | Stage 9 |
-| `RT-STORY-DETAIL` | `/stories/:storyId` | `:StoryTitle` — Interactive Story | A | `stories/:storyId.json` + story-specific data slice | Stage 9 |
+| `RT-STORIES` | `/stories` | Interactive Stories — FutureWork 2032 | A | `storyCatalog.ts` (`14` visual essays) | Stage 9 (Live) |
+| `RT-STORY-DETAIL` | `/stories/:storySlug` | `:StoryTitle` — FutureWork 2032 | A | `storyContent.ts` + lazy story-specific Part I / summary index slice | Stage 9 (Live) |
 | `RT-REPORT` | `/report` | Report Library — 345-Page Coverage Map | C | `DS-CHAPTERS`, `DS-META`, `DS-PROFILE-REGISTRY` | Stage 11 |
 | `RT-REPORT-CHAPTER` | `/report/:chapterId` | `:ChapterTitle` — Report Library | C | `DS-CHAPTERS`, chapter-matched validated slices | Stage 11 |
 | `RT-REPORT-SECTION` | `/report/:chapterId/:sectionId` | `:SectionTitle` — Report Reference | C | `DS-CHAPTERS`, exact artifact & provenance index | Stage 11 |

@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import {
   ArrowRight,
   Bookmark,
@@ -928,6 +929,12 @@ export function JobsPage() {
           </div>
         </Container>
       </SectionBand>
+      <RelatedStoryCallout
+        storyId="ST-12"
+        slug="fastest-percent-vs-most-jobs"
+        title="Why Fastest Percentage Growth ≠ Most New Jobs"
+        reason="Test your intuition on % growth vs total openings before diving into all 158 roles."
+      />
     </>
   );
 }

@@ -50,7 +50,6 @@ const LEVEL_OPTIONS: {
 const UPCOMING_HREFS = new Set([
   '/compare',
   '/career-navigator',
-  '/stories',
   '/report',
   '/glossary',
   '/methodology',
@@ -204,7 +203,6 @@ export function SiteHeader() {
 
             <NavLink
               to="/stories"
-              title="Upcoming visual stories module preview"
               className={({ isActive }) =>
                 `rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
@@ -214,9 +212,6 @@ export function SiteHeader() {
               }
             >
               Stories
-              <span className="ml-1.5 hidden rounded bg-[var(--bg-recessed)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--text-muted)] xl:inline">
-                Soon
-              </span>
             </NavLink>
 
             <NavLink
@@ -267,9 +262,11 @@ export function SiteHeader() {
 
             <Link
               to="/bookmarks"
-              aria-label={`Saved bookmarks (${bookmarks.length})`}
               className="relative hidden h-9 w-9 items-center justify-center rounded-[var(--radius-sm)] text-[var(--text-secondary)] hover:bg-[var(--state-hover)] hover:text-[var(--text-primary)] sm:inline-flex"
             >
+              <span className="sr-only">
+                Saved bookmarks{bookmarks.length > 0 ? '' : ' (0)'}
+              </span>
               <Bookmark aria-hidden="true" className="h-4 w-4" />
               {bookmarks.length > 0 && (
                 <span className="font-tabular absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--accent-primary)] px-1 text-[10px] font-semibold text-[var(--text-inverse)]">

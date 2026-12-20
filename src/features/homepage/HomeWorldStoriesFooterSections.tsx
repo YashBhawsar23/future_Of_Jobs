@@ -140,7 +140,7 @@ export function HomeWorldStoriesFooterSections() {
               <div className="space-y-1">
                 <span className="editorial-kicker">
                   <BookOpen aria-hidden="true" className="h-3.5 w-3.5" />
-                  Visual Documentaries · Coming Soon
+                  Interactive Visual Essays · Live Now
                 </span>
                 <h2 className="font-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)]">
                   Visual essays turning complex research into everyday clarity
@@ -150,7 +150,7 @@ export function HomeWorldStoriesFooterSections() {
                 to="/stories"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
               >
-                Browse All 12 Story Previews
+                Browse All 14 Interactive Stories
                 <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
               </Link>
             </div>
@@ -161,7 +161,7 @@ export function HomeWorldStoriesFooterSections() {
                   <div className="space-y-3">
                     <div className="flex flex-wrap items-center gap-2 text-xs">
                       <span className="rounded-[var(--radius-xs)] bg-[var(--accent-primary-soft)] px-2 py-0.5 font-semibold text-[var(--accent-primary)]">
-                        Featured Story Preview
+                        Featured Story
                       </span>
                       <span className="text-[var(--text-muted)]">
                         {leadStory.theme} · {leadStory.readingTimeMin} min read
@@ -178,7 +178,7 @@ export function HomeWorldStoriesFooterSections() {
                     to={`/stories/${leadStory.slug}`}
                     className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--accent-primary)] no-underline hover:underline"
                   >
-                    Preview Storyboard
+                    Read Story
                     <ArrowRight aria-hidden="true" className="h-4 w-4" />
                   </Link>
                 </article>
@@ -204,7 +204,7 @@ export function HomeWorldStoriesFooterSections() {
                         to={`/stories/${st.slug}`}
                         className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
                       >
-                        Story Preview
+                        Read Story
                         <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
                       </Link>
                     </article>

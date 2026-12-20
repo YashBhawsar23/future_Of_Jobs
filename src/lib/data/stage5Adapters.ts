@@ -234,14 +234,14 @@ export const DISCOVER_CATEGORIES: DiscoverCategoryItem[] = [
   },
   {
     id: 'cat-stories',
-    title: 'Interactive Stories (12 Visual Essays)',
+    title: 'Interactive Stories (14 Visual Essays)',
     question: 'Can I learn the report through plain-language visual stories?',
     summary:
-      'Scroll-driven guides unpacking the 100-worker grid, AI myths, healthcare & frontline roles, and human skills.',
+      'Interactive guides unpacking the 100-worker grid, AI myths, farming/trades/care hiring, global contrasts, and human skills.',
     whyItMatters:
       'Built specifically for newcomers, learners, and educators without statistics jargon.',
     route: '/stories',
-    status: 'upcoming',
+    status: 'available',
     plannedStage: 'Stage 9',
     tags: ['stories', 'easy', 'plain language', 'visual', 'work'],
   },

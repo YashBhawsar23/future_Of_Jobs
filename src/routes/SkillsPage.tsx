@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import {
   ArrowDownUp,
   ArrowRight,
@@ -824,6 +825,12 @@ export function SkillsPage() {
           </div>
         </Container>
       </SectionBand>
+      <RelatedStoryCallout
+        storyId="ST-08"
+        slug="why-human-skills-remain-important"
+        title="The Skills That Matter Beyond Code"
+        reason="See why resilience, analytical thinking, and empathy anchor the top five core skills."
+      />
     </>
   );
 }

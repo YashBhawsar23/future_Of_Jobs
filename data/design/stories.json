@@ -96,7 +96,7 @@
       "datasets": ["DS-SKILLS", "DS-PARTNERS"],
       "keyStats": ["22.8% Coursera tech+human co-enrolment"],
       "caveats": ["VL-009"],
-      "targetCta": "/skills/analytical-thinking"
+      "targetCta": "/skills/analytical-and-systems-thinking"
     },
     {
       "storyId": "ST-09",
@@ -132,7 +132,7 @@
       "datasets": ["DS-GLOBAL-EMP", "DS-TRAINING", "DS-TRANSITIONS", "DS-PARTNERS"],
       "keyStats": ["23.3% gross churn vs +6.0% net", "14/100 unreached"],
       "caveats": ["VL-006", "VL-009"],
-      "targetCta": "/career-navigator"
+      "targetCta": "/workforce#training-100"
     },
     {
       "storyId": "ST-12",

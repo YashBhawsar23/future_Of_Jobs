@@ -10,6 +10,7 @@ import {
   type SearchIndexItem,
 } from '@/lib/search/searchEngine';
 import { ENTITY_ALIAS_RULES } from '@/lib/search/searchVocabulary';
+import { STORY_CATALOG } from '@/lib/stories/storyCatalog';
 
 function loadJson<T>(relPath: string): T {
   return JSON.parse(readFileSync(resolve(process.cwd(), relPath), 'utf-8')) as T;
@@ -37,6 +38,15 @@ function buildFullFixtureIndex(): SearchIndexItem[] {
     { id: 'RT-JOBS', title: 'Jobs Explorer', subtitle: '158 occupations', category: 'Explorer', href: '/jobs' },
     { id: 'RT-SKILLS', title: 'Skills Explorer', subtitle: '34 skills', category: 'Explorer', href: '/skills' },
     { id: 'RT-ECONOMIES', title: 'Economies Explorer', subtitle: '55 economies', category: 'Explorer', href: '/economies' },
+    { id: 'RT-STORIES', title: 'Interactive Stories', subtitle: '14 visual essays', category: 'Explorer', href: '/stories' },
+    ...STORY_CATALOG.map((s) => ({
+      id: `story-${s.storyId}`,
+      title: s.title,
+      subtitle: `${s.categories[0]} · ${s.estimatedMinutes} min visual essay`,
+      aliases: [s.question, ...s.keywords],
+      category: 'Story' as const,
+      href: `/stories/${s.slug}`,
+    })),
     ...jobs.occupations.map((o) => ({
       id: `occ-${o.id}`,
       title: o.name,
@@ -240,15 +250,22 @@ const EVALUATION_FIXTURE: SearchEvalCase[] = [
   { bucket: 'Question', query: 'What are employers doing about skills gaps?', expectedTopIds: ['intent-skills-gap-employers'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'How can workers adapt to changing jobs?', expectedTopIds: ['intent-prepare-future'], mustNotLinkPlaceholder: true },
 
+  // Stage 9 Story search & non-outranking checks
+  { bucket: 'Story', query: 'What Happens to a Workforce of 100 People?', expectedTopIds: ['story-ST-05'] },
+  { bucket: 'Story', query: 'fastest percentage growth', expectedTopIds: ['story-ST-12'] },
+  { bucket: 'Story', query: 'workforce shifts across economies', expectedTopIds: ['story-ST-10', 'RT-ECONOMIES'] },
+  { bucket: 'Story', query: 'Interactive Stories', expectedTopIds: ['RT-STORIES'] },
+  { bucket: 'Story', query: 'farming trades care net job additions', expectedTopIds: ['story-ST-13'] },
+
   // Unsupported / gibberish queries -> clean empty state without unrelated noise
   { bucket: 'Unsupported', query: 'astrology reader xyz', expectEmpty: true },
   { bucket: 'Unsupported', query: 'qqqzzzz999', expectEmpty: true },
 ];
 
-describe('Global Search Evaluation Fixture (57 Representative Queries)', () => {
+describe('Global Search Evaluation Fixture (62 Representative Queries)', () => {
   const entries = buildFullFixtureIndex();
   const fuse = createSearchFuse(entries);
-  const placeholderPrefixes = ['/career-navigator', '/stories', '/report', '/compare'];
+  const placeholderPrefixes = ['/career-navigator', '/report', '/compare'];
 
   it('validates that every alias target in ENTITY_ALIAS_RULES resolves cleanly to a real indexed entity', () => {
     const validIds = new Set(entries.map((e) => e.id));

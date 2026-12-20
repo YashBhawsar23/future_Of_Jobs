@@ -19,8 +19,6 @@ import { useUiStore } from '@/stores/useUiStore';
 const UPCOMING_ROUTE_IDS = new Set([
   'RT-COMPARE',
   'RT-NAVIGATOR',
-  'RT-STORIES',
-  'RT-STORY-DETAIL',
   'RT-REPORT',
   'RT-REPORT-CHAPTER',
   'RT-REPORT-SECTION',
@@ -100,8 +98,30 @@ export function SearchModal() {
   const fetchedGeoRef = useRef(false);
   const fetchedSectorRef = useRef(false);
   const fetchedPart1Ref = useRef(false);
+  const fetchedStoriesRef = useRef(false);
 
   const loadAllSlices = useCallback((forceRetry = false) => {
+    if (forceRetry || !fetchedStoriesRef.current) {
+      fetchedStoriesRef.current = true;
+      import('@/lib/stories/storyCatalog')
+        .then(({ STORY_CATALOG }) => {
+          const storyItems: SearchIndexItem[] = STORY_CATALOG.map((s) => ({
+            id: `story-${s.storyId}`,
+            title: s.title,
+            subtitle: `${s.categories[0]} · ${s.estimatedMinutes} min visual essay`,
+            aliases: [s.question, ...s.keywords],
+            category: 'Story' as const,
+            href: `/stories/${s.slug}`,
+          }));
+          setDynamicEntries((prev) => {
+            const ids = new Set(prev.map((p) => p.id));
+            return [...prev, ...storyItems.filter((st) => !ids.has(st.id))];
+          });
+        })
+        .catch(() => {
+          fetchedStoriesRef.current = false;
+        });
+    }
     if (forceRetry || !fetchedGeoRef.current) {
       fetchedGeoRef.current = true;
       setGeoState('loading');
@@ -344,7 +364,7 @@ export function SearchModal() {
                 className="flex w-full items-center justify-between gap-3 px-2 py-2.5 text-left hover:bg-[var(--state-hover)]"
               >
                 <div className="flex min-w-0 items-start gap-2.5">
-                  {item.category === 'Glossary' ? (
+                  {item.category === 'Glossary' || item.category === 'Story' ? (
                     <BookOpen aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-secondary)]" />
                   ) : item.category === 'Question Guide' ? (
                     <HelpCircle aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[var(--data-growth)]" />

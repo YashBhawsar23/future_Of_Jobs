@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import {
   ArrowDownUp,
   ArrowRight,
@@ -905,6 +906,12 @@ export function TrendsPage() {
           </Container>
         </SectionBand>
       )}
+      <RelatedStoryCallout
+        storyId="ST-04"
+        slug="why-new-jobs-are-emerging"
+        title="What Is Driving New Jobs?"
+        reason="Compare all five macrotrend families in a plain-language visual essay."
+      />
     </>
   );
 }

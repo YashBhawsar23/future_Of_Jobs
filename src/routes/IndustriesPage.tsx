@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import type { ProfileRecord } from '@schemas/part2';
 import { ArrowDownUp, ArrowRight, Factory, GitCompareArrows, Layers, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
@@ -1035,6 +1036,12 @@ export function IndustriesPage() {
           </SectionBand>
         </>
       )}
+      <RelatedStoryCallout
+        storyId="ST-14"
+        slug="retail-manufacturing-green-transition"
+        title="How Retail, Factories & Clean Energy Adapt Together"
+        reason="A plain-language tour of churn, upskilling, and climate shifts across non-office sectors."
+      />
     </>
   );
 }

@@ -48,6 +48,12 @@ const TransitionsPage = lazy(() =>
 const WorkforcePage = lazy(() =>
   import('@/routes/WorkforcePage').then((m) => ({ default: m.WorkforcePage })),
 );
+const StoriesPage = lazy(() =>
+  import('@/routes/StoriesPage').then((m) => ({ default: m.default })),
+);
+const StoryDetailPage = lazy(() =>
+  import('@/routes/StoryDetailPage').then((m) => ({ default: m.default })),
+);
 const EconomiesPage = lazy(() =>
   import('@/routes/EconomiesPage').then((m) => ({ default: m.EconomiesPage })),
 );
@@ -117,8 +123,8 @@ export const router = createBrowserRouter([
       { path: 'workforce', element: <WorkforcePage /> },
       { path: 'compare', element: <PlaceholderPage routeId="RT-COMPARE" /> },
       { path: 'career-navigator', element: <PlaceholderPage routeId="RT-NAVIGATOR" /> },
-      { path: 'stories', element: <PlaceholderPage routeId="RT-STORIES" /> },
-      { path: 'stories/:storyId', element: <PlaceholderPage routeId="RT-STORY-DETAIL" /> },
+      { path: 'stories', element: <StoriesPage /> },
+      { path: 'stories/:storySlug', element: <StoryDetailPage /> },
       { path: 'report', element: <PlaceholderPage routeId="RT-REPORT" /> },
       { path: 'report/:chapterId', element: <PlaceholderPage routeId="RT-REPORT-CHAPTER" /> },
       {

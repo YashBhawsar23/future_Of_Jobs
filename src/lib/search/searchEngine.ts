@@ -4,6 +4,7 @@ import { EDUCATIONAL_INTENT_ENTRIES, getEntityAliasExtensions } from './searchVo
 export type SearchCategory =
   | 'Question Guide'
   | 'Explorer'
+  | 'Story'
   | 'Occupation'
   | 'Skill'
   | 'Economy'

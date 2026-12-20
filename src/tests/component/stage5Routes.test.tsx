@@ -98,7 +98,7 @@ describe('Stage 5 Routes Real-Data Integration Tests', () => {
     expect(screen.getByText('AI & Automation Explorer')).toBeInTheDocument();
     expect(screen.getByText('Career Transitions Explorer')).toBeInTheDocument();
     expect(screen.getByText('Workforce Training & Strategies')).toBeInTheDocument();
-    expect(screen.queryByText(/Interactive Stories/i)).not.toBeInTheDocument();
+    expect(screen.getByText('Interactive Stories (14 Visual Essays)')).toBeInTheDocument();
 
     const searchBox = screen.getByLabelText(/Filter Discover topics/i);
     await user.type(searchBox, 'nonexistent-topic-xyz');

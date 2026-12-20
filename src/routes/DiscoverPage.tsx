@@ -468,16 +468,16 @@ export function DiscoverPage() {
             <div className="space-y-4 border-t border-[var(--border-subtle)] pt-8">
               <div className="flex flex-wrap items-end justify-between gap-3">
                 <div className="space-y-1">
-                  <span className="editorial-kicker">Visual Story Previews</span>
+                  <span className="editorial-kicker">Interactive Visual Essays</span>
                   <h2 className="font-editorial text-2xl font-semibold text-[var(--text-primary)]">
-                    Guided visual essays (Coming Soon)
+                    Guided visual essays (Live Now)
                   </h2>
                 </div>
                 <Link
                   to="/stories"
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
                 >
-                  View all 12 story outlines
+                  Browse all 14 interactive stories
                   <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
                 </Link>
               </div>
@@ -503,7 +503,7 @@ export function DiscoverPage() {
                       to={`/stories/${st.slug}`}
                       className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
                     >
-                      Preview outline
+                      Read story
                       <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
                     </Link>
                   </article>

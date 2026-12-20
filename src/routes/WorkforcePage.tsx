@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import { GraduationCap } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { SourceCitation } from '@/components/data/SourceReference';
@@ -281,6 +282,12 @@ export function WorkforcePage() {
           <WorkforceScenariosAndMythsSection />
         </Container>
       </SectionBand>
+      <RelatedStoryCallout
+        storyId="ST-05"
+        slug="workforce-of-100-people"
+        title="What Happens to a Workforce of 100 People?"
+        reason="Step visually through 36 unchanged, 31 upskilled, 19 reskilled, and 14 unlikely trained."
+      />
     </>
   );
 }

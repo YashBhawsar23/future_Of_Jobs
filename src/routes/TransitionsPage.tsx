@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import { GitBranch } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
@@ -322,6 +323,12 @@ export function TransitionsPage() {
           />
         </Container>
       </SectionBand>
+      <RelatedStoryCallout
+        storyId="ST-09"
+        slug="moving-from-declining-to-growing-jobs"
+        title="Changing Careers Without Starting From Zero"
+        reason="A guided explanation of 27 declining-role pathways and why zero modeled ≠ zero real-world options."
+      />
     </>
   );
 }

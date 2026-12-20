@@ -1,3 +1,4 @@
+import { RelatedStoryCallout } from '@/components/navigation/RelatedStoryCallout';
 import type { ProfileRecord } from '@schemas/part2';
 import { ArrowDownUp, ArrowRight, GitCompareArrows, Globe2, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
@@ -666,6 +667,12 @@ export function EconomiesPage() {
           </StatusBanner>
         </Container>
       </SectionBand>
+      <RelatedStoryCallout
+        storyId="ST-10"
+        slug="workforce-shifts-across-regions-2032"
+        title="The Future of Work Around the World"
+        reason="Contrast Nigeria, Niger, India, Brazil, and Germany with unprofiled-country caveats."
+      />
     </>
   );
 }
