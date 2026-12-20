@@ -1,0 +1,17 @@
+# Stage 10 Source Coverage Matrix — Career Navigator & Comparison Centre
+
+> **Dataset Integrity:** All `129` Stage 2 validated JSON files remain byte-for-byte unchanged (`09531f5`).
+
+| Feature | Classification | Source Dataset / Location | Canonical Coverage | Restrictions / Caveats | Module |
+|---|---|---|---|---|---|
+| Occupation directory & search | **Supported** | `DS-JOBS` (`occupations.json`) + `searchVocabulary.ts` | `158` canonical roles, `15` job families | Excludes unrepresented titles (shows honest notice + related roles). | `navigatorAdapter.ts`, `CareerNavigatorPage.tsx` |
+| Projected employment `%` (gross/net) | **Supported (mixed precision)** | `DS-JOBS`, Fig 2.2 (pp. 22–24) | `158/158` roles | 19 corroborated whole-integer labels + 139 vector-geometry calibrated estimates (`VL-005`); `1,568` large employers scaled to `1.48B` formal jobs (`VL-006`). | Both routes |
+| Projected net volume (`M`) | **Supported with limitations** | `DS-JOBS`, Fig 2.3 (p. 26) | `30/158` roles (Top-15 growing + Top-15 declining) | All 30 `geometry_estimated`. Remaining `128` marked *Not in Top 15* (never `0M`); net ≠ total hiring events/vacancies. | Both routes |
+| AI deployment depth score | **Supported with limitations** | `DS-JOBS` / `DS-AI`, Fig 5.12 (p. 97) | `33/158` named roles | `45` anonymous plot dots remain unassigned (`VL-004`); `0–5` index ≠ job-loss probability. | `CareerNavigatorPage.tsx`, `ComparePage.tsx` |
+| Career transition pathways | **Supported with limitations** | `DS-TRANSITIONS`, Fig 4.7 (pp. 72, 77) | `27/158` declining origin roles | US O*NET skill-overlap model (`119` matched roles); `5` AI/green skills excluded (`VL-008`); `0` modeled ≠ `0` real-world options. | `CareerNavigatorPage.tsx`, `ComparePage.tsx` |
+| Canonical skills comparison | **Supported** | `DS-SKILLS`, Figs 3.3 (p. 37), 3.6 (p. 43), 3.10 (p. 50) | `34/34` canonical skills | All `explicitly_published` employer survey shares (`%` core / rising / hard-to-hire vs `pp` net increase kept distinct). | `CareerNavigatorPage.tsx`, `ComparePage.tsx` |
+| Workforce training context | **Supported (broader context)** | `DS-TRAINING`, Fig 3.15 (p. 58) | Global `100`-worker summary (`36/31/19/14`) | Aggregate large-employer expectations, never personal training probabilities (`VL-006`). | `CareerNavigatorPage.tsx` |
+| Economy / Region / Industry / Cluster comparisons | **Supported with limitations** | `geoExplorerIndex`, `sectorExplorerIndex`, lazy Part II JSONs | `55` economies, `9` regions, `28` industries, `17` clusters | `economy` ≠ `region` (`VL-019`); no sector headcounts (`VL-002`); Top-5 omissions ≠ `0%`; missing countries ≠ `0%` (`VL-010`). | `ComparePage.tsx` (reuses `GeoComparisonPanel`) |
+| Cross-type / partner axis merging | **Unsupported & excluded** | `comparison-compatibility.json` | Blocked deterministically | `CompatibilityGuardBanner` explains `VL-002`, `VL-009`, `VL-019` instead of plotting invalid axes. | `metricRegistry.ts`, `ComparePage.tsx` |
+| Personal suitability / match % / AI replacement odds | **Unsupported & excluded** | Not in WEF report | Explicitly omitted | Zero fake scores, proficiency %, salary estimates, course prices, or guaranteed outcomes. | Both routes |
+| Occupation-to-skill checklists for all 158 roles | **Unsupported & excluded** | Not published in WEF report | Explicitly omitted | Navigator distinguishes broader global skills context from role-specific evidence. | `CareerNavigatorPage.tsx` |

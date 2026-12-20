@@ -48,8 +48,6 @@ const LEVEL_OPTIONS: {
 ];
 
 const UPCOMING_HREFS = new Set([
-  '/compare',
-  '/career-navigator',
   '/report',
   '/glossary',
   '/methodology',
@@ -186,7 +184,6 @@ export function SiteHeader() {
 
             <NavLink
               to="/career-navigator"
-              title="Upcoming interactive module preview"
               className={({ isActive }) =>
                 `rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
@@ -196,9 +193,6 @@ export function SiteHeader() {
               }
             >
               Career Navigator
-              <span className="ml-1.5 hidden rounded bg-[var(--bg-recessed)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--text-muted)] xl:inline">
-                Soon
-              </span>
             </NavLink>
 
             <NavLink

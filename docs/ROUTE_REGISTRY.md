@@ -40,8 +40,8 @@
 | `RT-CLUSTERS` | `/clusters` | Industry Cluster Explorer — 17 Clusters | B | `DS-PROFILE-REGISTRY`, `DS-ENTITY-LINKS` (`Table A1`) | Stage 7B |
 | `RT-CLUSTER-DETAIL` | `/clusters/:clusterId` | `:Cluster` — Cluster Workforce Profile | B | `clusters/:slug.json`, `DS-ENTITY-LINKS`, `DS-BENCHMARKS` | Stage 7B |
 | `RT-WORKFORCE` | `/workforce` | Workforce Training & Strategies Explorer | B | `DS-STRATEGIES`, `DS-TRAINING`, `DS-PARTNERS` (`Indeed`, `Workhuman`, `ADP`), `geoExplorerIndex`, `sectorExplorerIndex`, lazy Part II profiles | Stage 8C (Live) |
-| `RT-COMPARE` | `/compare` | Comparison Centre — Side-by-Side Explorer | B | `DS-COMPATIBILITY`, `DS-BENCHMARKS`, lazy-loaded selected JSONs | Stage 10 |
-| `RT-NAVIGATOR` | `/career-navigator` | Career Navigator — Personal Exploration Guide | B | `DS-JOBS`, `DS-SKILLS`, `DS-TRANSITIONS`, `DS-TRAINING`, optional `economies/*.json` | Stage 10 |
+| `RT-COMPARE` | `/compare` | Comparison Centre — Side-by-Side Explorer | B | `DS-COMPATIBILITY`, `DS-BENCHMARKS`, lazy-loaded selected JSONs | Stage 10 (Live) |
+| `RT-NAVIGATOR` | `/career-navigator` | Career Navigator — Personal Exploration Guide | B | `DS-JOBS`, `DS-SKILLS`, `DS-TRANSITIONS`, `DS-TRAINING`, optional `economies/*.json` | Stage 10 (Live) |
 | `RT-STORIES` | `/stories` | Interactive Stories — FutureWork 2032 | A | `storyCatalog.ts` (`14` visual essays) | Stage 9 (Live) |
 | `RT-STORY-DETAIL` | `/stories/:storySlug` | `:StoryTitle` — FutureWork 2032 | A | `storyContent.ts` + lazy story-specific Part I / summary index slice | Stage 9 (Live) |
 | `RT-REPORT` | `/report` | Report Library — 345-Page Coverage Map | C | `DS-CHAPTERS`, `DS-META`, `DS-PROFILE-REGISTRY` | Stage 11 |

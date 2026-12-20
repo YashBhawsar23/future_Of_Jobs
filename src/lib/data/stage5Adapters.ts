@@ -248,15 +248,15 @@ export const DISCOVER_CATEGORIES: DiscoverCategoryItem[] = [
   {
     id: 'cat-navigator',
     title: 'Career Navigator & Comparison Centre',
-    question: 'How can I explore personal priorities or compare peers?',
+    question: 'How can I explore an occupation or compare research side by side?',
     summary:
-      'Private browser-only exploration separating report facts from educational suggestions and external gaps.',
+      'Evidence-based exploration across 158 occupations, 34 skills, and 109 profiles—plus strict compatible comparisons up to 4 items.',
     whyItMatters:
-      'Turns macro research into grounded preparation without fake compatibility scores.',
+      'Connects report findings directly without fake suitability scores or mismatched axes.',
     route: '/career-navigator',
-    status: 'upcoming',
+    status: 'available',
     plannedStage: 'Stage 10',
-    tags: ['career', 'compare', 'navigator', 'personal', 'skills'],
+    tags: ['career', 'compare', 'navigator', 'occupations', 'skills'],
   },
   {
     id: 'cat-sources',

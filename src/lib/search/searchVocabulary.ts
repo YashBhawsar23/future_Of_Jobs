@@ -309,6 +309,33 @@ export const EDUCATIONAL_INTENT_ENTRIES: EducationalIntentEntry[] = [
     ],
     keywords: ['companies', 'struggling', 'skilled', 'workers', 'skills gaps', 'barriers', 'shortage', 'employers'],
   },
+  {
+    id: 'intent-explore-my-job',
+    title: 'How is my job changing — explore evidence in Career Navigator',
+    subtitle: 'Search 158 canonical occupations for employment outlook, evidence availability, skills context, and modeled pathways.',
+    href: '/career-navigator',
+    questionPatterns: [
+      'how is my job changing',
+      'can i explore a different career',
+      'explore my occupation',
+      'career navigator',
+    ],
+    keywords: ['explore', 'my job', 'changing', 'career', 'navigator', 'different career', 'occupation'],
+    cautionNote: 'Educational research exploration only—not a personal career assessment or job-loss prediction.',
+  },
+  {
+    id: 'intent-compare-entities',
+    title: 'Compare jobs, skills, countries, or industries side by side',
+    subtitle: 'Use the Comparison Centre for up to 4 compatible items across occupations, skills, economies, regions, industries, and clusters.',
+    href: '/compare',
+    questionPatterns: [
+      'compare employment trends in different countries',
+      'how can i compare industries',
+      'compare nursing and construction jobs',
+      'compare jobs side by side',
+    ],
+    keywords: ['compare', 'comparison', 'side by side', 'countries', 'industries', 'jobs', 'skills'],
+  },
 ];
 
 /** Compute reverse lookup maps for fast index enrichment when SearchModal mounts */

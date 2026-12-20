@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Bot, GitBranch, GitCompareArrows, Lightbulb } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Bot, Compass, GitBranch, GitCompareArrows, Lightbulb } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { MissingValueBlock, PrecisionBadge } from '@/components/data/PrecisionBadge';
@@ -142,6 +142,13 @@ export function OccupationDetailPage() {
                 Back to Jobs Explorer
               </Link>
               <div className="flex flex-wrap items-center gap-2">
+                <Link
+                  to={`/career-navigator?role=${occ.id}`}
+                  className="inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)] no-underline hover:border-[var(--accent-primary)] hover:text-[var(--accent-primary)]"
+                >
+                  <Compass aria-hidden="true" className="h-3.5 w-3.5" />
+                  Explore in Career Navigator
+                </Link>
                 <Link
                   to={compareHref}
                   className="inline-flex items-center gap-1.5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--accent-primary)] no-underline hover:border-[var(--accent-primary)]"

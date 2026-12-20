@@ -257,15 +257,22 @@ const EVALUATION_FIXTURE: SearchEvalCase[] = [
   { bucket: 'Story', query: 'Interactive Stories', expectedTopIds: ['RT-STORIES'] },
   { bucket: 'Story', query: 'farming trades care net job additions', expectedTopIds: ['story-ST-13'] },
 
+  // Stage 10 Career Navigator & Comparison Centre intents
+  { bucket: 'Question', query: 'How is my job changing?', expectedTopIds: ['intent-explore-my-job'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Can I explore a different career?', expectedTopIds: ['intent-explore-my-job'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Compare nursing and construction jobs', expectedTopIds: ['intent-compare-entities'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Compare employment trends in different countries', expectedTopIds: ['intent-compare-entities'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'How can I compare industries?', expectedTopIds: ['intent-compare-entities'], mustNotLinkPlaceholder: true },
+
   // Unsupported / gibberish queries -> clean empty state without unrelated noise
   { bucket: 'Unsupported', query: 'astrology reader xyz', expectEmpty: true },
   { bucket: 'Unsupported', query: 'qqqzzzz999', expectEmpty: true },
 ];
 
-describe('Global Search Evaluation Fixture (62 Representative Queries)', () => {
+describe('Global Search Evaluation Fixture (67 Representative Queries)', () => {
   const entries = buildFullFixtureIndex();
   const fuse = createSearchFuse(entries);
-  const placeholderPrefixes = ['/career-navigator', '/report', '/compare'];
+  const placeholderPrefixes = ['/report'];
 
   it('validates that every alias target in ENTITY_ALIAS_RULES resolves cleanly to a real indexed entity', () => {
     const validIds = new Set(entries.map((e) => e.id));

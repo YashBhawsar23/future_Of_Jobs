@@ -4,8 +4,6 @@ import { NAVIGATION_SPEC } from '@/config/routes';
 import { useUiStore } from '@/stores/useUiStore';
 
 const UPCOMING_HREFS = new Set([
-  '/compare',
-  '/career-navigator',
   '/report',
   '/glossary',
   '/methodology',
