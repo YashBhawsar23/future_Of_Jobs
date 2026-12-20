@@ -16,15 +16,7 @@ import {
 } from '@/lib/search/searchEngine';
 import { useUiStore } from '@/stores/useUiStore';
 
-const UPCOMING_ROUTE_IDS = new Set([
-  'RT-REPORT',
-  'RT-REPORT-CHAPTER',
-  'RT-REPORT-SECTION',
-  'RT-GLOSSARY',
-  'RT-METHODOLOGY',
-  'RT-SOURCES',
-  'RT-SEARCH',
-]);
+const UPCOMING_ROUTE_IDS = new Set(['RT-SEARCH']);
 
 const STATIC_ROUTE_ENTRIES: SearchIndexItem[] = CANONICAL_ROUTES.filter(
   (r) => !r.path.includes(':') && r.path !== '/',
@@ -57,6 +49,14 @@ const STATIC_ROUTE_ENTRIES: SearchIndexItem[] = CANONICAL_ROUTES.filter(
               'start from zero',
               'reskilling',
             ]
+        : r.routeId === 'RT-REPORT'
+          ? ['report library', 'chapters', 'table of contents', 'figures', 'tables', 'boxes', '345 pages']
+        : r.routeId === 'RT-GLOSSARY'
+          ? ['glossary', 'definitions', 'terms', 'dictionary', 'plain language']
+        : r.routeId === 'RT-METHODOLOGY'
+          ? ['methodology', 'how research works', 'survey sample', '1568 employers', 'weighting']
+        : r.routeId === 'RT-SOURCES'
+          ? ['sources', 'verification ledger', 'provenance', 'limitations', 'copyright', 'vl-001']
         : r.routeId === 'RT-WORKFORCE'
           ? [
               'workforce strategies',
@@ -197,6 +197,46 @@ export function SearchModal() {
       fetchedPart1Ref.current = true;
       setPart1State('loading');
       Promise.all([
+        loadPart1Dataset('report-structure'),
+        import('@/lib/stage11/glossaryEditorial'),
+        import('@/lib/stage11/verificationLedgerPublic'),
+      ])
+        .then(([repStruct, glEd, vlMod]) => {
+          const stage11Items: SearchIndexItem[] = [
+            ...repStruct.artifacts.map((a) => ({
+              id: `report-art-${a.id}`,
+              title: `${a.label}: ${a.title}`,
+              subtitle: `Report ${a.kind} · pp. ${a.pages.join(', ')}`,
+              aliases: [a.id, a.label],
+              category: 'Report' as const,
+              href: `/report/${a.sectionId}/${a.id}`,
+            })),
+            ...glEd.EDITORIAL_GLOSSARY_TERMS.map((g) => ({
+              id: `glossary-ed-${g.id}`,
+              title: g.term,
+              subtitle: g.standard,
+              aliases: [g.abbreviation ?? '', ...(g.aliases ?? [])].filter(Boolean),
+              category: 'Glossary' as const,
+              href: `/glossary#${g.id}`,
+            })),
+            ...vlMod.PUBLIC_VERIFICATION_LEDGER.map((v) => ({
+              id: `ledger-${v.id}`,
+              title: `${v.id}: ${v.title}`,
+              subtitle: v.plainExplanation,
+              aliases: [v.id, v.category],
+              category: 'Source' as const,
+              href: `/sources#${v.id}`,
+            })),
+          ];
+          setDynamicEntries((prev) => {
+            const ids = new Set(prev.map((p) => p.id));
+            return [...prev, ...stage11Items.filter((it) => !ids.has(it.id))];
+          });
+        })
+        .catch(() => {
+          // Non-blocking optional slice
+        });
+      Promise.all([
         loadPart1Dataset('glossary'),
         loadPart1Dataset('macrotrends'),
         loadPart1Dataset('occupations'),
@@ -231,7 +271,6 @@ export function SearchModal() {
               subtitle: t.level2Simplified,
               category: 'Glossary' as const,
               href: `/glossary#${t.id}`,
-              upcoming: true,
             })),
           ];
           setDynamicEntries((prev) => {

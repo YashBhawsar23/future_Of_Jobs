@@ -3,12 +3,7 @@ import { Container } from '@/components/layout/Container';
 import { NAVIGATION_SPEC } from '@/config/routes';
 import { useUiStore } from '@/stores/useUiStore';
 
-const UPCOMING_HREFS = new Set([
-  '/report',
-  '/glossary',
-  '/methodology',
-  '/sources',
-]);
+const UPCOMING_HREFS = new Set<string>();
 
 export function SiteFooter() {
   const { columns, attributionNotice } = NAVIGATION_SPEC.footer;

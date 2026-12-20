@@ -175,7 +175,7 @@ export function GlossaryTerm({
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
             >
               <BookOpen aria-hidden="true" className="h-3.5 w-3.5" />
-              Glossary directory (Upcoming stage)
+              View full definition in Glossary
             </Link>
           </div>
         </div>

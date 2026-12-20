@@ -435,7 +435,7 @@ export function EvidenceDrawer({
             </details>
 
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-subtle)] pt-2">
-              <div className="flex flex-wrap gap-1.5">
+              <div className="flex flex-wrap items-center gap-1.5">
                 {rec.ledgerIds.map((id) => (
                   <Link
                     key={id}
@@ -447,6 +447,27 @@ export function EvidenceDrawer({
                     <ExternalLink aria-hidden="true" className="h-2.5 w-2.5" />
                   </Link>
                 ))}
+                <Link
+                  to="/methodology"
+                  onClick={onClose}
+                  className="text-[11px] font-medium text-[var(--accent-primary)] hover:underline"
+                >
+                  Methodology
+                </Link>
+                <Link
+                  to="/sources#provenance-guide"
+                  onClick={onClose}
+                  className="text-[11px] font-medium text-[var(--accent-primary)] hover:underline"
+                >
+                  Precision guide
+                </Link>
+                <Link
+                  to="/report"
+                  onClick={onClose}
+                  className="text-[11px] font-medium text-[var(--accent-primary)] hover:underline"
+                >
+                  Report Library
+                </Link>
               </div>
 
               <Button variant="subtle" size="sm" onClick={() => onCopy(rec)}>

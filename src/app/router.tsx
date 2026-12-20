@@ -60,6 +60,18 @@ const CareerNavigatorPage = lazy(() =>
 const ComparePage = lazy(() =>
   import('@/routes/ComparePage').then((m) => ({ default: m.default })),
 );
+const ReportLibraryPage = lazy(() =>
+  import('@/routes/ReportLibraryPage').then((m) => ({ default: m.default })),
+);
+const GlossaryPage = lazy(() =>
+  import('@/routes/GlossaryPage').then((m) => ({ default: m.default })),
+);
+const MethodologyPage = lazy(() =>
+  import('@/routes/MethodologyPage').then((m) => ({ default: m.default })),
+);
+const SourcesPage = lazy(() =>
+  import('@/routes/SourcesPage').then((m) => ({ default: m.default })),
+);
 const EconomiesPage = lazy(() =>
   import('@/routes/EconomiesPage').then((m) => ({ default: m.EconomiesPage })),
 );
@@ -131,15 +143,15 @@ export const router = createBrowserRouter([
       { path: 'career-navigator', element: <CareerNavigatorPage /> },
       { path: 'stories', element: <StoriesPage /> },
       { path: 'stories/:storySlug', element: <StoryDetailPage /> },
-      { path: 'report', element: <PlaceholderPage routeId="RT-REPORT" /> },
-      { path: 'report/:chapterId', element: <PlaceholderPage routeId="RT-REPORT-CHAPTER" /> },
+      { path: 'report', element: <ReportLibraryPage /> },
+      { path: 'report/:chapterId', element: <ReportLibraryPage /> },
       {
         path: 'report/:chapterId/:sectionId',
-        element: <PlaceholderPage routeId="RT-REPORT-SECTION" />,
+        element: <ReportLibraryPage />,
       },
-      { path: 'glossary', element: <PlaceholderPage routeId="RT-GLOSSARY" /> },
-      { path: 'methodology', element: <PlaceholderPage routeId="RT-METHODOLOGY" /> },
-      { path: 'sources', element: <PlaceholderPage routeId="RT-SOURCES" /> },
+      { path: 'glossary', element: <GlossaryPage /> },
+      { path: 'methodology', element: <MethodologyPage /> },
+      { path: 'sources', element: <SourcesPage /> },
       { path: 'about', element: <AboutPage /> },
       { path: 'bookmarks', element: <BookmarksPage /> },
       { path: 'search', element: <PlaceholderPage routeId="RT-SEARCH" /> },

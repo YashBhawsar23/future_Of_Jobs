@@ -267,7 +267,7 @@ export const DISCOVER_CATEGORIES: DiscoverCategoryItem[] = [
     whyItMatters:
       'Transparency ensures readers distinguish employer expectations from guaranteed outcomes.',
     route: '/sources',
-    status: 'upcoming',
+    status: 'available',
     plannedStage: 'Stage 11',
     tags: ['methodology', 'sources', 'provenance', 'limitations', 'research'],
   },

@@ -264,15 +264,27 @@ const EVALUATION_FIXTURE: SearchEvalCase[] = [
   { bucket: 'Question', query: 'Compare employment trends in different countries', expectedTopIds: ['intent-compare-entities'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'How can I compare industries?', expectedTopIds: ['intent-compare-entities'], mustNotLinkPlaceholder: true },
 
+  // Stage 11 Report, Glossary, Methodology & Sources intents
+  { bucket: 'Question', query: 'How did the researchers collect the data?', expectedTopIds: ['intent-methodology-how'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'How many employers participated?', expectedTopIds: ['intent-methodology-how'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Why do some numbers have an estimate label?', expectedTopIds: ['intent-provenance-estimates'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Where did these figures come from?', expectedTopIds: ['intent-provenance-estimates'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'What does missing data mean?', expectedTopIds: ['intent-provenance-estimates'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Why do percentages add up to more than 100?', expectedTopIds: ['intent-provenance-estimates'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'What is the difference between a percentage and a percentage point?', expectedTopIds: ['intent-pct-vs-pp'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Can the report predict my salary?', expectedTopIds: ['intent-pct-vs-pp'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'How are regions calculated?', expectedTopIds: ['intent-methodology-how'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Why are some countries missing?', expectedTopIds: ['intent-methodology-how'], mustNotLinkPlaceholder: true },
+
   // Unsupported / gibberish queries -> clean empty state without unrelated noise
   { bucket: 'Unsupported', query: 'astrology reader xyz', expectEmpty: true },
   { bucket: 'Unsupported', query: 'qqqzzzz999', expectEmpty: true },
 ];
 
-describe('Global Search Evaluation Fixture (67 Representative Queries)', () => {
+describe('Global Search Evaluation Fixture (77 Representative Queries)', () => {
   const entries = buildFullFixtureIndex();
   const fuse = createSearchFuse(entries);
-  const placeholderPrefixes = ['/report'];
+  const placeholderPrefixes: string[] = [];
 
   it('validates that every alias target in ENTITY_ALIAS_RULES resolves cleanly to a real indexed entity', () => {
     const validIds = new Set(entries.map((e) => e.id));

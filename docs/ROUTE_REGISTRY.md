@@ -44,12 +44,12 @@
 | `RT-NAVIGATOR` | `/career-navigator` | Career Navigator — Personal Exploration Guide | B | `DS-JOBS`, `DS-SKILLS`, `DS-TRANSITIONS`, `DS-TRAINING`, optional `economies/*.json` | Stage 10 (Live) |
 | `RT-STORIES` | `/stories` | Interactive Stories — FutureWork 2032 | A | `storyCatalog.ts` (`14` visual essays) | Stage 9 (Live) |
 | `RT-STORY-DETAIL` | `/stories/:storySlug` | `:StoryTitle` — FutureWork 2032 | A | `storyContent.ts` + lazy story-specific Part I / summary index slice | Stage 9 (Live) |
-| `RT-REPORT` | `/report` | Report Library — 345-Page Coverage Map | C | `DS-CHAPTERS`, `DS-META`, `DS-PROFILE-REGISTRY` | Stage 11 |
-| `RT-REPORT-CHAPTER` | `/report/:chapterId` | `:ChapterTitle` — Report Library | C | `DS-CHAPTERS`, chapter-matched validated slices | Stage 11 |
-| `RT-REPORT-SECTION` | `/report/:chapterId/:sectionId` | `:SectionTitle` — Report Reference | C | `DS-CHAPTERS`, exact artifact & provenance index | Stage 11 |
-| `RT-GLOSSARY` | `/glossary` | Glossary — Plain-Language & Technical Terms | C | `DS-GLOSSARY`, `DS-EDU-CONCEPTS` | Stage 9 |
-| `RT-METHODOLOGY` | `/methodology` | Research Methodology & Data Equations | C | `DS-METHODOLOGY`, `DS-META` (`100` Endnotes) | Stage 11 |
-| `RT-SOURCES` | `/sources` | Sources, Provenance & Verification Ledger | C | `data/verification/*`, `data/metadata/*`, `VERIFICATION_LEDGER` (`VL-001`–`VL-021`) | Stage 11 |
+| `RT-REPORT` | `/report` | Report Library — 345-Page Coverage Map | C | `DS-CHAPTERS`, `DS-META`, `DS-PROFILE-REGISTRY` | Stage 11 (Live) |
+| `RT-REPORT-CHAPTER` | `/report/:chapterId` | `:ChapterTitle` — Report Library | C | `DS-CHAPTERS`, chapter-matched validated slices | Stage 11 (Live) |
+| `RT-REPORT-SECTION` | `/report/:chapterId/:sectionId` | `:SectionTitle` — Report Reference | C | `DS-CHAPTERS`, exact artifact & provenance index | Stage 11 (Live) |
+| `RT-GLOSSARY` | `/glossary` | Glossary — Plain-Language & Technical Terms | C | `DS-GLOSSARY`, `DS-EDU-CONCEPTS` | Stage 11 (Live) |
+| `RT-METHODOLOGY` | `/methodology` | Research Methodology & Data Equations | C | `DS-METHODOLOGY`, `DS-META` (`100` Endnotes) | Stage 11 (Live) |
+| `RT-SOURCES` | `/sources` | Sources, Provenance & Verification Ledger | C | `data/verification/*`, `data/metadata/*`, `VERIFICATION_LEDGER` (`VL-001`–`VL-023`) | Stage 11 (Live) |
 | `RT-ABOUT` | `/about` | About FutureWork 2032 & Permissions | C | `DS-META`, independent project & `VL-001` disclosure | Stage 4 |
 | `RT-BOOKMARKS` | `/bookmarks` | Saved Insights & Reading Progress | All | `localStorage` bookmarks + entity title lookup | Stage 4 |
 | `RT-SEARCH` | `/search` | Search FutureWork 2032 | All | `search-index.json` (lazy `Fuse.js` bundle) | Stage 4 |

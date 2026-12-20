@@ -47,13 +47,7 @@ const LEVEL_OPTIONS: {
   },
 ];
 
-const UPCOMING_HREFS = new Set([
-  '/report',
-  '/glossary',
-  '/methodology',
-  '/sources',
-  '/search',
-]);
+const UPCOMING_HREFS = new Set(['/search']);
 
 export function SiteHeader() {
   const {
@@ -210,7 +204,6 @@ export function SiteHeader() {
 
             <NavLink
               to="/report"
-              title="Upcoming full report library preview"
               className={({ isActive }) =>
                 `rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
@@ -220,9 +213,6 @@ export function SiteHeader() {
               }
             >
               Report
-              <span className="ml-1.5 hidden rounded bg-[var(--bg-recessed)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--text-muted)] xl:inline">
-                Soon
-              </span>
             </NavLink>
           </nav>
 

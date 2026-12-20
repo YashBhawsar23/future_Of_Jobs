@@ -12,7 +12,9 @@ export type SearchCategory =
   | 'Industry'
   | 'Cluster'
   | 'Macrotrend'
-  | 'Glossary';
+  | 'Glossary'
+  | 'Report'
+  | 'Source';
 
 export interface SearchIndexItem {
   id: string;

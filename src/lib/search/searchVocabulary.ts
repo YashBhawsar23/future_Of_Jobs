@@ -336,6 +336,46 @@ export const EDUCATIONAL_INTENT_ENTRIES: EducationalIntentEntry[] = [
     ],
     keywords: ['compare', 'comparison', 'side by side', 'countries', 'industries', 'jobs', 'skills'],
   },
+  {
+    id: 'intent-methodology-how',
+    title: 'How did researchers collect the data & how many employers participated?',
+    subtitle: '1,568 large formal employers (≥500 staff) answered 36 questions in 15 languages (May–Sep 2026), scaled over ~1.48B formal roles.',
+    href: '/methodology#how-it-works',
+    questionPatterns: [
+      'how did the researchers collect the data',
+      'how many employers participated',
+      'how was this report made',
+      'how are regions calculated',
+      'why are some countries missing',
+    ],
+    keywords: ['methodology', 'survey', 'employers', 'collect', 'data', 'regions', 'missing', 'countries'],
+  },
+  {
+    id: 'intent-provenance-estimates',
+    title: 'Why do some numbers have an estimate label & where do figures come from?',
+    subtitle: 'Inspect Published, Cross-checked, Chart estimate (~), Colour estimate (~), Calculated, and Unavailable categories in the Sources Centre.',
+    href: '/sources#provenance-guide',
+    questionPatterns: [
+      'why do some numbers have an estimate label',
+      'where did these figures come from',
+      'what does missing data mean',
+      'why do percentages add up to more than 100',
+    ],
+    keywords: ['estimate', 'provenance', 'sources', 'missing', '100', 'multiple response', 'figures'],
+  },
+  {
+    id: 'intent-pct-vs-pp',
+    title: 'Percentage vs. percentage point — and job creation vs. net growth',
+    subtitle: 'Try interactive plain-language examples explaining % vs pp, gross vs net churn, missing vs zero, and rounded estimates.',
+    href: '/glossary#stat-examples',
+    questionPatterns: [
+      'what is the difference between a percentage and a percentage point',
+      'what is the difference between job creation and net job growth',
+      'what does job churn mean',
+      'can the report predict my salary',
+    ],
+    keywords: ['percentage', 'percentage point', 'pp', 'job churn', 'net growth', 'salary', 'glossary'],
+  },
 ];
 
 /** Compute reverse lookup maps for fast index enrichment when SearchModal mounts */
