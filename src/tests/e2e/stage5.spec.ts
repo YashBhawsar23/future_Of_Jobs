@@ -4,7 +4,8 @@ import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const SCREENSHOT_DIR = resolve(process.cwd(), 'audit/screenshots/stage5');
-mkdirSync(SCREENSHOT_DIR, { recursive: true });
+const CAPTURE = process.env.CAPTURE_STAGE5 === '1' || process.env.CAPTURE_SCREENSHOTS === '1';
+if (CAPTURE) mkdirSync(SCREENSHOT_DIR, { recursive: true });
 
 const VIEWPORTS = [
   { name: '320', width: 320, height: 680 },
@@ -43,10 +44,12 @@ test.describe('Stage 5 E2E, Accessibility, Screenshots & Lazy Data Audit', () =>
       }
       await page.waitForTimeout(350);
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({
-        path: resolve(SCREENSHOT_DIR, `${route.key}-1440-light.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SCREENSHOT_DIR, `${route.key}-1440-light.png`),
+          fullPage: true,
+        });
+      }
       const lightAxe = await new AxeBuilder({ page }).analyze();
       expect(lightAxe.violations, `Light axe failed on ${route.path}`).toEqual([]);
 
@@ -55,28 +58,34 @@ test.describe('Stage 5 E2E, Accessibility, Screenshots & Lazy Data Audit', () =>
       await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.waitForTimeout(200);
-      await page.screenshot({
-        path: resolve(SCREENSHOT_DIR, `${route.key}-1440-dark.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SCREENSHOT_DIR, `${route.key}-1440-dark.png`),
+          fullPage: true,
+        });
+      }
       const darkAxe = await new AxeBuilder({ page }).analyze();
       expect(darkAxe.violations, `Dark axe failed on ${route.path}`).toEqual([]);
 
       // Mobile 390px Dark -> Light
       await page.setViewportSize({ width: 390, height: 844 });
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({
-        path: resolve(SCREENSHOT_DIR, `${route.key}-390-dark.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SCREENSHOT_DIR, `${route.key}-390-dark.png`),
+          fullPage: true,
+        });
+      }
 
       await page.getByRole('button', { name: /Switch to light theme/i }).click();
       await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({
-        path: resolve(SCREENSHOT_DIR, `${route.key}-390-light.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SCREENSHOT_DIR, `${route.key}-390-light.png`),
+          fullPage: true,
+        });
+      }
     }
   });
 
@@ -92,25 +101,25 @@ test.describe('Stage 5 E2E, Accessibility, Screenshots & Lazy Data Audit', () =>
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/');
     await expect(page.locator('#hero').getByText('▲ +217M')).toBeVisible();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'hero-1440-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'hero-1440-light.png') });
 
     // Scroll to reveal progressive below-the-fold sections
     await page.locator('#workers-100').scrollIntoViewIfNeeded();
     await expect(page.getByText('36/100')).toBeVisible();
     await page.getByRole('button', { name: /Requiring training, unlikely to receive it/i }).click();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'waffle-interaction-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'waffle-interaction-1440.png') });
 
     // Switch reading level to ELI5 cleanly
     await page.getByRole('radio', { name: /Easy/i }).first().click();
     await expect(page.getByText(/Out of a huge group of jobs/i)).toBeVisible();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'explanation-level-eli5.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'explanation-level-eli5.png') });
 
     // Open Source & Provenance Evidence Drawer
     await page.locator('#FIG-2\\.4-HOME footer button').last().click();
     await expect(
       page.getByRole('dialog', { name: /Sources & data details|Source & Provenance Evidence/i }),
     ).toBeVisible();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'source-drawer-open.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'source-drawer-open.png') });
     await page.keyboard.press('Escape');
 
     // Assert zero Part II individual profile JSONs were requested on Homepage!
@@ -119,7 +128,7 @@ test.describe('Stage 5 E2E, Accessibility, Screenshots & Lazy Data Audit', () =>
     // 2. Discover Hub filtering
     await page.goto('/discover');
     await page.getByRole('radio', { name: 'Available Now' }).click();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'discover-filtered-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'discover-filtered-1440.png') });
 
     // 3. Overview Interactive Simulator + Reduced Motion check
     await page.emulateMedia({ reducedMotion: 'reduce' });
@@ -128,15 +137,15 @@ test.describe('Stage 5 E2E, Accessibility, Screenshots & Lazy Data Audit', () =>
     await slider.fill('260');
     await expect(page.getByText('Net Balance: +132M')).toBeVisible();
     await page.locator('#simulator').scrollIntoViewIfNeeded();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'overview-simulator-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'overview-simulator-1440.png') });
 
     // 4. 320px narrow mobile screenshot + mobile drawer
     await page.setViewportSize({ width: 320, height: 680 });
     await page.goto('/');
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'home-320-narrow-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'home-320-narrow-light.png') });
     await page.getByRole('button', { name: 'Open navigation menu' }).click();
     await expect(page.getByRole('dialog', { name: 'Navigate FutureWork 2032' })).toBeVisible();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'mobile-nav-320.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'mobile-nav-320.png') });
   });
 
   test('verifies zero horizontal page overflow across all 8 viewports on /, /discover, and /overview', async ({

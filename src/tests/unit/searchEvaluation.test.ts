@@ -233,16 +233,22 @@ const EVALUATION_FIXTURE: SearchEvalCase[] = [
   { bucket: 'Question', query: 'Do I need to start from zero when changing jobs?', expectedTopIds: ['intent-career-change'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'How can workers prepare for changing occupations?', expectedTopIds: ['intent-prepare-changing-occupations'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'What jobs are available in my country?', expectedTopIds: ['intent-country-jobs'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Will employers provide training?', expectedTopIds: ['intent-employer-training'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'How many workers need training?', expectedTopIds: ['intent-employer-training'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'What is upskilling?', expectedTopIds: ['intent-reskilling'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Why are companies struggling to find skilled workers?', expectedTopIds: ['intent-skills-gap-employers'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'What are employers doing about skills gaps?', expectedTopIds: ['intent-skills-gap-employers'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'How can workers adapt to changing jobs?', expectedTopIds: ['intent-prepare-future'], mustNotLinkPlaceholder: true },
 
   // Unsupported / gibberish queries -> clean empty state without unrelated noise
   { bucket: 'Unsupported', query: 'astrology reader xyz', expectEmpty: true },
   { bucket: 'Unsupported', query: 'qqqzzzz999', expectEmpty: true },
 ];
 
-describe('Global Search Evaluation Fixture (47 Representative Queries)', () => {
+describe('Global Search Evaluation Fixture (57 Representative Queries)', () => {
   const entries = buildFullFixtureIndex();
   const fuse = createSearchFuse(entries);
-  const placeholderPrefixes = ['/career-navigator', '/workforce', '/stories', '/report', '/compare'];
+  const placeholderPrefixes = ['/career-navigator', '/stories', '/report', '/compare'];
 
   it('validates that every alias target in ENTITY_ALIAS_RULES resolves cleanly to a real indexed entity', () => {
     const validIds = new Set(entries.map((e) => e.id));
@@ -253,7 +259,7 @@ describe('Global Search Evaluation Fixture (47 Representative Queries)', () => {
     }
   });
 
-  it('passes all 47 canonical, everyday, synonym, geographic, typo, question, and empty-state search assertions', () => {
+  it('passes all canonical, everyday, synonym, geographic, typo, question, and empty-state search assertions', () => {
     expect(EVALUATION_FIXTURE.length).toBeGreaterThanOrEqual(45);
 
     for (const tc of EVALUATION_FIXTURE) {

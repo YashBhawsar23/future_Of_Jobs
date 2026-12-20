@@ -97,7 +97,8 @@ describe('Stage 5 Routes Real-Data Integration Tests', () => {
     expect(screen.getByText('Industries & Clusters (28 Sectors, 17 Clusters)')).toBeInTheDocument();
     expect(screen.getByText('AI & Automation Explorer')).toBeInTheDocument();
     expect(screen.getByText('Career Transitions Explorer')).toBeInTheDocument();
-    expect(screen.queryByText('Workforce Strategies (Upcoming)')).not.toBeInTheDocument();
+    expect(screen.getByText('Workforce Training & Strategies')).toBeInTheDocument();
+    expect(screen.queryByText(/Interactive Stories/i)).not.toBeInTheDocument();
 
     const searchBox = screen.getByLabelText(/Filter Discover topics/i);
     await user.type(searchBox, 'nonexistent-topic-xyz');

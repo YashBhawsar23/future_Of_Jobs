@@ -4,7 +4,8 @@ import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const SCREENSHOT_DIR = resolve(process.cwd(), 'audit/screenshots/stage4');
-mkdirSync(SCREENSHOT_DIR, { recursive: true });
+const CAPTURE = process.env.CAPTURE_STAGE4 === '1' || process.env.CAPTURE_SCREENSHOTS === '1';
+if (CAPTURE) mkdirSync(SCREENSHOT_DIR, { recursive: true });
 
 const VIEWPORTS = [
   { name: '320', width: 320, height: 680 },
@@ -32,12 +33,12 @@ test.describe('Stage 4 Foundation E2E, Accessibility & Responsive Audit', () => 
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await page.reload();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'home-1280-dark.png'), fullPage: true });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'home-1280-dark.png'), fullPage: true });
 
     // Switch back to light theme
     await page.getByRole('button', { name: /Switch to light theme/i }).click();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'home-1280-light.png'), fullPage: true });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'home-1280-light.png'), fullPage: true });
 
     // Test keyboard skip link on fresh page load & Explore mega-menu
     await page.goto('/');
@@ -85,7 +86,7 @@ test.describe('Stage 4 Foundation E2E, Accessibility & Responsive Audit', () => 
       );
       expect(hasOverflow, `Horizontal overflow detected at ${vp.name}px`).toBe(false);
 
-      if (vp.name === '320' || vp.name === '375') {
+      if (CAPTURE && (vp.name === '320' || vp.name === '375')) {
         await page.screenshot({
           path: resolve(SCREENSHOT_DIR, `home-${vp.name}-light.png`),
           fullPage: true,
@@ -99,7 +100,7 @@ test.describe('Stage 4 Foundation E2E, Accessibility & Responsive Audit', () => 
     const drawer = page.getByRole('dialog', { name: 'Navigate FutureWork 2032' });
     await expect(drawer).toBeVisible();
     await expect(drawer.getByRole('link', { name: 'Discover' })).toBeVisible();
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'mobile-drawer-375.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'mobile-drawer-375.png') });
   });
 
   test('verifies dev showcase real-data integration & axe scan when SHOWCASE_MODE=1', async ({
@@ -125,14 +126,14 @@ test.describe('Stage 4 Foundation E2E, Accessibility & Responsive Audit', () => 
     // Wait briefly for ECharts canvases to paint, scroll to top for clean sticky header capture
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(400);
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'showcase-1440-light.png'), fullPage: true });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'showcase-1440-light.png'), fullPage: true });
     const lightAxe = await new AxeBuilder({ page }).analyze();
     expect(lightAxe.violations).toEqual([]);
 
     await page.getByRole('button', { name: /Switch to dark theme/i }).click();
     await page.evaluate(() => window.scrollTo(0, 0));
     await page.waitForTimeout(300);
-    await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'showcase-1440-dark.png'), fullPage: true });
+    if (CAPTURE) await page.screenshot({ path: resolve(SCREENSHOT_DIR, 'showcase-1440-dark.png'), fullPage: true });
     const darkAxe = await new AxeBuilder({ page }).analyze();
     expect(darkAxe.violations).toEqual([]);
   });

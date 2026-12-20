@@ -1,5 +1,10 @@
 # Changelog — FutureWork 2032
 
+## [Stage 8C] — 2026-12-20 (Workforce Training & Strategies Explorer `/workforce`)
+- Built lazy-loaded `/workforce` (`WorkforcePage.tsx` `28.92 kB` gz + `stage8cWorkforceAdapter.ts` + `4` modular feature files) covering Ch. 3 (`Figs 3.1, 3.2, 3.14–3.18`), Ch. 5 (`Figs 5.1–5.9`), isolated partner research (`Indeed Box 3.5`, `Workhuman Box 5.1`, `ADP Box 5.2`), and neutral lazy-loaded Part II Economy/Industry comparisons (`55` / `28`).
+- Added grouped keyboard-accessible **100-worker unit chart** (`36 / 31 / 19 / 14`, derived `64` need / `50` trained / `~21.9%` conditional gap), plain-language learning guide, multi-select strategy explorer, `Fig 5.1` (`98%–101%`) & `Fig 3.16` (`99%–101%`) unnormalized stacked bars, `Fig 5.2` (`VL-021` rounding), `Fig 5.5` (`null`-preserving matrix), `Fig 5.8` (`2023→2027` assessment pivot), isolated **ADP Employee vs Employer Rank Dumbbell**, `10` balanced `GA-015` everyday workforce scenarios (1/10 tech), and `7` misconceptions accordion.
+- Activated live `/workforce` navigation across `router.tsx`, `SiteHeader`, `SiteFooter`, `SearchModal`, `DiscoverPage`, `AiExplorerPage`, `TransitionsSkillsAndWalkthroughs`, `OccupationDetailPage`, `SkillDetailPage`, and `searchVocabulary.ts` (`57`-query search evaluation suite).
+
 ## [Stage 8B] — 2026-12-20 (Career Transitions Explorer `/transitions`)
 - Built lazy-loaded `/transitions` (`TransitionsPage.tsx` `23.28 kB` gz + `stage8bTransitionsAdapter.ts` + 3 modular feature files) covering all Chapter 4 artifacts (`pp. 64–78`: `TBL-4.1`, `Figs 4.1–4.10`, isolated LinkedIn `Box 4.1 / Fig B4.1`), supporting `Fig 3.15` & `Fig 5.3` employer context, and `VL-008` excluded AI/energy skill links.
 - Added neutral-initial-state 27-role Explorer (`11` Clear / `10` Stretch / `6` Limited) resolving all 3 shorthand names & `Fig 4.5` long-form sales string to canonical `occupations.json` IDs, `3×3` destination count grid, `2027→2032` dumbbell slope (`24` roles; `3` omitted preserved as `null`), `25`-skill diverging gap drivers with unsigned `0` formatting, and `7` balanced `GA-015` illustrative walkthroughs.

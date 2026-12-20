@@ -386,6 +386,13 @@ export function AiExplorerPage() {
                       <strong className="block text-[var(--text-primary)]">Career Transitions Explorer →</strong>
                       <span className="mt-0.5 block text-[var(--text-secondary)]">27-role pathways &amp; transferable skills</span>
                     </Link>
+                    <Link
+                      to="/workforce"
+                      className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs no-underline hover:border-[var(--accent-primary)] sm:col-span-2 lg:col-span-4"
+                    >
+                      <strong className="block text-[var(--text-primary)]">Workforce Training &amp; Strategies Explorer →</strong>
+                      <span className="mt-0.5 block text-[var(--text-secondary)]">100-worker training grid, employer strategies, barriers, policies &amp; 10 everyday scenarios</span>
+                    </Link>
                   </div>
                 </div>
               </div>

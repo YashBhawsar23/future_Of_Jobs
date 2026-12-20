@@ -184,11 +184,18 @@ export const EDUCATIONAL_INTENT_ENTRIES: EducationalIntentEntry[] = [
   },
   {
     id: 'intent-prepare-future',
-    title: 'How can ordinary workers & students prepare for 2032?',
-    subtitle: 'Actionable public guide across upskilling (31/100 workers), reskilling (19/100), and practical implications for 5 visitor groups.',
-    href: '/overview#implications',
-    questionPatterns: ['how can i prepare', 'how do i prepare', 'prepare for the future', 'what should i do'],
-    keywords: ['prepare', 'ready', 'future', 'plan', 'students', 'workers', 'adults'],
+    title: 'How can workers prepare for the future of work?',
+    subtitle: 'Explore the 100-worker training outlook, 9 employer strategies, public policies, and 10 everyday scenarios.',
+    href: '/workforce',
+    questionPatterns: [
+      'how can i prepare',
+      'how do i prepare',
+      'prepare for the future',
+      'how can workers prepare for the future',
+      'how can workers adapt to changing jobs',
+      'what should i do',
+    ],
+    keywords: ['prepare', 'ready', 'future', 'adapt', 'plan', 'students', 'workers', 'workforce'],
   },
   {
     id: 'intent-skills-learn',
@@ -201,10 +208,10 @@ export const EDUCATIONAL_INTENT_ENTRIES: EducationalIntentEntry[] = [
   {
     id: 'intent-reskilling',
     title: 'What is reskilling vs. upskilling?',
-    subtitle: 'See how 100 covered formal workers divide between training in current work (31%) vs. shifting paths (19%) vs. unreached cohorts (14%).',
-    href: '/overview#churn',
-    questionPatterns: ['what is reskilling', 'what is upskilling', 'meaning of reskilling', 'job churn'],
-    keywords: ['reskilling', 'upskilling', 'retraining', 'training', 'churn'],
+    subtitle: 'Plain-language guide across upskilling (31/100), reskilling (19/100), redeployment, and training access (14/100 gap).',
+    href: '/workforce#concepts',
+    questionPatterns: ['what is reskilling', 'what is upskilling', 'meaning of reskilling', 'define reskilling', 'define upskilling', 'job churn'],
+    keywords: ['reskilling', 'upskilling', 'retraining', 'training', 'churn', 'redeployment'],
   },
   {
     id: 'intent-automation',
@@ -273,6 +280,34 @@ export const EDUCATIONAL_INTENT_ENTRIES: EducationalIntentEntry[] = [
     href: '/economies',
     questionPatterns: ['what jobs are available in my country', 'my country', 'jobs by country', 'local country outlook'],
     keywords: ['country', 'nation', 'economy', 'region', 'local', 'available'],
+  },
+  {
+    id: 'intent-employer-training',
+    title: 'Will employers provide training — and how many workers need it?',
+    subtitle: '64 of 100 covered workers are expected to need training; 50 expected to receive it; 14 unlikely (Fig 3.15).',
+    href: '/workforce#training-100',
+    questionPatterns: [
+      'will employers provide training',
+      'how many workers need training',
+      'training access gap',
+      'employer training',
+    ],
+    keywords: ['employers', 'provide', 'training', 'need', 'how many', 'access', 'gap'],
+    cautionNote: 'Shows surveyed employer expectations, not guaranteed training delivery for every worker.',
+  },
+  {
+    id: 'intent-skills-gap-employers',
+    title: 'Why are companies struggling to find skilled workers — and what are they doing?',
+    subtitle: 'Inspect human-capital constraints (Fig 5.2), 9 deployment strategies (Fig 5.3), and ADP worker-vs-employer priorities.',
+    href: '/workforce#barriers',
+    questionPatterns: [
+      'why are companies struggling to find skilled workers',
+      'what are employers doing about skills gaps',
+      'talent shortage',
+      'hiring barriers',
+      'skills gaps',
+    ],
+    keywords: ['companies', 'struggling', 'skilled', 'workers', 'skills gaps', 'barriers', 'shortage', 'employers'],
   },
 ];
 

@@ -357,7 +357,11 @@ export function SkillDetailPage() {
               <Link to="/jobs" className="font-semibold underline">
                 Jobs Explorer
               </Link>{' '}
-              for occupation outlooks.
+              for occupation outlooks and{' '}
+              <Link to="/workforce" className="font-semibold underline">
+                Workforce Training &amp; Strategies
+              </Link>{' '}
+              for employer training expectations.
             </StatusBanner>
 
             {related.length > 0 && (

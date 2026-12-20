@@ -4,7 +4,8 @@ import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const AFTER_DIR = resolve(process.cwd(), 'audit/screenshots/stage5e/after');
-mkdirSync(AFTER_DIR, { recursive: true });
+const CAPTURE = process.env.CAPTURE_STAGE5E === '1' || process.env.CAPTURE_SCREENSHOTS === '1';
+if (CAPTURE) mkdirSync(AFTER_DIR, { recursive: true });
 
 const VIEWPORTS = [
   { name: '320', width: 320, height: 680 },
@@ -42,10 +43,12 @@ test.describe('Stage 5E Visual Refinement Verification & Screenshot Suite', () =
       }
       await page.waitForTimeout(350);
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({
-        path: resolve(AFTER_DIR, `${route.key}-1440-light.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(AFTER_DIR, `${route.key}-1440-light.png`),
+          fullPage: true,
+        });
+      }
       const lightAxe = await new AxeBuilder({ page }).analyze();
       expect(lightAxe.violations, `Light axe failed on ${route.path}`).toEqual([]);
 
@@ -53,27 +56,33 @@ test.describe('Stage 5E Visual Refinement Verification & Screenshot Suite', () =
       await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.waitForTimeout(200);
-      await page.screenshot({
-        path: resolve(AFTER_DIR, `${route.key}-1440-dark.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(AFTER_DIR, `${route.key}-1440-dark.png`),
+          fullPage: true,
+        });
+      }
       const darkAxe = await new AxeBuilder({ page }).analyze();
       expect(darkAxe.violations, `Dark axe failed on ${route.path}`).toEqual([]);
 
       await page.setViewportSize({ width: 390, height: 844 });
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({
-        path: resolve(AFTER_DIR, `${route.key}-390-dark.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(AFTER_DIR, `${route.key}-390-dark.png`),
+          fullPage: true,
+        });
+      }
 
       await page.getByRole('button', { name: /Switch to light theme/i }).click();
       await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({
-        path: resolve(AFTER_DIR, `${route.key}-390-light.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(AFTER_DIR, `${route.key}-390-light.png`),
+          fullPage: true,
+        });
+      }
     }
   });
 
@@ -89,32 +98,32 @@ test.describe('Stage 5E Visual Refinement Verification & Screenshot Suite', () =
     await page.setViewportSize({ width: 1920, height: 1080 });
     await page.goto('/');
     await expect(page.locator('#hero').getByText('▲ +217M')).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'home-1920-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'home-1920-light.png') });
 
     await page.goto('/overview');
     await expect(page.getByRole('navigation', { name: 'On this page' })).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'overview-1920-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'overview-1920-light.png') });
 
     // Interactive Homepage captures at 1440px
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/');
     await expect(page.locator('#hero').getByText('▲ +217M')).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'hero-1440-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'hero-1440-light.png') });
 
     await page.locator('#workers-100').scrollIntoViewIfNeeded();
     await expect(page.getByText('36/100')).toBeVisible();
     await page.getByRole('button', { name: /Requiring training, unlikely to receive it/i }).click();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'waffle-interaction-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'waffle-interaction-1440.png') });
 
     await page.getByRole('radio', { name: /Easy/i }).first().click();
     await expect(page.getByText(/Out of a huge group of jobs/i)).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'explanation-level-eli5.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'explanation-level-eli5.png') });
 
     await page.locator('#FIG-2\\.4-HOME footer button').last().click();
     await expect(
       page.getByRole('dialog', { name: /Sources & data details|Source & Provenance Evidence/i }),
     ).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'source-drawer-open.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'source-drawer-open.png') });
     await page.keyboard.press('Escape');
 
     expect(fetchedUrls.some((u) => u.includes('/data/part2/'))).toBe(false);
@@ -123,7 +132,7 @@ test.describe('Stage 5E Visual Refinement Verification & Screenshot Suite', () =
     await page.goto('/discover');
     await page.getByRole('button', { name: 'Countries' }).click();
     await expect(page.getByText(/How does my country compare/i)).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'discover-filtered-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'discover-filtered-1440.png') });
 
     // Overview Sandbox + Reduced Motion
     await page.emulateMedia({ reducedMotion: 'reduce' });
@@ -132,16 +141,16 @@ test.describe('Stage 5E Visual Refinement Verification & Screenshot Suite', () =
     await slider.fill('260');
     await expect(page.getByText('Net Balance: +132M')).toBeVisible();
     await page.locator('#simulator').scrollIntoViewIfNeeded();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'overview-simulator-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'overview-simulator-1440.png') });
 
     // 320px critical section captures
     await page.setViewportSize({ width: 320, height: 680 });
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'home-320-narrow-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'home-320-narrow-light.png') });
     await page.goto('/discover');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    await page.screenshot({ path: resolve(AFTER_DIR, 'discover-320-narrow-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(AFTER_DIR, 'discover-320-narrow-light.png') });
   });
 
   test('verifies zero horizontal overflow across all 8 viewports on /, /discover, and /overview', async ({

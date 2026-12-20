@@ -603,7 +603,7 @@ export function TransitionsWalkthroughsAndSupportSection({
       </div>
 
       {/* Clean Cross-Links */}
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <Link
           to="/jobs"
           className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 text-xs no-underline hover:border-[var(--accent-primary)]"
@@ -624,6 +624,13 @@ export function TransitionsWalkthroughsAndSupportSection({
         >
           <strong className="block text-[var(--text-primary)]">AI &amp; Automation Explorer →</strong>
           <span className="mt-0.5 block text-[var(--text-secondary)]">Explore how tools change tasks inside 11 roles</span>
+        </Link>
+        <Link
+          to="/workforce"
+          className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 text-xs no-underline hover:border-[var(--accent-primary)]"
+        >
+          <strong className="block text-[var(--text-primary)]">Workforce Training &amp; Strategies →</strong>
+          <span className="mt-0.5 block text-[var(--text-secondary)]">100-worker outlook, employer plans &amp; policies</span>
         </Link>
       </div>
     </div>

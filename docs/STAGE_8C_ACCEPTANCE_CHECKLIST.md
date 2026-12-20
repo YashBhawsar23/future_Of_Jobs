@@ -1,0 +1,21 @@
+# Stage 8C Acceptance Checklist — Workforce Training & Strategies Explorer (`/workforce`)
+
+- [x] `/workforce` fully implemented as lazy-loaded `WorkforcePage` (`28.92 kB` gz).
+- [x] Clean pre-Stage-8C baseline recorded on commit `75b8ad6` (`19/19` Vitest `108/108`, `36 passed / 1 skipped` Playwright, `129/129` checksums, `0` leaks).
+- [x] Source-first audit documented in `docs/STAGE_8C_SOURCE_COVERAGE.md` and plan in `docs/STAGE_8C_IMPLEMENTATION_PLAN.md`.
+- [x] All quantitative claims carry traceable provenance (`Fig 3.1`, `3.2`, `3.14–3.18`, `5.1–5.9`, `Indeed B3.5`, `Workhuman B5.1`, `ADP B5.2`, lazy Part II profiles).
+- [x] Interactive 100-worker chart (`36 / 31 / 19 / 14`) uses 5 grouped keyboard-accessible buttons (zero 100 tab stops), shape + color differentiation, Data Table parity, derived totals (`64`, `50`), and conditional denominator warning (`14 ÷ 64 ≈ 21.9%` vs `14%` of all covered workers).
+- [x] Employer expectations clearly separated from guaranteed outcomes across hero, banners, KPIs, Section 3, Section 6, Section 8, and myths.
+- [x] Multi-select shares (`Fig 5.3`, `5.6`, `5.7`, `5.8`, `5.9`) explicitly state they need not sum to `100%`.
+- [x] Unnormalized PDF rounding sums preserved (`Fig 3.16`: `99%–101%`, `Fig 5.1`: `98%–101%`, `Fig 5.2` `VL-021`: `23%+49%=72%` vs Part II `71%`).
+- [x] Missing values preserved as `null` / unavailable (`Fig 5.8` `Professional certifications` 2023/2025; `Fig 5.5` missing driver–factor pairs; no fabricated prices, course hours, or pass rates).
+- [x] External partner datasets (`Indeed B3.5`, `Workhuman B5.1`, `ADP B5.2`) strictly isolated (`VL-009`).
+- [x] Neutral lazy Part II Economy (`55`) vs Industry (`28`) comparison panel keeps separate tabs, zero preselection, max `3`, and fetches JSONs only on user selection.
+- [x] `10` balanced everyday workforce scenarios (`1/10` tech) link verified canonical occupations, industries, and skills with explicit non-forecast disclaimers (`GA-015` resolved for Stage 8C).
+- [x] `Easy` / `Standard` / `Detailed` reading levels adapt meaningfully while preserving core cautions.
+- [x] Live `/workforce` navigation activated across `router.tsx`, `SiteHeader`, `SiteFooter`, `SearchModal`, `DiscoverPage`, `AiExplorerPage`, `TransitionsSkillsAndWalkthroughs`, `OccupationDetailPage`, `SkillDetailPage`, and `searchVocabulary.ts` (`57`-query evaluation fixture); Stage 9–11 remain `Upcoming`.
+- [x] `axe-core` Light & Dark: `0` violations; `9`-viewport responsive sweep (`320–1920px`): `0` horizontal overflow.
+- [x] Initial entry CSS + JS: `198.51 kB` gz (`21.49 kB` under `220 kB` hard cap); `dist/` leaks: `0`; `129/129` Stage 2 SHA-256 checksums intact.
+- [x] `24` PNG screenshots inspected under `audit/screenshots/stage8c/` (`STAGE_8C_VISUAL_AUDIT.md`).
+- [x] Stage 9, Stage 10, Stage 11, and UI-R1 redesign remain unstarted.
+- [ ] *Open pre-deployment / Stage 12 gates:* `VL-001` WEF copyright/data-reuse clearance; manual assistive-technology (`NVDA`/`JAWS`/`VoiceOver`) testing; empirical general-public usability study.

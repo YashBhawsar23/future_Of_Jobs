@@ -4,7 +4,8 @@ import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const SHOT_DIR = resolve(process.cwd(), 'audit/screenshots/stage6');
-mkdirSync(SHOT_DIR, { recursive: true });
+const CAPTURE = process.env.CAPTURE_STAGE6 === '1' || process.env.CAPTURE_SCREENSHOTS === '1';
+if (CAPTURE) mkdirSync(SHOT_DIR, { recursive: true });
 
 const VIEWPORTS = [
   { name: '320', width: 320, height: 680 },
@@ -50,34 +51,42 @@ test.describe('Stage 6 Explorers E2E, Accessibility, Screenshots & Lazy Data Aud
         timeout: 15_000,
       });
       await page.waitForTimeout(250);
-      await page.screenshot({
-        path: resolve(SHOT_DIR, `${pg.key}-1440-light.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SHOT_DIR, `${pg.key}-1440-light.png`),
+          fullPage: true,
+        });
+      }
       const lightAxe = await new AxeBuilder({ page }).analyze();
       expect(lightAxe.violations, `Light axe failed on ${pg.path}`).toEqual([]);
 
       await page.getByRole('button', { name: /Switch to dark theme/i }).click();
       await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
       await page.waitForTimeout(150);
-      await page.screenshot({
-        path: resolve(SHOT_DIR, `${pg.key}-1440-dark.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SHOT_DIR, `${pg.key}-1440-dark.png`),
+          fullPage: true,
+        });
+      }
       const darkAxe = await new AxeBuilder({ page }).analyze();
       expect(darkAxe.violations, `Dark axe failed on ${pg.path}`).toEqual([]);
 
       await page.setViewportSize({ width: 390, height: 844 });
-      await page.screenshot({
-        path: resolve(SHOT_DIR, `${pg.key}-390-dark.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SHOT_DIR, `${pg.key}-390-dark.png`),
+          fullPage: true,
+        });
+      }
       await page.getByRole('button', { name: /Switch to light theme/i }).click();
       await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-      await page.screenshot({
-        path: resolve(SHOT_DIR, `${pg.key}-390-light.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SHOT_DIR, `${pg.key}-390-light.png`),
+          fullPage: true,
+        });
+      }
     });
   }
 
@@ -92,20 +101,24 @@ test.describe('Stage 6 Explorers E2E, Accessibility, Screenshots & Lazy Data Aud
         timeout: 15_000,
       });
       await page.waitForTimeout(250);
-      await page.screenshot({
-        path: resolve(SHOT_DIR, `${pg.key}-1440-light.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SHOT_DIR, `${pg.key}-1440-light.png`),
+          fullPage: true,
+        });
+      }
       const lightAxe = await new AxeBuilder({ page }).analyze();
       expect(lightAxe.violations, `Light axe failed on ${pg.path}`).toEqual([]);
 
       await page.getByRole('button', { name: /Switch to dark theme/i }).click();
       await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
       await page.waitForTimeout(150);
-      await page.screenshot({
-        path: resolve(SHOT_DIR, `${pg.key}-1440-dark.png`),
-        fullPage: true,
-      });
+      if (CAPTURE) {
+        await page.screenshot({
+          path: resolve(SHOT_DIR, `${pg.key}-1440-dark.png`),
+          fullPage: true,
+        });
+      }
       const darkAxe = await new AxeBuilder({ page }).analyze();
       expect(darkAxe.violations, `Dark axe failed on ${pg.path}`).toEqual([]);
 
@@ -128,45 +141,45 @@ test.describe('Stage 6 Explorers E2E, Accessibility, Screenshots & Lazy Data Aud
     await page.goto('/trends');
     await page.getByRole('button', { name: /Climate and energy/i }).click();
     await page.getByRole('radio', { name: /Easy/i }).first().click();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'trends-filter-eli5-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'trends-filter-eli5-1440.png') });
 
     // 2. Occupation search, metric switching & comparison + empty state
     await page.goto('/jobs');
     await page.getByRole('radio', { name: 'Absolute Volume (M)' }).click();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-millions-mode-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-millions-mode-1440.png') });
     await page.locator('#jobs-compare').scrollIntoViewIfNeeded();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-comparison-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-comparison-1440.png') });
     await page.getByLabel(/Search 158 occupations/i).fill('no-such-job-xyz');
     await expect(page.getByText('No occupations match filters')).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-empty-state-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-empty-state-1440.png') });
 
     // 3. Heatmap cell inspection, source drawer, and accessible table
     await page.goto('/skills');
     await page.locator('#skills-heatmaps').scrollIntoViewIfNeeded();
     await page.getByRole('radio', { name: 'Fig 3.8 · Evolution' }).click();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skills-heatmap-inspect-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skills-heatmap-inspect-1440.png') });
 
     await page.locator('#FIG-HEATMAP-34X28').getByRole('button', { name: /Inspect cell provenance/i }).click();
     await expect(
       page.getByRole('dialog', { name: /Sources & data details|Source & Provenance Evidence/i }),
     ).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skills-source-drawer-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skills-source-drawer-1440.png') });
     await page.keyboard.press('Escape');
 
     await page.locator('#FIG-HEATMAP-34X28').getByRole('button', { name: 'Data Table' }).click();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skills-heatmap-table-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skills-heatmap-table-1440.png') });
 
     // 4. 320px narrow screenshots
     await page.setViewportSize({ width: 320, height: 680 });
     await page.goto('/trends');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'trends-320-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'trends-320-light.png') });
     await page.goto('/jobs');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-320-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-320-light.png') });
     await page.goto('/skills');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skills-320-light.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skills-320-light.png') });
 
     // Assert zero Part II individual profile JSONs fetched
     expect(fetchedUrls.some((u) => /\/data\/part2\/(economies|regions|industries|clusters)\//.test(u))).toBe(false);

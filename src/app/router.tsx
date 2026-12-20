@@ -45,6 +45,9 @@ const AiExplorerPage = lazy(() =>
 const TransitionsPage = lazy(() =>
   import('@/routes/TransitionsPage').then((m) => ({ default: m.TransitionsPage })),
 );
+const WorkforcePage = lazy(() =>
+  import('@/routes/WorkforcePage').then((m) => ({ default: m.WorkforcePage })),
+);
 const EconomiesPage = lazy(() =>
   import('@/routes/EconomiesPage').then((m) => ({ default: m.EconomiesPage })),
 );
@@ -111,7 +114,7 @@ export const router = createBrowserRouter([
       { path: 'industries/:industryId', element: <IndustryDetailPage /> },
       { path: 'clusters', element: <ClustersPage /> },
       { path: 'clusters/:clusterId', element: <ClusterDetailPage /> },
-      { path: 'workforce', element: <PlaceholderPage routeId="RT-WORKFORCE" /> },
+      { path: 'workforce', element: <WorkforcePage /> },
       { path: 'compare', element: <PlaceholderPage routeId="RT-COMPARE" /> },
       { path: 'career-navigator', element: <PlaceholderPage routeId="RT-NAVIGATOR" /> },
       { path: 'stories', element: <PlaceholderPage routeId="RT-STORIES" /> },

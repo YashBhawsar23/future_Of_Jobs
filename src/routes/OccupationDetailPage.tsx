@@ -373,6 +373,10 @@ export function OccupationDetailPage() {
               or dedicated skill checklists for all 158 roles. Inspect general workforce skill shifts in{' '}
               <Link to="/skills" className="font-semibold underline">
                 Skills Explorer
+              </Link>{' '}
+              and employer training expectations in{' '}
+              <Link to="/workforce" className="font-semibold underline">
+                Workforce Training &amp; Strategies
               </Link>
               .
             </StatusBanner>

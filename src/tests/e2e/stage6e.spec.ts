@@ -4,7 +4,8 @@ import { mkdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const SHOT_DIR = resolve(process.cwd(), 'audit/screenshots/stage6e');
-mkdirSync(SHOT_DIR, { recursive: true });
+const CAPTURE = process.env.CAPTURE_STAGE6E === '1' || process.env.CAPTURE_SCREENSHOTS === '1';
+if (CAPTURE) mkdirSync(SHOT_DIR, { recursive: true });
 
 test.describe('Stage 6E Semantic Refinement, Pagination, Heatmap Modes, Shortcuts & Visual Audit', () => {
   test('verifies Ctrl+K shortcut, pagination, 3-role comparison, dynamic citations, and captures Stage 6E viewport screenshots', async ({
@@ -32,9 +33,9 @@ test.describe('Stage 6E Semantic Refinement, Pagination, Heatmap Modes, Shortcut
     // Trends ELI5 & paginated 9-item directory
     await page.getByRole('radio', { name: /Easy/i }).first().click();
     await expect(page.getByText(/1–9/)).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'trends-eli5-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'trends-eli5-1440.png') });
     await page.locator('#directory').scrollIntoViewIfNeeded();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'trends-paginated-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'trends-paginated-1440.png') });
 
     // 2. Jobs Explorer: dynamic Fig 2.3 citations, ±0.2M uncertainty, 30-role counts & 3-role comparison
     await page.goto('/jobs');
@@ -45,24 +46,24 @@ test.describe('Stage 6E Semantic Refinement, Pagination, Heatmap Modes, Shortcut
     await expect(page.locator('#FIG-JOBS-RANKING')).toContainText('Figure 2.3');
     await expect(page.locator('#FIG-JOBS-RANKING')).toContainText('±0.2M');
     await page.locator('#jobs-ranking').scrollIntoViewIfNeeded();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-millions-fixed-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-millions-fixed-1440.png') });
 
     // Add 3rd occupation to active 2-role comparison & capture 3-role comparison
     await page.getByRole('radio', { name: 'Relative Growth (%)' }).click();
     await page.locator('#jobs-directory').scrollIntoViewIfNeeded();
     await expect(page.locator('#jobs-directory')).toContainText('1–12');
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-directory-paginated-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-directory-paginated-1440.png') });
 
     const compareButtons = page.locator('#jobs-directory article button', { hasText: 'Compare' });
     await compareButtons.nth(1).click();
     await page.locator('#jobs-compare').scrollIntoViewIfNeeded();
     await expect(page.locator('#jobs-compare table th')).toHaveCount(4); // Metric + 3 occupations
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-compare-3roles-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-compare-3roles-1440.png') });
 
     // Compact list mode screenshot
     await page.locator('#jobs-directory').scrollIntoViewIfNeeded();
     await page.getByRole('button', { name: 'Compact list' }).click();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-compact-list-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'jobs-compact-list-1440.png') });
 
     // 3. Skills Explorer: Fig 3.8 dynamic citation + Focused Explorer + All 952 Cells Table
     await page.goto('/skills');
@@ -74,17 +75,17 @@ test.describe('Stage 6E Semantic Refinement, Pagination, Heatmap Modes, Shortcut
 
     await page.getByRole('radio', { name: 'Focused Explorer' }).click();
     await page.getByRole('radio', { name: '1 Skill → 28 Industries' }).click();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skills-focused-mode-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skills-focused-mode-1440.png') });
 
     await page.getByRole('radio', { name: /All 952 Cells \(Table\)/i }).click();
     await expect(page.locator('#FIG-HEATMAP-34X28')).toContainText('1–28');
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skills-all-cells-table-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skills-all-cells-table-1440.png') });
 
     // 4. Skill Detail: unique (108 of 109) vs total occurrence (204) verification
     await page.goto('/skills/ai-literacy');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('AI literacy');
     await expect(page.getByText(/108 of 109/)).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skill-detail-unique-counts-1440.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skill-detail-unique-counts-1440.png') });
 
     // Sticky-header anchor clearance check
     await page.goto('/jobs#jobs-directory');
@@ -127,12 +128,12 @@ test.describe('Stage 6E Semantic Refinement, Pagination, Heatmap Modes, Shortcut
       await page.goto(r.path);
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
       await page.waitForTimeout(200);
-      await page.screenshot({ path: resolve(SHOT_DIR, r.shot) });
+      if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, r.shot) });
     }
 
     await page.locator('#skills-heatmaps').scrollIntoViewIfNeeded();
     await page.getByRole('radio', { name: 'Focused Explorer' }).click();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'skills-focused-390.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'skills-focused-390.png') });
 
     // Mobile 320px narrow drawer + overflow sweep
     for (const width of [320, 360, 390, 768, 1024, 1440, 1920]) {
@@ -152,6 +153,6 @@ test.describe('Stage 6E Semantic Refinement, Pagination, Heatmap Modes, Shortcut
     await expect(
       page.getByRole('dialog', { name: /Sources & data details|Source & Provenance Evidence/i }),
     ).toBeVisible();
-    await page.screenshot({ path: resolve(SHOT_DIR, 'source-drawer-320.png') });
+    if (CAPTURE) await page.screenshot({ path: resolve(SHOT_DIR, 'source-drawer-320.png') });
   });
 });

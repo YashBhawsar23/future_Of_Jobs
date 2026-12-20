@@ -141,3 +141,16 @@ Measured from `npm run build` (`vite v6.4.6`, `3,349` modules):
   * **Combined Initial Entry CSS + JS:** **`197.94 kB` gzipped** (`+0.66 kB` vs Stage 8A-GA-R `197.28 kB`; **`22.06 kB` below** the `220 kB` hard cap).
 * **Incremental `/transitions` Lazy Chunk:** `TransitionsPage-D6SvhxlB.js` `96.97 kB` raw (**`23.28 kB` gzipped**); `AiExplorerPage` `40.99 kB` gz; `vendor-echarts` `0.02 kB` gz.
 * **Asset Hygiene & Dataset Verification:** `199` files in `dist/` (`36,669,940` bytes), **`0` source leaks**, and **`129/129`** Stage 2 JSON SHA-256 checksums matching baseline (`0` mismatches).
+
+### Stage 8C Measurement (Workforce Training & Strategies Explorer `/workforce`)
+
+Measured from `npm run build` (`vite v6.4.6`, `3,355` modules transformed in `13.81s`):
+
+* **Initial Entry Bundle Breakdown (Gzipped):**
+  * `index-BHFOQRuj.css`: `60.06 kB` raw (**`11.38 kB` gzipped**)
+  * `vendor-motion-DAXwcGci.js`: `0.69 kB` raw (**`0.42 kB` gzipped**)
+  * `vendor-react-CEpbbAJJ.js`: `317.88 kB` raw (**`101.19 kB` gzipped**)
+  * `index-dCDZbyEh.js`: `322.06 kB` raw (**`85.52 kB` gzipped**)
+  * **Combined Initial Entry CSS + JS:** **`198.51 kB` gzipped** (`+0.57 kB` vs Stage 8B `197.94 kB`; **`21.49 kB` below** the `220 kB` hard cap).
+* **Incremental `/workforce` Lazy Chunk:** `WorkforcePage-C36rJbdG.js` `114.36 kB` raw (**`28.92 kB` gzipped**); `TransitionsPage` `24.11 kB` gz; `AiExplorerPage` `41.05 kB` gz; `vendor-echarts` `0.02 kB` gz.
+* **Asset Hygiene & Dataset Verification:** `202` files in `dist/` (`36,791,902` bytes), **`0` source leaks**, **`0` eager Part II profile JSON fetches** on `/workforce`, and **`129/129`** Stage 2 JSON SHA-256 checksums matching baseline (`0` mismatches).

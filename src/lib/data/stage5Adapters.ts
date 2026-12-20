@@ -221,16 +221,16 @@ export const DISCOVER_CATEGORIES: DiscoverCategoryItem[] = [
   },
   {
     id: 'cat-workforce',
-    title: 'Workforce Strategies (Upcoming)',
+    title: 'Workforce Training & Strategies',
     question: 'How are employers adapting hiring, training, and policy?',
     summary:
-      'Deep-dive explorer for employer talent strategies, hiring barriers, and public-policy priorities.',
+      'Interactive 100-worker training grid, 9 employer strategies, barriers, ADP worker-vs-employer priorities, policies, and 10 everyday scenarios.',
     whyItMatters:
-      'Connects company-level investments with worker outcomes across industries and regions.',
+      'Connects company-level investments, public policy preferences, and real training access gaps across 28 sectors.',
     route: '/workforce',
-    status: 'upcoming',
+    status: 'available',
     plannedStage: 'Stage 8C',
-    tags: ['workforce', 'strategies', 'policy', 'employers', 'hiring'],
+    tags: ['workforce', 'strategies', 'training', 'reskilling', 'upskilling', 'policy', 'employers', 'hiring'],
   },
   {
     id: 'cat-stories',
@@ -309,6 +309,7 @@ export const GUIDED_TRACKS: GuidedTrack[] = [
     recommendedRoutes: [
       { label: 'See Churn & Training Reality', to: '/overview#churn', available: true },
       { label: 'Explore Career Transitions', to: '/transitions', available: true },
+      { label: 'Workforce Training & Strategies', to: '/workforce', available: true },
     ],
   },
   {

@@ -3,7 +3,6 @@ import { Container } from '@/components/layout/Container';
 import { NAVIGATION_SPEC } from '@/config/routes';
 
 const UPCOMING_HREFS = new Set([
-  '/workforce',
   '/compare',
   '/career-navigator',
   '/stories',

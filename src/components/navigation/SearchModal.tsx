@@ -17,7 +17,6 @@ import {
 import { useUiStore } from '@/stores/useUiStore';
 
 const UPCOMING_ROUTE_IDS = new Set([
-  'RT-WORKFORCE',
   'RT-COMPARE',
   'RT-NAVIGATOR',
   'RT-STORIES',
@@ -57,6 +56,20 @@ const STATIC_ROUTE_ENTRIES: SearchIndexItem[] = CANONICAL_ROUTES.filter(
               'pathways',
               'start from zero',
               'reskilling',
+            ]
+        : r.routeId === 'RT-WORKFORCE'
+          ? [
+              'workforce strategies',
+              'reskilling',
+              'upskilling',
+              'training',
+              '100 workers',
+              'employer plans',
+              'redeployment',
+              'skills gap',
+              'talent availability',
+              'public policy',
+              'retention',
             ]
           : undefined,
   category: 'Explorer',

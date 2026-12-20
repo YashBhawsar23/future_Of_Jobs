@@ -30,7 +30,7 @@
 | `RT-SKILLS` | `/skills` | Skills Explorer — 34 Skills & Industry Heatmaps | B | `DS-SKILLS`, `DS-PARTNERS` (`Coursera`, `BetterUp`, `Indeed`) | Stage 6 |
 | `RT-SKILL-DETAIL` | `/skills/:skillId` | `:Skill` — Demand, Scarcity & Sector Heatmap | B | `DS-SKILLS`, `DS-ENTITY-LINKS`, `DS-GLOSSARY` | Stage 6 |
 | `RT-AI` | `/ai` | AI & Automation Explorer | B | `DS-AI`, `DS-MACRO`, `DS-JOBS`, `DS-SKILLS`, `DS-PARTNERS` (`ADP`, `Handshake`, `NVIDIA`), `sectorExplorerIndex`, `geoExplorerIndex` | Stage 8A (Live) |
-| `RT-TRANSITIONS` | `/transitions` | Career Transitions Explorer | B | `DS-TRANSITIONS`, `DS-JOBS`, `DS-PARTNERS` (`LinkedIn`) | Stage 8 |
+| `RT-TRANSITIONS` | `/transitions` | Career Transitions Explorer | B | `DS-TRANSITIONS`, `DS-JOBS`, `DS-PARTNERS` (`LinkedIn`) | Stage 8B (Live) |
 | `RT-ECONOMIES` | `/economies` | Economy Explorer — 55 Covered Economies | B | `DS-GEO-META`, `DS-PROFILE-REGISTRY`, `DS-BENCHMARKS` | Stage 7A |
 | `RT-ECONOMY-DETAIL` | `/economies/:economyId` | `:Economy` — 2027–2032 Workforce Profile | B | `economies/:slug.json`, `DS-GEO-META`, `DS-BENCHMARKS`, `DS-ENTITY-LINKS` | Stage 7A |
 | `RT-REGIONS` | `/regions` | Region Explorer — 9 Global Regions | B | `DS-PROFILE-REGISTRY`, `regions/*.json`, `DS-BENCHMARKS` | Stage 7A |
@@ -39,7 +39,7 @@
 | `RT-INDUSTRY-DETAIL` | `/industries/:industryId` | `:Industry` — Sector Workforce Profile | B | `industries/:slug.json`, `DS-ENTITY-LINKS`, `DS-BENCHMARKS` | Stage 7B |
 | `RT-CLUSTERS` | `/clusters` | Industry Cluster Explorer — 17 Clusters | B | `DS-PROFILE-REGISTRY`, `DS-ENTITY-LINKS` (`Table A1`) | Stage 7B |
 | `RT-CLUSTER-DETAIL` | `/clusters/:clusterId` | `:Cluster` — Cluster Workforce Profile | B | `clusters/:slug.json`, `DS-ENTITY-LINKS`, `DS-BENCHMARKS` | Stage 7B |
-| `RT-WORKFORCE` | `/workforce` | Workforce Strategies & Talent Planning | B | `DS-STRATEGIES`, `DS-TRAINING`, `DS-PARTNERS` (`Workhuman`, `ADP`, `Handshake`) | Stage 8 |
+| `RT-WORKFORCE` | `/workforce` | Workforce Training & Strategies Explorer | B | `DS-STRATEGIES`, `DS-TRAINING`, `DS-PARTNERS` (`Indeed`, `Workhuman`, `ADP`), `geoExplorerIndex`, `sectorExplorerIndex`, lazy Part II profiles | Stage 8C (Live) |
 | `RT-COMPARE` | `/compare` | Comparison Centre — Side-by-Side Explorer | B | `DS-COMPATIBILITY`, `DS-BENCHMARKS`, lazy-loaded selected JSONs | Stage 10 |
 | `RT-NAVIGATOR` | `/career-navigator` | Career Navigator — Personal Exploration Guide | B | `DS-JOBS`, `DS-SKILLS`, `DS-TRANSITIONS`, `DS-TRAINING`, optional `economies/*.json` | Stage 10 |
 | `RT-STORIES` | `/stories` | Interactive Stories — Visual Journalism Hub | A | `stories/*.json`, `DS-EDU-CONCEPTS` | Stage 9 |

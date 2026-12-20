@@ -1,12 +1,12 @@
 {
-  "stage": "Stage 8B",
+  "stage": "Stage 8C",
   "updatedAt": "2026-12-20",
   "sourceFindingsFile": "audit/general-audience-alignment/findings.json",
-  "progressionGate": "Stage 8B Complete (Pending Approval for Stage 8C)",
+  "progressionGate": "Stage 8C Complete (Pending Approval for Stage 9)",
   "datasetChecksumsPreserved": "129/129 (0 mismatches)",
   "summaryCounts": {
-    "Resolved and verified": 12,
-    "Partially resolved": 3,
+    "Resolved and verified": 13,
+    "Partially resolved": 2,
     "Deferred with justification": 0,
     "Requires further investigation": 0,
     "No issue — verified strength": 1
@@ -84,8 +84,8 @@
     },
     {
       "id": "GA-015",
-      "status": "Partially resolved",
-      "resolution": "Stage 8B (/transitions) now ships 7 balanced, non-tech-skewed illustrative walkthroughs across Retail, Logistics, Trades, Craft, Sales, Office Admin, and Technology plus frontline Fig 4.7/Box 4.1 data; Stage 8C (/workforce) pathway/strategy examples remain scheduled for Stage 8C."
+      "status": "Resolved and verified",
+      "resolution": "Stage 8B (/transitions) ships 7 balanced frontline walkthroughs and Stage 8C (/workforce) ships 10 balanced illustrative everyday scenarios across Agriculture, Manufacturing, Construction & Trades, Healthcare, Education, Retail, Transport & Logistics, Hospitality, Administration, and Technology (1/10 tech) plus isolated ADP worker-vs-employer priorities and neutral lazy Economy/Industry comparisons. Note: future Stage 9-11 content authoring must continue upholding GENERAL_AUDIENCE_EDITORIAL_STANDARD.md (this does not claim permanent elimination of all editorial bias)."
     },
     {
       "id": "GA-016",

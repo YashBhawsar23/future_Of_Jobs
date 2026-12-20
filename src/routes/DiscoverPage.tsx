@@ -40,6 +40,7 @@ const CATEGORY_ICON: Record<string, typeof Globe2> = {
   'cat-industries': Building2,
   'cat-ai': Bot,
   'cat-transitions': GitBranch,
+  'cat-workforce': GraduationCap,
   'cat-stories': BookOpen,
   'cat-navigator': Compass,
   'cat-sources': FileSearch,
