@@ -340,10 +340,19 @@ export function OccupationDetailPage() {
                   <span>Career Transition Modeling (Ch. 4)</span>
                 </div>
                 {occ.transitionTier ? (
-                  <p className="mt-2 text-sm text-[var(--text-secondary)]">
-                    Pathway tier: <strong className="text-[var(--text-primary)]">{occ.transitionTier.replace(/_/g, ' ')}</strong>
-                    {pathwayRow ? ` · Viable pathways mapped: ${pathwayRow.viable2027 ?? 'N/A'} (2027) → ${pathwayRow.viable2032 ?? 'N/A'} (2032).` : '.'}
-                  </p>
+                  <div className="mt-2 space-y-2 text-sm text-[var(--text-secondary)]">
+                    <p>
+                      Pathway tier: <strong className="text-[var(--text-primary)]">{occ.transitionTier.replace(/_/g, ' ')}</strong>
+                      {pathwayRow ? ` · Viable pathways mapped: ${pathwayRow.viable2027 ?? 'N/A'} (2027) → ${pathwayRow.viable2032 ?? 'N/A'} (2032).` : '.'}
+                    </p>
+                    <Link
+                      to={`/transitions?role=${encodeURIComponent(occ.id)}#role-explorer`}
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-primary)] hover:underline"
+                    >
+                      Explore 9-bucket transition map
+                      <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
+                    </Link>
+                  </div>
                 ) : (
                   <p className="mt-2 text-xs text-[var(--text-muted)]">
                     Individual origin-to-destination skill transitions are not tabulated for growing or unmapped roles in Ch. 4.

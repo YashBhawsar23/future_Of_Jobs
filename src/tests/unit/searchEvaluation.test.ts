@@ -228,6 +228,10 @@ const EVALUATION_FIXTURE: SearchEvalCase[] = [
   { bucket: 'Question', query: 'What is automation?', expectedTopIds: ['intent-automation'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'How is AI changing work?', expectedTopIds: ['intent-ai-changing-work'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'How can I change careers?', expectedTopIds: ['intent-career-change'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'What are transferable skills?', expectedTopIds: ['intent-transferable-skills'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Can I move into another type of work?', expectedTopIds: ['intent-career-change'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'Do I need to start from zero when changing jobs?', expectedTopIds: ['intent-career-change'], mustNotLinkPlaceholder: true },
+  { bucket: 'Question', query: 'How can workers prepare for changing occupations?', expectedTopIds: ['intent-prepare-changing-occupations'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'What jobs are available in my country?', expectedTopIds: ['intent-country-jobs'], mustNotLinkPlaceholder: true },
 
   // Unsupported / gibberish queries -> clean empty state without unrelated noise
@@ -238,7 +242,7 @@ const EVALUATION_FIXTURE: SearchEvalCase[] = [
 describe('Global Search Evaluation Fixture (47 Representative Queries)', () => {
   const entries = buildFullFixtureIndex();
   const fuse = createSearchFuse(entries);
-  const placeholderPrefixes = ['/transitions', '/career-navigator', '/workforce', '/stories', '/report', '/compare'];
+  const placeholderPrefixes = ['/career-navigator', '/workforce', '/stories', '/report', '/compare'];
 
   it('validates that every alias target in ENTITY_ALIAS_RULES resolves cleanly to a real indexed entity', () => {
     const validIds = new Set(entries.map((e) => e.id));

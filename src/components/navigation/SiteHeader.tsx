@@ -48,7 +48,6 @@ const LEVEL_OPTIONS: {
 ];
 
 const UPCOMING_HREFS = new Set([
-  '/transitions',
   '/workforce',
   '/compare',
   '/career-navigator',

@@ -44,6 +44,10 @@ async function setThemeAndLevel(
  * and [data-benchmark-marker] share one coordinate system within +/-2.5 px.
  */
 async function assertScaleTrackGeometry(container: Locator, expectedBenchmarkPct: number) {
+  // Deterministic readiness wait: headings render from URL slugs before async profile JSONs finish loading
+  await expect(container.locator('[data-plot-track="true"]').first()).toBeVisible();
+  await expect(container.locator('[data-axis-scale="true"]').first()).toBeVisible();
+
   const geom = await container.evaluate((el, benchPct) => {
     const track = el.querySelector('[data-plot-track="true"]');
     const axis = el.querySelector('[data-axis-scale="true"]');

@@ -42,6 +42,9 @@ const SkillDetailPage = lazy(() =>
 const AiExplorerPage = lazy(() =>
   import('@/routes/AiExplorerPage').then((m) => ({ default: m.AiExplorerPage })),
 );
+const TransitionsPage = lazy(() =>
+  import('@/routes/TransitionsPage').then((m) => ({ default: m.TransitionsPage })),
+);
 const EconomiesPage = lazy(() =>
   import('@/routes/EconomiesPage').then((m) => ({ default: m.EconomiesPage })),
 );
@@ -99,7 +102,7 @@ export const router = createBrowserRouter([
       { path: 'skills', element: <SkillsPage /> },
       { path: 'skills/:skillId', element: <SkillDetailPage /> },
       { path: 'ai', element: <AiExplorerPage /> },
-      { path: 'transitions', element: <PlaceholderPage routeId="RT-TRANSITIONS" /> },
+      { path: 'transitions', element: <TransitionsPage /> },
       { path: 'economies', element: <EconomiesPage /> },
       { path: 'economies/:economyId', element: <EconomyDetailPage /> },
       { path: 'regions', element: <RegionsPage /> },

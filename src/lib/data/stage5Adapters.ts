@@ -208,16 +208,29 @@ export const DISCOVER_CATEGORIES: DiscoverCategoryItem[] = [
   },
   {
     id: 'cat-transitions',
-    title: 'Career Transitions & Workforce Strategies',
-    question: 'How can workers move safely into growing roles?',
+    title: 'Career Transitions Explorer',
+    question: 'How can workers move between changing jobs?',
     summary:
-      'Inspect Clear/Stretch/Limited move tiers, bridging skills, training ROI, and employer practices.',
+      'Explore 27 declining-role pathway maps, transferable skills, 2027→2032 shifts, and 4-country industry hiring.',
     whyItMatters:
-      'Maps realistic adjacent moves grounded in skill similarity rather than hype.',
+      'Shows realistic skill overlap and plain-language walkthroughs without invented career promises.',
     route: '/transitions',
+    status: 'available',
+    plannedStage: 'Stage 8B',
+    tags: ['career change', 'transitions', 'reskilling', 'transferable skills', 'pathways'],
+  },
+  {
+    id: 'cat-workforce',
+    title: 'Workforce Strategies (Upcoming)',
+    question: 'How are employers adapting hiring, training, and policy?',
+    summary:
+      'Deep-dive explorer for employer talent strategies, hiring barriers, and public-policy priorities.',
+    whyItMatters:
+      'Connects company-level investments with worker outcomes across industries and regions.',
+    route: '/workforce',
     status: 'upcoming',
-    plannedStage: 'Stage 8',
-    tags: ['career change', 'transitions', 'reskilling', 'workforce', 'strategies'],
+    plannedStage: 'Stage 8C',
+    tags: ['workforce', 'strategies', 'policy', 'employers', 'hiring'],
   },
   {
     id: 'cat-stories',
@@ -295,7 +308,7 @@ export const GUIDED_TRACKS: GuidedTrack[] = [
       'Understand why 19 in 100 workers may reskill into new roles—and how bridging skills connect declining roles to growing paths.',
     recommendedRoutes: [
       { label: 'See Churn & Training Reality', to: '/overview#churn', available: true },
-      { label: 'Career Transitions (Preview)', to: '/transitions', available: false },
+      { label: 'Explore Career Transitions', to: '/transitions', available: true },
     ],
   },
   {

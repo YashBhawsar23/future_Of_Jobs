@@ -17,7 +17,6 @@ import {
 import { useUiStore } from '@/stores/useUiStore';
 
 const UPCOMING_ROUTE_IDS = new Set([
-  'RT-TRANSITIONS',
   'RT-WORKFORCE',
   'RT-COMPARE',
   'RT-NAVIGATOR',
@@ -45,9 +44,21 @@ const STATIC_ROUTE_ENTRIES: SearchIndexItem[] = CANONICAL_ROUTES.filter(
         ? ['jobs', 'occupations', 'careers', 'employment']
         : r.routeId === 'RT-SKILLS'
           ? ['skills', 'reskilling', 'upskilling', 'training']
-          : r.routeId === 'RT-ECONOMIES'
-            ? ['countries', 'economies', 'world map']
-            : undefined,
+      : r.routeId === 'RT-ECONOMIES'
+        ? ['countries', 'economies', 'world map']
+        : r.routeId === 'RT-TRANSITIONS'
+          ? [
+              'career transitions',
+              'change careers',
+              'job mobility',
+              'transferable skills',
+              'bridging skills',
+              'switching jobs',
+              'pathways',
+              'start from zero',
+              'reskilling',
+            ]
+          : undefined,
   category: 'Explorer',
   href: r.path,
   upcoming: UPCOMING_ROUTE_IDS.has(r.routeId),

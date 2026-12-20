@@ -128,3 +128,16 @@ Measured from `npm run build` (`vite v6.4.6` production build, after `SiteFooter
   * **Combined Initial Entry CSS + JS:** **`197.28 kB` gzipped** (`+7.41 kB` vs Stage 8A-R `189.87 kB` from `searchVocabulary.ts` curated alias table, `searchEngine.ts` controlled multi-tier scorer, and `SiteHeader` persistent mobile reading-level utility strip; **`22.72 kB` below** the `220 kB` hard cap).
 * **Incremental `/ai` & Search Lazy Chunks:** `AiExplorerPage-CrU8ikyN.js` `146.90 kB` raw (**`40.99 kB` gzipped** across `11` balanced qualitative occupation scenarios + sector category filter + search), `vendor-fuse` `26.90 kB` raw (`9.72 kB` gz), `compareParams` `0.58 kB` raw (`0.35 kB` gz), `vendor-echarts` `0.00 kB` (`0.02 kB` gz).
 * **Asset Hygiene & Dataset Verification:** `198` files in `dist/` (`36,569,631` bytes), **`0` source PDF or checksum-manifest leaks**, and `129/129` Stage 2 JSON SHA-256 checksums matching baseline (`0` mismatches).
+
+### Stage 8B Measurement (Career Transitions Explorer `/transitions`)
+
+Measured from `npm run build` (`vite v6.4.6`, `3,349` modules):
+
+* **Initial Entry Bundle Breakdown (Gzipped):**
+  * `index-B5t4OISy.css`: `59.49 kB` raw (**`11.27 kB` gzipped**)
+  * `vendor-motion-DAXwcGci.js`: `0.69 kB` raw (**`0.42 kB` gzipped**)
+  * `vendor-react-CEpbbAJJ.js`: `317.88 kB` raw (**`101.19 kB` gzipped**)
+  * `index-Sz9jrUej.js`: `320.27 kB` raw (**`85.06 kB` gzipped**)
+  * **Combined Initial Entry CSS + JS:** **`197.94 kB` gzipped** (`+0.66 kB` vs Stage 8A-GA-R `197.28 kB`; **`22.06 kB` below** the `220 kB` hard cap).
+* **Incremental `/transitions` Lazy Chunk:** `TransitionsPage-D6SvhxlB.js` `96.97 kB` raw (**`23.28 kB` gzipped**); `AiExplorerPage` `40.99 kB` gz; `vendor-echarts` `0.02 kB` gz.
+* **Asset Hygiene & Dataset Verification:** `199` files in `dist/` (`36,669,940` bytes), **`0` source leaks**, and **`129/129`** Stage 2 JSON SHA-256 checksums matching baseline (`0` mismatches).

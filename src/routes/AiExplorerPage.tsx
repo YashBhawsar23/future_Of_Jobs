@@ -381,10 +381,10 @@ export function AiExplorerPage() {
                     </Link>
                     <Link
                       to="/transitions"
-                      className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs no-underline hover:border-[var(--border-strong)]"
+                      className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3 text-xs no-underline hover:border-[var(--accent-primary)]"
                     >
-                      <strong className="block text-[var(--text-secondary)]">Career Transitions (Coming soon) →</strong>
-                      <span className="mt-0.5 block text-[var(--text-muted)]">Pathways &amp; bridging skills explorer</span>
+                      <strong className="block text-[var(--text-primary)]">Career Transitions Explorer →</strong>
+                      <span className="mt-0.5 block text-[var(--text-secondary)]">27-role pathways &amp; transferable skills</span>
                     </Link>
                   </div>
                 </div>

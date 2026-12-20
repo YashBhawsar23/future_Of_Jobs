@@ -1,13 +1,13 @@
 {
-  "stage": "Stage 8A-GA-R",
-  "updatedAt": "2026-12-16",
+  "stage": "Stage 8B",
+  "updatedAt": "2026-12-20",
   "sourceFindingsFile": "audit/general-audience-alignment/findings.json",
-  "progressionGate": "Outcome C — Targeted Correction Stage Complete (Pending Approval for Stage 8B)",
+  "progressionGate": "Stage 8B Complete (Pending Approval for Stage 8C)",
   "datasetChecksumsPreserved": "129/129 (0 mismatches)",
   "summaryCounts": {
     "Resolved and verified": 12,
-    "Partially resolved": 2,
-    "Deferred with justification": 1,
+    "Partially resolved": 3,
+    "Deferred with justification": 0,
     "Requires further investigation": 0,
     "No issue — verified strength": 1
   },
@@ -84,8 +84,8 @@
     },
     {
       "id": "GA-015",
-      "status": "Deferred with justification",
-      "resolution": "Frontline transition pathway examples are mandated in updated PAGE_BLUEPRINTS.md, IMPLEMENTATION_PLAN.md, and GENERAL_AUDIENCE_EDITORIAL_STANDARD.md; Stage 8B (/transitions) implementation awaits explicit user authorization per Stage 8A-GA-R boundary."
+      "status": "Partially resolved",
+      "resolution": "Stage 8B (/transitions) now ships 7 balanced, non-tech-skewed illustrative walkthroughs across Retail, Logistics, Trades, Craft, Sales, Office Admin, and Technology plus frontline Fig 4.7/Box 4.1 data; Stage 8C (/workforce) pathway/strategy examples remain scheduled for Stage 8C."
     },
     {
       "id": "GA-016",

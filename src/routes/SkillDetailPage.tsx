@@ -187,10 +187,20 @@ export function SkillDetailPage() {
               levels={getSkillThreeLevelProse(skill)}
               methodologicalWarning={
                 skill.excludedFromOnetPathways
-                  ? 'VL-008: Excluded from Chapter 4 O*NET transition pathway modeling because emerging AI/energy taxonomies lack legacy O*NET baseline ratings.'
+                  ? 'Excluded from Chapter 4 O*NET transition pathway modeling because emerging AI and energy skills lack baseline O*NET ratings.'
                   : undefined
               }
             />
+            {skill.excludedFromOnetPathways && (
+              <p className="text-xs">
+                <Link
+                  to="/transitions#gap-drivers"
+                  className="font-semibold text-[var(--accent-primary)] hover:underline"
+                >
+                  See how this exclusion is disclosed in Career Transitions Explorer →
+                </Link>
+              </p>
+            )}
 
             {/* Clearly separated Everyday Educational Example */}
             <div className="rounded-[var(--radius-md)] border border-[var(--border-accent-soft)] bg-[var(--bg-canvas)] p-4">
