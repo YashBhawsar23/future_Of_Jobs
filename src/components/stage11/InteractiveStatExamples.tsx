@@ -50,7 +50,8 @@ export function InteractiveStatExamples() {
   return (
     <div
       id="stat-examples"
-      className="scroll-mt-24 space-y-5 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-6"
+      tabIndex={-1}
+      className="scroll-mt-24 space-y-5 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-primary)] sm:p-6"
     >
       <div className="space-y-1.5">
         <span className="inline-block rounded-[var(--radius-xs)] border border-[var(--border-subtle)] bg-[var(--bg-recessed)] px-2 py-0.5 text-[11px] font-medium text-[var(--text-muted)]">
@@ -240,7 +241,11 @@ export function InteractiveStatExamples() {
               <p className="font-tabular mt-1 text-xl font-bold text-[var(--accent-primary)]">
                 {relPct === null
                   ? 'Undefined (cannot divide by 0%)'
-                  : `${relPct > 0 ? `+${relPct}` : relPct}%`}
+                  : relPct > 0
+                    ? `+${relPct}%`
+                    : relPct < 0
+                      ? `−${Math.abs(relPct)}%`
+                      : '0%'}
               </p>
             </div>
           </div>

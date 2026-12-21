@@ -1,4 +1,5 @@
 import Fuse from 'fuse.js';
+import { isExactIdentifierQuery, matchesResearchIdentifier } from './researchIdentifiers';
 import { EDUCATIONAL_INTENT_ENTRIES, getEntityAliasExtensions } from './searchVocabulary';
 
 export type SearchCategory =
@@ -182,6 +183,30 @@ export function rankSearchResults(
 ): RankedSearchResult[] {
   const qNorm = normalizeQuery(rawQuery);
   if (!qNorm) return [];
+
+  // 0. Exact research-identifier short-circuit (e.g. "Figure 5.12", "Table 4.1", "VL-001").
+  // Prevents tokenizer drops of single-digit chapters ("5" in "5.12") and blocks fuzzy neighbours
+  // like Figure 3.12 appearing for "Figure 5.12". Unknown IDs (e.g. "Figure 99.99") return [].
+  const exactId = isExactIdentifierQuery(rawQuery);
+  if (exactId) {
+    const idMatches: RankedSearchResult[] = [];
+    for (const item of entries) {
+      if (item.category !== 'Report' && item.category !== 'Source') continue;
+      const strippedId = item.id.replace(/^(report-art-|ledger-)/, '');
+      const candidates = [strippedId, ...(item.aliases ?? [])];
+      if (matchesResearchIdentifier(exactId, candidates)) {
+        idMatches.push({
+          item,
+          tier: 'exact_title',
+          matchReason: 'Exact report reference',
+          score: 100,
+        });
+      }
+    }
+    return idMatches
+      .sort((a, b) => a.item.title.localeCompare(b.item.title))
+      .slice(0, limit);
+  }
 
   const qTokens = tokenizeQuery(rawQuery, true);
   const scored = new Map<string, RankedSearchResult>();

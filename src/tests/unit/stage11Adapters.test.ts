@@ -8,6 +8,7 @@ import {
 } from '@/lib/stage11/glossaryEditorial';
 import { buildReportLibraryCatalog, formatPageSpan } from '@/lib/stage11/reportCatalog';
 import {
+  LEDGER_STATUS_META,
   PUBLIC_VERIFICATION_LEDGER,
   VERIFIED_PROVENANCE_TOTALS,
 } from '@/lib/stage11/verificationLedgerPublic';
@@ -38,10 +39,33 @@ describe('Stage 11 — Report Catalog, Glossary & Verification Ledger Integrity'
     const fig512 = cat.artifacts.find((a) => a.id === 'FIG-5.12')!;
     expect(fig512.pages).toEqual([97]);
     // Known canonical discrepancy preserved verbatim (do not silently mutate Stage 2A JSON):
-    // report-structure.json indexes FIG-3.10 at p. 49 while skills.json cites Figure 3.10 at p. 50.
+    // report-structure.json indexes FIG-3.10 at p. 49 while skills.json & PDF text cite Figure 3.10 at p. 50.
     const fig310 = cat.artifacts.find((a) => a.id === 'FIG-3.10')!;
     expect(fig310.pages).toEqual([49]);
     expect(fig310.limitationNote).toMatch(/p\. 50.*p\. 49/);
+    // S11-001 exact reconciliation math: 53 standalone + 11 embedded box figures + 4 absent macrotrend figs (2.7–2.10) = 68 Stage 1 figures
+    const embeddedBoxFigs = cat.artifacts.filter(
+      (a) => a.kind === 'box' && /Fig B\d+\.\d+/.test(a.label),
+    );
+    expect(embeddedBoxFigs).toHaveLength(11);
+    expect(cat.byKind.figure + embeddedBoxFigs.length + 4).toBe(68);
+    expect(cat.stage1ReconciliationNote).toContain('Figures 2.7–2.10');
+    // FC-003 & FC-004: additional Chapter 2 references and derived inventory breakdown
+    expect(cat.additionalChapter2References.map((r) => ({ id: r.id, pages: r.pages }))).toEqual([
+      { id: 'FIG-2.7', pages: [31] },
+      { id: 'FIG-2.8', pages: [32] },
+      { id: 'FIG-2.9', pages: [33] },
+      { id: 'FIG-2.10', pages: [33] },
+    ]);
+    expect(cat.inventoryBreakdown).toEqual({
+      originalReportFigures: 68,
+      standaloneIndexedFigures: 53,
+      embeddedBoxFigures: 11,
+      additionalMacrotrendFigures: 4,
+      researchBoxes: 12,
+      indexedTables: 6,
+      indexedCatalogItems: 71,
+    });
     expect(formatPageSpan([1, 2, 3, 4])).toBe('pp. 1–4');
     expect(formatPageSpan([72, 77])).toBe('pp. 72, 77');
     expect(formatPageSpan([97])).toBe('p. 97');
@@ -73,6 +97,25 @@ describe('Stage 11 — Report Catalog, Glossary & Verification Ledger Integrity'
     const blob = JSON.stringify(PUBLIC_VERIFICATION_LEDGER);
     expect(blob).not.toMatch(/[A-Za-z]:\\/);
     expect(blob).not.toMatch(/Users\\/i);
+
+    // S11-006: Easy-mode fields exist for all 23 entries and avoid raw technical jargon
+    for (const entry of PUBLIC_VERIFICATION_LEDGER) {
+      expect(entry.easyTitle.length).toBeGreaterThan(8);
+      expect(entry.easyExplanation.length).toBeGreaterThan(15);
+      expect(entry.easyInterpretation.length).toBeGreaterThan(15);
+      expect(entry.easyAffectedFeatures.length).toBeGreaterThan(3);
+      expect(entry.easyExplanation).not.toMatch(/RGB colour ramp|vector bar|LLM coding|OLS/i);
+    }
+    expect(LEDGER_STATUS_META.release_blocker.easyLabel).toBe('Permission still required');
+    expect(LEDGER_STATUS_META.mitigated.easyLabel).toBe('Limitation explained on the website');
+    expect(LEDGER_STATUS_META.permanent_limitation.easyLabel).toBe('Information the report cannot provide');
+    expect(LEDGER_STATUS_META.platform_limitation.easyLabel).toBe('Information not fully available here');
+    expect(LEDGER_STATUS_META.resolved.easyLabel).toBe('Checked and corrected');
+
+    // S11-007: Partner comparison wording distinguishes pooling vs separately labelled comparisons
+    const vl9 = PUBLIC_VERIFICATION_LEDGER.find((v) => v.id === 'VL-009')!;
+    expect(vl9.practicalInterpretation).toMatch(/never pooled/i);
+    expect(vl9.practicalInterpretation).toMatch(/separat/i);
   });
 
   it('matches exact verified provenance totals from verification_summary.json', () => {

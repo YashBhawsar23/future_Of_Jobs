@@ -94,7 +94,7 @@ const ARTIFACT_ROUTE_MAP: Readonly<
   'FIG-3.4': { route: '/skills', label: 'Skills Explorer (Heatmap)', coverage: 'interactive', note: '952 colour-estimated cells (±1–2 pp calibrated RGB ramp, VL-003).', method: 'skills-methodology' },
   'FIG-3.6': { route: '/skills', label: 'Skills Explorer', coverage: 'interactive', method: 'skills-methodology' },
   'FIG-3.8': { route: '/skills', label: 'Skills Explorer (Heatmap)', coverage: 'interactive', note: '952 colour-estimated cells (±1–2 pp calibrated RGB ramp, VL-003).', method: 'skills-methodology' },
-  'FIG-3.10': { route: '/skills', label: 'Skills Explorer (Hard-to-hire)', coverage: 'interactive', note: 'Canonical skills.json cites Figure 3.10 on p. 50; report-structure.json indexes FIG-3.10 at p. 49 (escalated discrepancy — canonical JSONs unchanged).', method: 'skills-methodology' },
+  'FIG-3.10': { route: '/skills', label: 'Skills Explorer (Hard-to-hire)', coverage: 'interactive', note: 'Source PDF text (p. 50) and skills.json agree Figure 3.10 is “Hard-to-hire skills in 2027” (34 skills). Canonical report-structure.json erroneously indexes FIG-3.10 at p. 49 with Figure 3.11’s regional title (canonical JSONs unchanged; correction proposed).', method: 'skills-methodology' },
   'FIG-3.12': { route: '/skills', label: 'Skills Explorer (Heatmap)', coverage: 'interactive', note: '952 colour-estimated cells (±1–2 pp calibrated RGB ramp, VL-003).', method: 'skills-methodology' },
   'FIG-3.15': { route: '/workforce#training-100', label: '100-Worker Training Grid', coverage: 'interactive', storyRoute: '/stories/100-workers-training', note: '36 / 31 / 19 / 14 per 100 covered workers; 14/64 ≈ 21.9% conditional share.', method: 'training-methodology' },
   'FIG-3.16': { route: '/workforce', label: 'Workforce Strategies', coverage: 'interactive', note: 'Rounded industry totals span 99%–101% (VL-013).', method: 'training-methodology' },
@@ -308,11 +308,106 @@ export function buildReportLibraryCatalog(structure: Part1DatasetMap['report-str
     },
   );
 
+  // FC-003: Four Chapter 2 macrotrend charts present in the source PDF and live inside
+  // DS-MACRO / Forces of Change, but omitted as standalone rows in report-structure.json.
+  const additionalChapter2References: EnrichedReportArtifact[] = [
+    {
+      id: 'FIG-2.7',
+      label: 'Figure 2.7',
+      title: 'Expected impact of demographic change and labour-supply trends on jobs, 2027–2032',
+      kind: 'figure',
+      sectionId: 'SEC-CH2',
+      pages: [31],
+      extractionStatus: 'automatically_validated',
+      coverageStatus: 'interactive',
+      interactiveRoute: '/trends?family=demographics',
+      interactiveLabel: 'Forces of Change (4 demographic trends)',
+      storyRoute: '/stories/more-than-ai',
+      summary:
+        'All 4 demographic trends (creation, displacement, and net millions) are extracted in DS-MACRO and shown interactively on /trends and individual trend pages.',
+      limitationNote:
+        'Editorial reference (omitted as a standalone row in canonical report-structure.json; data preserved in macrotrends.json).',
+      relatedGlossaryIds: ['job-churn', 'net-employment-change'],
+      methodologyAnchor: 'employment-projections',
+    },
+    {
+      id: 'FIG-2.8',
+      label: 'Figure 2.8',
+      title: 'Expected impact of geopolitics and geoeconomics trends on jobs, 2027–2032',
+      kind: 'figure',
+      sectionId: 'SEC-CH2',
+      pages: [32],
+      extractionStatus: 'automatically_validated',
+      coverageStatus: 'interactive',
+      interactiveRoute: '/trends?family=geopolitics',
+      interactiveLabel: 'Forces of Change (6 geopolitical trends)',
+      storyRoute: '/stories/more-than-ai',
+      summary:
+        'All 6 geopolitics and geoeconomics trends (creation, displacement, and net millions) are extracted in DS-MACRO and shown interactively on /trends and individual trend pages.',
+      limitationNote:
+        'Editorial reference (omitted as a standalone row in canonical report-structure.json; data preserved in macrotrends.json).',
+      relatedGlossaryIds: ['job-churn', 'net-employment-change'],
+      methodologyAnchor: 'employment-projections',
+    },
+    {
+      id: 'FIG-2.9',
+      label: 'Figure 2.9',
+      title: 'Expected impact of climate and energy trends on jobs, 2027–2032',
+      kind: 'figure',
+      sectionId: 'SEC-CH2',
+      pages: [33],
+      extractionStatus: 'automatically_validated',
+      coverageStatus: 'interactive',
+      interactiveRoute: '/trends?family=climate',
+      interactiveLabel: 'Forces of Change (3 climate & energy trends)',
+      storyRoute: '/stories/more-than-ai',
+      summary:
+        'All 3 climate and energy trends (creation, displacement, and net millions) are extracted in DS-MACRO and shown interactively on /trends and individual trend pages.',
+      limitationNote:
+        'Editorial reference (omitted as a standalone row in canonical report-structure.json; data preserved in macrotrends.json).',
+      relatedGlossaryIds: ['job-churn', 'net-employment-change'],
+      methodologyAnchor: 'employment-projections',
+    },
+    {
+      id: 'FIG-2.10',
+      label: 'Figure 2.10',
+      title: 'Expected impact of macroeconomic and market context trends on jobs, 2027–2032',
+      kind: 'figure',
+      sectionId: 'SEC-CH2',
+      pages: [33],
+      extractionStatus: 'automatically_validated',
+      coverageStatus: 'interactive',
+      interactiveRoute: '/trends?family=macroeconomics',
+      interactiveLabel: 'Forces of Change (3 macroeconomic trends)',
+      storyRoute: '/stories/more-than-ai',
+      summary:
+        'All 3 macroeconomic and market context trends (creation, displacement, and net millions) are extracted in DS-MACRO and shown interactively on /trends and individual trend pages.',
+      limitationNote:
+        'Editorial reference (omitted as a standalone row in canonical report-structure.json; data preserved in macrotrends.json).',
+      relatedGlossaryIds: ['job-churn', 'net-employment-change'],
+      methodologyAnchor: 'employment-projections',
+    },
+  ];
+
+  const embeddedBoxFiguresCount = artifacts.filter(
+    (a) => a.kind === 'box' && /Fig B\d+\.\d+/.test(a.label),
+  ).length;
+
   return {
     sections,
     artifacts,
+    additionalChapter2References,
     byKind,
     byCoverage,
+    inventoryBreakdown: {
+      originalReportFigures: byKind.figure + embeddedBoxFiguresCount + additionalChapter2References.length,
+      standaloneIndexedFigures: byKind.figure,
+      embeddedBoxFigures: embeddedBoxFiguresCount,
+      additionalMacrotrendFigures: additionalChapter2References.length,
+      researchBoxes: byKind.box,
+      indexedTables: byKind.table,
+      indexedCatalogItems: artifacts.length,
+    },
     part2ProfilesSummary: {
       total: 109,
       economies: 55,
@@ -321,6 +416,6 @@ export function buildReportLibraryCatalog(structure: Part1DatasetMap['report-str
       clusters: 17,
     },
     stage1ReconciliationNote:
-      'Earlier preliminary planning listed 68 figures. The canonical Stage 2A inventory reconciles 71 Part I artifacts: 53 figures, 12 research boxes, and 6 tables—plus 109 Part II profiles (180 structured report items across 345 printed pages).',
+      'The original report inventory counts 68 figures: 53 standalone indexed figures, 11 figures nested inside the 12 research boxes, and 4 additional Chapter 2 macrotrend charts (Figures 2.7–2.10, pp. 31–33). Those 4 charts are listed separately below because their underlying data is live in Forces of Change even though canonical report-structure.json indexes 71 Part I items (53 figures, 12 boxes, 6 tables).',
   };
 }

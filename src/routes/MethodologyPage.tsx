@@ -136,7 +136,7 @@ export default function MethodologyPage() {
                 {[
                   { n: '1', t: 'Employer survey', d: '1,568 large organizations answered 36 questions in 15 languages (May–Sep 2026).' },
                   { n: '2', t: 'Organize answers', d: 'Grouped across 55 economies, 9 regions, 28 industries, and 17 clusters.' },
-                  { n: '3', t: 'Apply baselines', d: 'Employment projections scaled using ~1.48B formal roles & China multiplier.' },
+                  { n: '3', t: 'Apply baselines', d: 'Employment projections scaled to ~1.48B formal roles (separate from the 1,568 surveyed employers).' },
                   { n: '4', t: 'Publish report', d: 'WEF published 345 pages of chapters, charts, partner boxes, and profiles.' },
                   { n: '5', t: 'Read with limits', d: 'Interpret expectations carefully—not as guaranteed future outcomes.' },
                 ].map((step) => (
@@ -306,8 +306,10 @@ export default function MethodologyPage() {
                   External partner research ({partners.partners.length} studies — isolated)
                 </h2>
                 <p className="editorial-measure text-sm text-[var(--text-secondary)]">
-                  Partner boxes draw from separate populations and cannot be pooled with the main
-                  1,568-employer survey{level === 'detailed' ? ' (VL-009)' : ''}.
+                  Partner boxes draw from separate populations and cannot be pooled into a single
+                  survey average with the 1,568-employer WEF survey. Where referenced together on
+                  this platform, comparisons are clearly labelled as separate descriptive benchmarks
+                  {level === 'detailed' ? ' (VL-009)' : ''}.
                 </p>
                 <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                   {partners.partners.map((p) => (

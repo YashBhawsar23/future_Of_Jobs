@@ -233,7 +233,8 @@ export function TrendDetailPage() {
                 Attributed Formal Job Shifts (2027–2032)
               </h2>
               <p className="text-xs text-[var(--text-muted)]">
-                Fig 2.6 (p. 30) · Millions of covered formal jobs (vector bars ±0.5–0.7M vs. net label)
+                {trend.jobsNetMillions.sourceFigure ?? 'Figure 2.6'} (p.{' '}
+                {trend.jobsNetMillions.sourcePage ?? 29}) · Millions of covered formal jobs
               </p>
               <dl className="grid grid-cols-3 gap-3 pt-2">
                 <div>

@@ -3,8 +3,19 @@ import { resolve } from 'node:path';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-const CAPTURE = process.env.CAPTURE_STAGE11 === '1';
-const SHOT_DIR = resolve(process.cwd(), 'audit/screenshots/stage11');
+const CAPTURE =
+  process.env.CAPTURE_STAGE11 === '1' ||
+  process.env.CAPTURE_STAGE11R === '1' ||
+  process.env.CAPTURE_STAGE11FC === '1';
+const CAPTURE_FC = process.env.CAPTURE_STAGE11FC === '1';
+const SHOT_DIR = resolve(
+  process.cwd(),
+  process.env.CAPTURE_STAGE11FC === '1'
+    ? 'audit/screenshots/stage11fc'
+    : process.env.CAPTURE_STAGE11R === '1'
+      ? 'audit/screenshots/stage11r'
+      : 'audit/screenshots/stage11',
+);
 
 async function saveShot(page: import('@playwright/test').Page, name: string, fullPage = false) {
   if (!CAPTURE) return;
@@ -25,11 +36,19 @@ test.describe('Stage 11 Report Library, Glossary, Methodology & Sources E2E', ()
     await expect(page.getByRole('heading', { level: 1 })).toContainText(/Future of Jobs Report 2027/i);
     await expect(page.getByText(/53 figures · 12 research boxes · 6 tables/i)).toBeVisible();
     await saveShot(page, '01-report-landing-light.png', true);
+    if (CAPTURE_FC) {
+      await page.locator('#coverage-summary').scrollIntoViewIfNeeded();
+      await saveShot(page, '01-report-inventory-coverage-light.png', false);
+      await page.locator('#additional-references').scrollIntoViewIfNeeded();
+      await saveShot(page, '02-report-ch2-additional-refs-light.png', false);
+    }
 
     const axeLight = await new AxeBuilder({ page }).analyze();
     expect(axeLight.violations, JSON.stringify(axeLight.violations, null, 2)).toEqual([]);
 
     await page.getByLabel(/Search report figures/i).fill('Figure 5.12');
+    await expect(page.getByText(/Exact report reference/i)).toBeVisible();
+    await expect(page.getByText(/Hard-to-hire skills by industry/i)).toHaveCount(0);
     await page.getByRole('button', { name: /Figure 5\.12/i }).first().click();
     await page.locator('#report-directory').scrollIntoViewIfNeeded();
     await saveShot(page, '02-report-filtered-light.png', false);
@@ -52,6 +71,12 @@ test.describe('Stage 11 Report Library, Glossary, Methodology & Sources E2E', ()
     await page.locator('#stat-examples').scrollIntoViewIfNeeded();
     await page.getByRole('tab', { name: '% vs. percentage points' }).click();
     await saveShot(page, '05-glossary-examples-light.png', false);
+    if (CAPTURE_FC) {
+      const startSlider = page.getByRole('slider').first();
+      await startSlider.fill('0');
+      await expect(page.getByText(/Undefined \(cannot divide by 0%\)/i)).toBeVisible();
+      await saveShot(page, '03-stat-calc-zero-baseline-light.png', false);
+    }
 
     // Methodology
     await page.goto('/methodology');
@@ -70,16 +95,28 @@ test.describe('Stage 11 Report Library, Glossary, Methodology & Sources E2E', ()
     await page.locator('#ledger').scrollIntoViewIfNeeded();
     await saveShot(page, '08-sources-ledger-light.png', false);
 
-    // Global Search Stage 11 check
+    // Global Search Stage 11-R exact identifier check (S11-008)
     await page.getByRole('button', { name: /Search/i }).first().click();
-    await page.getByLabel(/Search modules, jobs/i).fill('Figure 5.12');
+    const modalSearch = page.getByLabel(/Search modules, jobs/i);
+    await modalSearch.fill('Figure 5.12');
     await expect(page.getByText(/AI deployment depth/i).first()).toBeVisible();
+    await expect(page.getByText(/Exact report reference/i).first()).toBeVisible();
+    await expect(page.getByText(/Figure 3\.12/i)).toHaveCount(0);
     await saveShot(page, '09-search-stage11-light.png', false);
+    await modalSearch.fill('Figure 99.99');
+    await expect(page.getByText(/No verified matches found/i)).toBeVisible();
     await page.keyboard.press('Escape');
 
-    // Easy mode check on Sources
+    // Easy mode check on Sources (S11-006 / FC-006)
     await page.getByRole('radio', { name: /^Easy/i }).first().click();
+    await expect(page.getByText(/Data checks & known limits/i)).toBeVisible();
+    if (CAPTURE_FC) {
+      await page.locator('#provenance-guide').scrollIntoViewIfNeeded();
+      await saveShot(page, '04-sources-easy-provenance-light.png', false);
+    }
+    await page.locator('#ledger').scrollIntoViewIfNeeded();
     await saveShot(page, '10-sources-easy-light.png', false);
+    await page.getByRole('radio', { name: /^Standard/i }).first().click();
   });
 
   test('responsive zero horizontal overflow across 9 viewports on all 4 Stage 11 routes', async ({ page }) => {
@@ -101,6 +138,9 @@ test.describe('Stage 11 Report Library, Glossary, Methodology & Sources E2E', ()
         expect(overflow, `Overflow on ${r.path} at ${width}px`).toBe(false);
         if (width === 390) {
           await saveShot(page, r.shot, false);
+        }
+        if (CAPTURE_FC && width === 320 && r.path === '/glossary') {
+          await saveShot(page, '05-glossary-mobile-320.png', false);
         }
       }
     }

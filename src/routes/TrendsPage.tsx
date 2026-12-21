@@ -173,7 +173,7 @@ export function TrendsPage() {
                   simplified:
                     'Explore all 25 trends grouped into five major forces of change. Compare how many surveyed employers expect each trend to transform business, whether they view its net impact positively or negatively, and how many formal jobs they tie to it.',
                   detailed:
-                    'Synthesizes Chapter 1 employer citation shares (Fig 1.1, p. 13), derived business impact balances among selecting firms (Fig 1.2, p. 14), country-income demographic splits (Fig 1.3, p. 17), 21 overlapping family combinations (Fig 1.4, p. 21), and Chapter 2.3 individual-trend job attributions (Fig 2.6, p. 30, leaving 116M gross churn unattributed).',
+                    'Synthesizes Chapter 1 employer citation shares (Fig 1.1, p. 13), derived business impact balances among selecting firms (Fig 1.2, p. 14), country-income demographic splits (Fig 1.3, p. 17), 21 overlapping family combinations (Fig 1.4, p. 21), and Chapter 2.3 individual-trend job attributions (Figs 2.6–2.10, pp. 29–33, leaving 116M gross churn unattributed).',
                 }}
                 methodologicalWarning="Employer citation shares show what portion of 1,568 large surveyed firms select a force—not the percentage of workers whose jobs change."
               />
@@ -405,14 +405,14 @@ export function TrendsPage() {
                     ? 'Denominator: % of all 1,568 surveyed employers selecting each trend (Fig 1.1, p. 13).'
                     : metricView === 'impact'
                       ? 'Derived difference (positive − negative %) among only the employers that selected that trend (Fig 1.2, p. 14).'
-                      : 'Individual-trend additions and displacements scaled to Figure 2.6 (p. 30, millions). 116M gross churn remains unattributed.'
+                      : 'Individual-trend additions and displacements scaled to Figures 2.6–2.10 (pp. 29–33, millions). 116M gross churn remains unattributed.'
                 }
                 unitAndHorizon={
                   metricView === 'citation'
                     ? '% of surveyed employers · Fig 1.1 · p. 13 · 2027–2032'
                     : metricView === 'impact'
                       ? 'Net pp (% positive − % negative among selectors) · Fig 1.2 · p. 14'
-                      : 'Millions of covered formal roles · Fig 2.6 · p. 30'
+                      : 'Millions of covered formal roles · Figs 2.6–2.10 · pp. 29–33'
                 }
                 precision={
                   metricView === 'citation'
@@ -435,7 +435,7 @@ export function TrendsPage() {
                       ? [t.netImpactPp]
                       : [t.jobsNetMillions, t.jobsCreatedMillions],
                 )}
-                accessibleSummary="Interactive ranking of WEF macrotrends across employer citation %, net business impact balance, and Figure 2.6 attributed formal jobs."
+                accessibleSummary="Interactive ranking of WEF macrotrends across employer citation %, net business impact balance, and Figures 2.6–2.10 attributed formal jobs."
                 controls={
                   <div className="flex flex-wrap items-center gap-2">
                     <SegmentedControl

@@ -429,7 +429,8 @@ export function SearchModal() {
                     {(tier === 'exact_alias' ||
                       tier === 'related_concept' ||
                       tier === 'question_intent' ||
-                      tier === 'fuzzy_match') && (
+                      tier === 'fuzzy_match' ||
+                      (tier === 'exact_title' && matchReason === 'Exact report reference')) && (
                       <span className="mt-0.5 block text-[11px] font-medium text-[var(--accent-primary)]">
                         {matchReason}
                       </span>

@@ -17,3 +17,4 @@
 | 13 | WEF copyright / public deployment gate (`VL-001`) | Intentionally remains OPEN | Deferred with justification |
 | 14 | Manual assistive-technology testing (`NVDA` / `JAWS` / `VoiceOver`) | Scheduled for Stage 12 | Deferred with justification |
 | 15 | Comprehensive UI/UX redesign (`UI-R1`) | Deferred until post-Stage 11 approval | Deferred with justification |
+| 16 | `S11-001`–`S11-009` Stage 11-R closure (exact ID search `94` queries, `53+11+4=68` reconciliation, Easy-mode glossary & 23-entry ledger, stat-guide jump link, partner wording, mobile a11y) | `STAGE_11R_FINAL_ACCEPTANCE_REPORT.md`, `audit/screenshots/stage11r/` (`14` PNGs), `27/27` (`147/147`), `47/1/0`, `201.75 kB` gz | Pass |

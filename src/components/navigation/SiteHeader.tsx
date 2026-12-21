@@ -339,23 +339,6 @@ export function SiteHeader() {
               ))}
             </div>
           </Container>
-
-      {/* Mobile Sticky Reading-Level Utility Strip (<768px) */}
-      <div className="border-t border-[var(--border-subtle)] bg-[var(--bg-canvas)]/95 px-3 py-1.5 md:hidden">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2">
-          <span className="text-[11px] font-semibold text-[var(--text-secondary)]">
-            Reading level
-          </span>
-          <SegmentedControl
-            label="Mobile global reading level"
-            value={explanationLevel}
-            options={LEVEL_OPTIONS}
-            onChange={setExplanationLevel}
-            size="sm"
-            compactLabels
-          />
-        </div>
-      </div>
         </div>
       )}
 

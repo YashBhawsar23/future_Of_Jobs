@@ -13,6 +13,7 @@ export type GlossaryTopic =
 export interface UnifiedGlossaryEntry {
   id: string;
   term: string;
+  easyTerm?: string;
   abbreviation?: string;
   aliases?: string[];
   origin: GlossaryOrigin;
@@ -29,6 +30,17 @@ export interface UnifiedGlossaryEntry {
   relatedHref?: string;
   relatedLabel?: string;
 }
+
+export const GLOSSARY_TOPIC_EASY_LABELS: Record<GlossaryTopic, string> = {
+  All: 'All topics',
+  'Employment & labour markets': 'Jobs & work',
+  'Skills & training': 'Skills & training',
+  'AI & technology': 'AI & technology',
+  'Economics & industries': 'Economies & industries',
+  'Research & statistics': 'Understanding statistics',
+  'Career transitions': 'Changing jobs',
+  'Data interpretation': 'Reading numbers',
+};
 
 export const GLOSSARY_TOPICS: GlossaryTopic[] = [
   'All',
@@ -79,6 +91,7 @@ export const EDITORIAL_GLOSSARY_TERMS: UnifiedGlossaryEntry[] = [
   {
     id: 'absolute-vs-relative-growth',
     term: 'Absolute vs. relative growth',
+    easyTerm: 'Number of jobs vs. percentage growth',
     aliases: ['percent vs millions', 'rate vs volume'],
     origin: 'editorial',
     topic: 'Data interpretation',
@@ -112,6 +125,7 @@ export const EDITORIAL_GLOSSARY_TERMS: UnifiedGlossaryEntry[] = [
   {
     id: 'geometry-estimated-value',
     term: 'Geometry-estimated value',
+    easyTerm: 'Value estimated from a chart',
     abbreviation: '~Est.',
     aliases: ['chart estimate', 'vector geometry', 'approximate'],
     origin: 'editorial',
@@ -129,6 +143,7 @@ export const EDITORIAL_GLOSSARY_TERMS: UnifiedGlossaryEntry[] = [
   {
     id: 'derived-value',
     term: 'Derived value (calculated)',
+    easyTerm: 'Calculated value',
     aliases: ['calculated value', 'derived metric'],
     origin: 'editorial',
     topic: 'Research & statistics',
@@ -160,6 +175,7 @@ export const EDITORIAL_GLOSSARY_TERMS: UnifiedGlossaryEntry[] = [
   {
     id: 'survey-respondent-vs-covered-workforce',
     term: 'Survey respondents vs. covered workforce',
+    easyTerm: 'Surveyed employers vs. covered workforce',
     aliases: ['employer sample', '1568 employers', '1.48 billion'],
     origin: 'editorial',
     topic: 'Research & statistics',

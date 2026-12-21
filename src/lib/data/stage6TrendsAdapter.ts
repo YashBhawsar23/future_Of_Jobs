@@ -37,7 +37,7 @@ const FAMILY_PLAIN_SUMMARY: Record<
     simplified:
       'Higher living costs, interest rates, slower economic growth, and income gaps squeeze company budgets and reshape hiring plans.',
     detailed:
-      'Covers rising cost of living, cost of capital, and societal polarization (pp. 16–18), where employers report substantial net negative business expectations despite large gross employment volumes (Fig 2.6, p. 30).',
+      'Covers rising cost of living, cost of capital, and societal polarization (pp. 16–18), where employers report substantial net negative business expectations despite large gross employment volumes (Fig 2.10, p. 33).',
   },
   climate: {
     eli5: 'Switching to solar panels, cleaner buildings, and preparing for storms creates green jobs while changing traditional fuel jobs.',
@@ -64,10 +64,12 @@ export function getTrendPlainExplanation(trend: MacrotrendItem) {
   const neg = Number(trend.netNegativePct.value ?? 0);
   const netJobs = Number(trend.jobsNetMillions.value ?? 0);
 
+  const jobsFigLabel = trend.jobsNetMillions.sourceFigure ?? 'Figure 2.6';
+  const jobsFigPage = trend.jobsNetMillions.sourcePage ?? 29;
   return {
     eli5: `"${trend.name}" is one major force of change in ${trend.familyName.toLowerCase()}. Out of 100 big companies surveyed, ${cite} picked it as a big influence—with employers expecting ${netJobs >= 0 ? 'more jobs to open than disappear' : 'more jobs to disappear than open'} because of it.`,
     simplified: `${cite}% of surveyed large employers say "${trend.name}" will reshape business operations by 2032. Among companies expecting this change, ${pos}% anticipate positive business effects versus ${neg}% negative.`,
-    detailed: `Classified under ${trend.familyName}. Employer citation share: ${cite}% of 1,568 surveyed firms (Fig 1.1, p. 13). Net business expectation among selecting firms: +${pos}% positive vs. ${neg}% negative (${trend.netImpactPp.value ?? 'N/A'} pp derived difference, Fig 1.2, p. 14). Attributed formal job shifts (Fig 2.6, p. 30): +${trend.jobsCreatedMillions.value ?? 'N/A'}M created (vector bar), −${Math.abs(Number(trend.jobsDisplacedMillions.value ?? 0))}M displaced (vector bar), ${netJobs >= 0 ? '+' : '−'}${Math.abs(netJobs)}M net.`,
+    detailed: `Classified under ${trend.familyName}. Employer citation share: ${cite}% of 1,568 surveyed firms (Fig 1.1, p. 13). Net business expectation among selecting firms: +${pos}% positive vs. ${neg}% negative (${trend.netImpactPp.value ?? 'N/A'} pp derived difference, Fig 1.2, p. 14). Attributed formal job shifts (${jobsFigLabel}, p. ${jobsFigPage}): +${trend.jobsCreatedMillions.value ?? 'N/A'}M created (vector bar), −${Math.abs(Number(trend.jobsDisplacedMillions.value ?? 0))}M displaced (vector bar), ${netJobs >= 0 ? '+' : '−'}${Math.abs(netJobs)}M net.`,
   };
 }
 

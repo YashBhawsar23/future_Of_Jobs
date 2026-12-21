@@ -9,7 +9,6 @@ import { defineConfig, type Plugin } from 'vite';
 const ROOT_DIR = __dirname;
 const VALIDATED_DIR = resolve(ROOT_DIR, 'data/validated');
 const METADATA_PUBLIC_FILES = [
-  'data/metadata/source_pdf_fingerprint.json',
   'data/metadata/geoExplorerIndex.json',
   'data/metadata/sectorExplorerIndex.json',
   'data/metadata/worldMap110m.json',

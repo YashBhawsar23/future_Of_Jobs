@@ -1,4 +1,4 @@
-import { BookOpen, Search, X } from 'lucide-react';
+import { ArrowDown, BookOpen, Search, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { EmptyState, ErrorFallback, SkeletonBlock, StatusBanner } from '@/components/feedback/FeedbackStates';
@@ -8,6 +8,7 @@ import { BookmarkButton } from '@/components/ui/BookmarkButton';
 import { loadPart1Dataset, type Part1DatasetMap } from '@/lib/data/client';
 import {
   EDITORIAL_GLOSSARY_TERMS,
+  GLOSSARY_TOPIC_EASY_LABELS,
   GLOSSARY_TOPICS,
   mapCanonicalCategoryToTopic,
   type GlossaryTopic,
@@ -98,6 +99,7 @@ export default function GlossaryPage() {
       if (!q) return true;
       return (
         e.term.toLowerCase().includes(q) ||
+        (e.easyTerm?.toLowerCase().includes(q) ?? false) ||
         (e.abbreviation?.toLowerCase().includes(q) ?? false) ||
         (e.aliases?.some((a) => a.toLowerCase().includes(q)) ?? false) ||
         e.easy.toLowerCase().includes(q) ||
@@ -116,16 +118,45 @@ export default function GlossaryPage() {
         <Container className="space-y-4">
           <span className="inline-flex items-center gap-2 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1 text-xs font-medium text-[var(--accent-primary)]">
             <BookOpen aria-hidden="true" className="h-3.5 w-3.5" />
-            Glossary &amp; Statistical Literacy
+            {level === 'eli5'
+              ? 'Glossary & Understanding Statistics'
+              : 'Glossary & Statistical Literacy'}
           </span>
           <h1 className="font-editorial text-3xl font-semibold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl">
             Plain-language guide to report terms
           </h1>
           <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)]">
             {level === 'eli5'
-              ? 'Look up any tricky term from the report in everyday words—with interactive examples for percentages, missing data, and estimates.'
-              : `Search ${glossaryData?.terms.length ?? 48} canonical report glossary terms plus ${EDITORIAL_GLOSSARY_TERMS.length} clearly labelled editorial guides to reading statistics responsibly.`}
+              ? `Look up ${glossaryData?.terms.length ?? 48} terms from the original report plus ${EDITORIAL_GLOSSARY_TERMS.length} additional explanations in everyday words—with interactive examples for percentages, missing data, and estimates.`
+              : level === 'detailed'
+                ? `Search ${glossaryData?.terms.length ?? 48} canonical report glossary terms plus ${EDITORIAL_GLOSSARY_TERMS.length} clearly labelled editorial guides to statistical literacy and provenance.`
+                : `Search ${glossaryData?.terms.length ?? 48} terms from the original report plus ${EDITORIAL_GLOSSARY_TERMS.length} clearly labelled additional explanations for reading statistics responsibly.`}
           </p>
+          <div className="flex flex-wrap items-center gap-2.5 pt-1">
+            <a
+              href="#stat-examples"
+              onClick={(e) => {
+                e.preventDefault();
+                const target = document.getElementById('stat-examples');
+                if (!target) return;
+                const prefersReduced = window.matchMedia?.(
+                  '(prefers-reduced-motion: reduce)',
+                ).matches;
+                target.scrollIntoView({
+                  behavior: prefersReduced ? 'auto' : 'smooth',
+                  block: 'start',
+                });
+                target.focus({ preventScroll: true });
+              }}
+              className="inline-flex min-h-10 items-center gap-2 rounded-[var(--radius-sm)] border border-[var(--accent-primary)] bg-[var(--accent-primary-soft)] px-3.5 py-2 text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline sm:text-sm"
+            >
+              Learn how to read statistics
+              <ArrowDown aria-hidden="true" className="h-3.5 w-3.5" />
+            </a>
+            <span className="text-xs text-[var(--text-muted)]">
+              6 interactive examples below
+            </span>
+          </div>
         </Container>
       </SectionBand>
 
@@ -174,8 +205,8 @@ export default function GlossaryPage() {
                     type="search"
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
-                    placeholder="Search e.g. job churn, reskilling, pp, missing data..."
-                    className="min-h-10 w-full rounded-[var(--radius-sm)] border border-[var(--border-strong)] bg-[var(--bg-canvas)] pl-9 pr-8 text-sm text-[var(--text-primary)]"
+                    placeholder="Search report terms..."
+                    className="min-h-10 w-full rounded-[var(--radius-sm)] border border-[var(--border-strong)] bg-[var(--bg-canvas)] pl-9 pr-8 text-sm text-[var(--text-primary)] [&::-webkit-search-cancel-button]:hidden"
                   />
                   {query && (
                     <button
@@ -196,25 +227,25 @@ export default function GlossaryPage() {
                       type="button"
                       aria-pressed={topicFilter === topic}
                       onClick={() => setTopicFilter(topic)}
-                      className={`min-h-8 rounded-[var(--radius-sm)] border px-2.5 text-xs font-medium ${
+                      className={`min-h-9 rounded-[var(--radius-sm)] border px-3 text-xs font-medium ${
                         topicFilter === topic
                           ? 'border-[var(--accent-primary)] bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
                           : 'border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--text-secondary)]'
                       }`}
                     >
-                      {topic}
+                      {level === 'eli5' ? GLOSSARY_TOPIC_EASY_LABELS[topic] : topic}
                     </button>
                   ))}
                 </div>
 
-                <div className="flex flex-wrap gap-1" role="group" aria-label="Filter by first letter">
+                <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter by first letter">
                   {letters.map((ltr) => (
                     <button
                       key={ltr}
                       type="button"
                       aria-pressed={letterFilter === ltr}
                       onClick={() => setLetterFilter(ltr)}
-                      className={`min-h-7 min-w-7 rounded border px-1.5 text-[11px] font-medium ${
+                      className={`min-h-8 min-w-8 rounded border px-2 text-xs font-medium ${
                         letterFilter === ltr
                           ? 'border-[var(--accent-primary)] bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
                           : 'border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--text-muted)]'
@@ -228,7 +259,11 @@ export default function GlossaryPage() {
 
               <p className="text-xs text-[var(--text-muted)]">
                 Showing <strong className="text-[var(--text-primary)]">{filteredEntries.length}</strong>{' '}
-                of {allEntries.length} terms (48 canonical report terms + 8 editorial guides)
+                of {allEntries.length} terms (
+                {level === 'detailed'
+                  ? '48 canonical report glossary terms + 8 editorial guides'
+                  : '48 terms from the original report + 8 additional explanations'}
+                )
               </p>
 
               {filteredEntries.length === 0 ? (
@@ -265,7 +300,7 @@ export default function GlossaryPage() {
                         <div className="flex flex-wrap items-start justify-between gap-2">
                           <div>
                             <h2 className="font-editorial text-lg font-semibold text-[var(--text-primary)]">
-                              {entry.term}
+                              {level === 'eli5' && entry.easyTerm ? entry.easyTerm : entry.term}
                               {entry.abbreviation && (
                                 <span className="ml-1.5 font-mono text-xs text-[var(--text-muted)]">
                                   ({entry.abbreviation})
@@ -273,10 +308,14 @@ export default function GlossaryPage() {
                               )}
                             </h2>
                             <p className="text-[11px] text-[var(--text-muted)]">
-                              {entry.topic} ·{' '}
+                              {level === 'eli5' ? GLOSSARY_TOPIC_EASY_LABELS[entry.topic] : entry.topic} ·{' '}
                               {entry.origin === 'editorial'
-                                ? 'Editorial guide (not WEF wording)'
-                                : 'Report glossary term'}
+                                ? level === 'detailed'
+                                  ? 'Editorial guide (not WEF wording)'
+                                  : 'Additional explanation (not report wording)'
+                                : level === 'detailed'
+                                  ? 'Canonical report glossary term'
+                                  : 'Term from the original report'}
                             </p>
                           </div>
                           <BookmarkButton

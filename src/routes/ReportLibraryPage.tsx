@@ -14,6 +14,10 @@ import { Container, SectionBand } from '@/components/layout/Container';
 import { BookmarkButton } from '@/components/ui/BookmarkButton';
 import { loadPart1Dataset, type Part1DatasetMap } from '@/lib/data/client';
 import {
+  isExactIdentifierQuery,
+  matchesResearchIdentifier,
+} from '@/lib/search/researchIdentifiers';
+import {
   buildReportLibraryCatalog,
   COVERAGE_STATUS_META,
   formatPageSpan,
@@ -81,12 +85,17 @@ export default function ReportLibraryPage() {
 
   const filteredArtifacts = useMemo(() => {
     if (!catalog) return [];
-    const q = query.trim().toLowerCase();
+    const trimmed = query.trim();
+    const exactId = trimmed ? isExactIdentifierQuery(trimmed) : null;
+    const q = trimmed.toLowerCase();
     const list = catalog.artifacts.filter((a) => {
       if (kindFilter !== 'all' && a.kind !== kindFilter) return false;
       if (effectiveChapterFilter !== 'all' && a.sectionId !== effectiveChapterFilter) return false;
       if (coverageFilter !== 'all' && a.coverageStatus !== coverageFilter) return false;
       if (!q) return true;
+      if (exactId) {
+        return matchesResearchIdentifier(exactId, [a.id, a.label]);
+      }
       return (
         a.id.toLowerCase().includes(q) ||
         a.label.toLowerCase().includes(q) ||
@@ -125,7 +134,7 @@ export default function ReportLibraryPage() {
                 ? 'Think of this page as an interactive map of the 345-page report. Jump straight to any chapter, chart, table, or country profile without reading cover to cover.'
                 : level === 'detailed'
                   ? 'Reconciles canonical DS-META (ISBN 978-2-940631-52-0, 6th Edition, Dec 2026) and DS-REPORT-STRUCTURE (10 sections, 71 Part I artifacts: 53 figures, 12 boxes, 6 tables) alongside 109 lazily loaded Part II profiles. Original PDF is never redistributed (VL-001).'
-                  : 'Browse every chapter, figure, research box, table, and profile index in the report—with plain-language summaries, coverage labels, and direct links to interactive explorers.'}
+                  : 'Explore the report’s chapters, indexed figures, research boxes, tables, and profiles—with plain-language summaries, coverage labels, and direct links to interactive explorers.'}
             </p>
           </div>
 
@@ -241,9 +250,10 @@ export default function ReportLibraryPage() {
                   What is included in FutureWork 2032
                 </h2>
                 <p className="editorial-measure text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {catalog.stage1ReconciliationNote} Counts below are mutually exclusive across the
-                  71 Part I artifacts (figures, tables, and research boxes). Coverage reflects
-                  implementation scope—not statistical confidence.
+                  {catalog.stage1ReconciliationNote} Counts below are mutually exclusive across the{' '}
+                  {catalog.inventoryBreakdown.indexedCatalogItems} indexed Part I catalogue items
+                  and do not represent complete interactive reproduction of all 345 printed pages.
+                  Coverage describes implementation scope—not statistical confidence.
                 </p>
               </div>
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -251,7 +261,9 @@ export default function ReportLibraryPage() {
                   <p className="font-tabular text-2xl font-bold text-[var(--accent-primary)]">
                     {catalog.byCoverage.interactive}
                   </p>
-                  <p className="text-xs font-medium text-[var(--text-primary)]">Interactive features</p>
+                  <p className="text-xs font-medium text-[var(--text-primary)]">
+                    Interactive (of {catalog.inventoryBreakdown.indexedCatalogItems} indexed)
+                  </p>
                   <p className="mt-0.5 text-[11px] text-[var(--text-secondary)]">
                     Live charts, tables, or explorers
                   </p>
@@ -283,6 +295,19 @@ export default function ReportLibraryPage() {
                     55 economies · 9 regions · 28 industries · 17 clusters
                   </p>
                 </div>
+              </div>
+              <div className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3.5 text-xs text-[var(--text-secondary)]">
+                <strong className="text-[var(--text-primary)]">Why 68 figures differs from 71 catalogue items:</strong>{' '}
+                Original report inventory = <strong>{catalog.inventoryBreakdown.originalReportFigures}</strong>{' '}
+                figures ({catalog.inventoryBreakdown.standaloneIndexedFigures} standalone indexed +{' '}
+                {catalog.inventoryBreakdown.embeddedBoxFigures} nested inside the{' '}
+                {catalog.inventoryBreakdown.researchBoxes} research boxes +{' '}
+                {catalog.inventoryBreakdown.additionalMacrotrendFigures} additional Chapter 2
+                charts below) plus {catalog.inventoryBreakdown.indexedTables} indexed tables.
+                Website catalogue = <strong>{catalog.inventoryBreakdown.indexedCatalogItems}</strong>{' '}
+                indexed Part I items ({catalog.inventoryBreakdown.standaloneIndexedFigures} figures
+                + {catalog.inventoryBreakdown.researchBoxes} boxes +{' '}
+                {catalog.inventoryBreakdown.indexedTables} tables).
               </div>
               <p className="text-xs text-[var(--text-muted)]">
                 Note: The original PDF is never hosted or embedded here. FutureWork 2032 presents
@@ -489,6 +514,9 @@ export default function ReportLibraryPage() {
               <p className="text-xs text-[var(--text-muted)]">
                 Showing <strong className="text-[var(--text-primary)]">{filteredArtifacts.length}</strong>{' '}
                 of {catalog.artifacts.length} indexed Part I items
+                {isExactIdentifierQuery(query) && filteredArtifacts.length > 0
+                  ? ' · Exact report reference'
+                  : ''}
               </p>
 
               {selectedArtifact && (
@@ -590,6 +618,51 @@ export default function ReportLibraryPage() {
                   })}
                 </div>
               )}
+
+              {/* Additional Chapter 2 Editorial References (FC-003) */}
+              <div
+                id="additional-references"
+                className="scroll-mt-24 space-y-3 border-t border-[var(--border-subtle)] pt-8"
+              >
+                <div className="space-y-1">
+                  <h3 className="font-editorial text-xl font-semibold text-[var(--text-primary)]">
+                    Additional Chapter 2 macrotrend charts represented live ({catalog.additionalChapter2References.length} editorial references)
+                  </h3>
+                  <p className="text-xs text-[var(--text-secondary)]">
+                    These four charts from pages 31–33 are not standalone rows in the 71-item
+                    canonical index, but their underlying trend-level job figures are extracted and
+                    available interactively in Forces of Change.
+                  </p>
+                </div>
+                <div className="grid min-w-0 gap-2.5 sm:grid-cols-2">
+                  {catalog.additionalChapter2References.map((ref) => (
+                    <div
+                      key={ref.id}
+                      className="flex min-w-0 flex-col gap-1.5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3.5 text-xs"
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <span className="font-mono text-[11px] font-semibold text-[var(--accent-primary)]">
+                          {ref.label} · {formatPageSpan(ref.pages)}
+                        </span>
+                        <span className={`shrink-0 rounded-[var(--radius-xs)] border px-1.5 py-0.5 text-[10px] font-medium ${COVERAGE_STATUS_META.interactive.toneClass}`}>
+                          Interactive
+                        </span>
+                      </div>
+                      <p className="font-semibold text-[var(--text-primary)]">{ref.title}</p>
+                      <p className="text-[11px] text-[var(--text-secondary)]">{ref.summary}</p>
+                      {ref.interactiveRoute && (
+                        <Link
+                          to={ref.interactiveRoute}
+                          className="mt-1 inline-flex w-fit items-center gap-1 font-semibold text-[var(--accent-primary)] hover:underline"
+                        >
+                          Open {ref.interactiveLabel}
+                          <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
+                        </Link>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
             </Container>
           </SectionBand>
         </>

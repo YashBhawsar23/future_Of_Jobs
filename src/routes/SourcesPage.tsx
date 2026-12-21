@@ -76,7 +76,9 @@ export default function SourcesPage() {
       return (
         item.id.toLowerCase().includes(q) ||
         item.title.toLowerCase().includes(q) ||
+        item.easyTitle.toLowerCase().includes(q) ||
         item.plainExplanation.toLowerCase().includes(q) ||
+        item.easyExplanation.toLowerCase().includes(q) ||
         item.affectedFeatures.toLowerCase().includes(q)
       );
     });
@@ -97,9 +99,9 @@ export default function SourcesPage() {
             Where every figure comes from—and its limits
           </h1>
           <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)]">
-            Inspect the primary World Economic Forum report, eight supplementary partner studies,
-            provenance categories, and the complete public-safe verification and limitations ledger
-            (VL-001 through VL-023).
+            {level === 'eli5'
+              ? 'See where every number comes from, which studies were separate from the main survey, and where the report has limits.'
+              : 'Inspect the primary World Economic Forum report, eight supplementary partner studies, provenance categories, and the complete public-safe verification and limitations ledger (VL-001 through VL-023).'}
           </p>
         </Container>
       </SectionBand>
@@ -160,7 +162,14 @@ export default function SourcesPage() {
                 </p>
               </div>
 
-              <StatusBanner tone="caution" title="Independent project — public deployment gated (VL-001)">
+              <StatusBanner
+                tone="caution"
+                title={
+                  level === 'eli5'
+                    ? 'Independent project — permission still required before public release'
+                    : 'Independent project — public deployment gated (VL-001)'
+                }
+              >
                 FutureWork 2032 is an independent educational data-journalism project and is{' '}
                 <strong>not</strong> affiliated with, endorsed by, or sponsored by the World Economic
                 Forum. Attribution does not establish redistribution rights; public deployment
@@ -179,8 +188,9 @@ export default function SourcesPage() {
                   Supplementary partner research ({partners.partners.length} organizations)
                 </h2>
                 <p className="text-xs text-[var(--text-secondary)]">
-                  Listed separately because each partner covers a distinct study population and
-                  cannot be combined with WEF employer averages.
+                  Each partner covers a separate group of people and is never pooled into a single
+                  WEF survey average. Where referenced alongside WEF findings, comparisons are
+                  labelled separately.
                 </p>
                 <div className="grid gap-3 md:grid-cols-2">
                   {partners.partners.map((p) => (
@@ -237,8 +247,8 @@ export default function SourcesPage() {
                 {[
                   { label: 'Published', tech: 'explicitly_published', d: 'Directly printed in report text, table, or chart label.' },
                   { label: 'Cross-checked', tech: 'independently_corroborated', d: 'Chart bar value corroborated against a printed integer label.' },
-                  { label: 'Chart estimate (~)', tech: 'geometry_estimated', d: 'Measured from PDF vector bar lengths or marker coordinates (±0.2–0.5 pp).' },
-                  { label: 'Colour estimate (~)', tech: 'colour_estimated', d: 'Recovered from heatmap RGB fill gradients (±1–2 pp tolerance).' },
+                  { label: 'Chart estimate (~)', tech: 'geometry_estimated', d: level === 'eli5' ? 'Measured carefully from the length of a printed chart bar.' : 'Measured from PDF vector bar lengths or marker coordinates (±0.2–0.5 pp).' },
+                  { label: 'Colour estimate (~)', tech: 'colour_estimated', d: level === 'eli5' ? 'Estimated from the shade of colour inside a grid chart (±1–2 percentage points).' : 'Recovered from heatmap RGB fill gradients (±1–2 pp tolerance).' },
                   { label: 'Calculated', tech: 'derived', d: 'Arithmetic combination of published inputs (shown with formula trace).' },
                   { label: 'Unavailable', tech: 'unavailable', d: 'Not published in the report—kept null rather than treated as zero.' },
                 ].map((c) => (
@@ -257,20 +267,37 @@ export default function SourcesPage() {
 
               <div className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-recessed)]/50 p-4 text-xs">
                 <p className="font-semibold text-[var(--text-primary)]">
-                  Verified provenance record counts (not counts of unique findings)
+                  {level === 'eli5'
+                    ? 'Records showing where information came from and how it was checked (not counts of unique findings)'
+                    : 'Verified provenance record counts (not counts of unique findings)'}
                 </p>
-                <p className="mt-1 font-tabular text-[var(--text-secondary)]">
-                  Part I: <strong>{VERIFIED_PROVENANCE_TOTALS.part1Records.toLocaleString()}</strong>{' '}
-                  records ({VERIFIED_PROVENANCE_TOTALS.part1Precision.explicitly_published.toLocaleString()} published,{' '}
-                  {VERIFIED_PROVENANCE_TOTALS.part1Precision.geometry_estimated.toLocaleString()} geometry-estimated,{' '}
-                  {VERIFIED_PROVENANCE_TOTALS.part1Precision.derived} derived,{' '}
-                  {VERIFIED_PROVENANCE_TOTALS.part1Precision.independently_corroborated} corroborated,{' '}
-                  {VERIFIED_PROVENANCE_TOTALS.part1Precision.unavailable} unavailable) · Heatmaps:{' '}
-                  <strong>{VERIFIED_PROVENANCE_TOTALS.heatmapCells.toLocaleString()}</strong> cells ·
-                  Part II ({VERIFIED_PROVENANCE_TOTALS.part2Profiles} profiles):{' '}
-                  <strong>{VERIFIED_PROVENANCE_TOTALS.part2Records.toLocaleString()}</strong> records ·
-                  Combined: <strong>{VERIFIED_PROVENANCE_TOTALS.combinedDatapoints.toLocaleString()}</strong>.
-                </p>
+                {level === 'eli5' ? (
+                  <p className="mt-1 font-tabular text-[var(--text-secondary)]">
+                    Part I: <strong>{VERIFIED_PROVENANCE_TOTALS.part1Records.toLocaleString()}</strong>{' '}
+                    source records ({VERIFIED_PROVENANCE_TOTALS.part1Precision.explicitly_published.toLocaleString()} printed directly,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.geometry_estimated.toLocaleString()} estimated from charts,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.derived} calculated,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.independently_corroborated} checked against another source or chart,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.unavailable} unavailable) · Colour-coded grid charts:{' '}
+                    <strong>{VERIFIED_PROVENANCE_TOTALS.heatmapCells.toLocaleString()}</strong> individual values ·
+                    Part II ({VERIFIED_PROVENANCE_TOTALS.part2Profiles} country, region, and industry profiles):{' '}
+                    <strong>{VERIFIED_PROVENANCE_TOTALS.part2Records.toLocaleString()}</strong> source records ·
+                    Total combined records: <strong>{VERIFIED_PROVENANCE_TOTALS.combinedDatapoints.toLocaleString()}</strong>.
+                  </p>
+                ) : (
+                  <p className="mt-1 font-tabular text-[var(--text-secondary)]">
+                    Part I: <strong>{VERIFIED_PROVENANCE_TOTALS.part1Records.toLocaleString()}</strong>{' '}
+                    records ({VERIFIED_PROVENANCE_TOTALS.part1Precision.explicitly_published.toLocaleString()} published,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.geometry_estimated.toLocaleString()} geometry-estimated,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.derived} derived,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.independently_corroborated} corroborated,{' '}
+                    {VERIFIED_PROVENANCE_TOTALS.part1Precision.unavailable} unavailable) · Heatmaps:{' '}
+                    <strong>{VERIFIED_PROVENANCE_TOTALS.heatmapCells.toLocaleString()}</strong> cells ·
+                    Part II ({VERIFIED_PROVENANCE_TOTALS.part2Profiles} profiles):{' '}
+                    <strong>{VERIFIED_PROVENANCE_TOTALS.part2Records.toLocaleString()}</strong> records ·
+                    Combined: <strong>{VERIFIED_PROVENANCE_TOTALS.combinedDatapoints.toLocaleString()}</strong>.
+                  </p>
+                )}
               </div>
             </section>
 
@@ -278,11 +305,14 @@ export default function SourcesPage() {
             <section id="ledger" className="scroll-mt-24 space-y-4 border-t border-[var(--border-subtle)] pt-8">
               <div className="space-y-1">
                 <h2 className="font-editorial text-2xl font-semibold text-[var(--text-primary)]">
-                  Verification &amp; limitations ledger ({PUBLIC_VERIFICATION_LEDGER.length} entries)
+                  {level === 'eli5'
+                    ? `Data checks & known limits (${PUBLIC_VERIFICATION_LEDGER.length} notes)`
+                    : `Verification & limitations ledger (${PUBLIC_VERIFICATION_LEDGER.length} entries)`}
                 </h2>
                 <p className="text-xs text-[var(--text-secondary)]">
-                  Public-safe summary distinguishing permanent research limitations, mitigated UI
-                  disclosures, resolved extraction issues, and the open VL-001 deployment gate.
+                  {level === 'eli5'
+                    ? 'Plain-language notes showing what the report cannot tell you, what we explain clearly on the website, what we checked and corrected, and what still needs permission.'
+                    : 'Public-safe summary distinguishing permanent research limitations, mitigated UI disclosures, resolved extraction issues, and the open VL-001 deployment gate.'}
                 </p>
               </div>
 
@@ -300,8 +330,12 @@ export default function SourcesPage() {
                     type="search"
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
-                    placeholder="Search VL ID, topic, or limitation..."
-                    className="min-h-10 w-full rounded-[var(--radius-sm)] border border-[var(--border-strong)] bg-[var(--bg-canvas)] pl-9 pr-8 text-sm text-[var(--text-primary)]"
+                    placeholder={
+                      level === 'eli5'
+                        ? 'Search topic, note, or limitation...'
+                        : 'Search VL ID, topic, or limitation...'
+                    }
+                    className="min-h-10 w-full rounded-[var(--radius-sm)] border border-[var(--border-strong)] bg-[var(--bg-canvas)] pl-9 pr-8 text-sm text-[var(--text-primary)] [&::-webkit-search-cancel-button]:hidden"
                   />
                   {query && (
                     <button
@@ -333,11 +367,21 @@ export default function SourcesPage() {
                   className="min-h-10 min-w-0 w-full rounded-[var(--radius-sm)] border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 text-xs text-[var(--text-primary)] md:col-span-3"
                 >
                   <option value="All">All statuses</option>
-                  <option value="release_blocker">Open release gate</option>
-                  <option value="permanent_limitation">Permanent report limitation</option>
-                  <option value="platform_limitation">Documented platform limit</option>
-                  <option value="mitigated">Mitigated (disclosed)</option>
-                  <option value="resolved">Verified &amp; resolved</option>
+                  <option value="release_blocker">
+                    {level === 'eli5' ? 'Permission still required' : 'Open release gate'}
+                  </option>
+                  <option value="permanent_limitation">
+                    {level === 'eli5' ? 'Information the report cannot provide' : 'Permanent report limitation'}
+                  </option>
+                  <option value="platform_limitation">
+                    {level === 'eli5' ? 'Information not fully available here' : 'Documented platform limit'}
+                  </option>
+                  <option value="mitigated">
+                    {level === 'eli5' ? 'Limitation explained on the website' : 'Mitigated (disclosed)'}
+                  </option>
+                  <option value="resolved">
+                    {level === 'eli5' ? 'Checked and corrected' : 'Verified & resolved'}
+                  </option>
                 </select>
               </div>
 
@@ -376,18 +420,19 @@ export default function SourcesPage() {
                                 </span>
                               )}
                               <h3 className="text-sm font-semibold text-[var(--text-primary)]">
-                                {entry.title}
+                                {level === 'eli5' ? entry.easyTitle : entry.title}
                               </h3>
                             </div>
                             <p className="text-[11px] text-[var(--text-muted)]">
-                              {entry.category} · {entry.sourcePages} · Affects: {entry.affectedFeatures}
+                              {entry.category} · {entry.sourcePages} · Affects:{' '}
+                              {level === 'eli5' ? entry.easyAffectedFeatures : entry.affectedFeatures}
                             </p>
                           </div>
                           <div className="flex items-center gap-2">
                             <span
                               className={`rounded-[var(--radius-xs)] border px-2 py-0.5 text-[10px] font-semibold ${st.badgeClass}`}
                             >
-                              {st.label}
+                              {level === 'eli5' ? st.easyLabel : st.label}
                             </span>
                             <BookmarkButton
                               id={`ledger-${entry.id}`}
@@ -398,10 +443,11 @@ export default function SourcesPage() {
                           </div>
                         </div>
                         <p className="leading-relaxed text-[var(--text-secondary)]">
-                          {entry.plainExplanation}
+                          {level === 'eli5' ? entry.easyExplanation : entry.plainExplanation}
                         </p>
                         <p className="text-[var(--text-primary)]">
-                          <strong>How to read it:</strong> {entry.practicalInterpretation}{' '}
+                          <strong>{level === 'eli5' ? 'What this means for you:' : 'How to read it:'}</strong>{' '}
+                          {level === 'eli5' ? entry.easyInterpretation : entry.practicalInterpretation}{' '}
                           <Link
                             to={`/methodology#${entry.methodologyAnchor}`}
                             className="font-semibold text-[var(--accent-primary)] hover:underline"

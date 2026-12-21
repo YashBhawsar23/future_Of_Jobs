@@ -11,6 +11,7 @@ import {
 } from '@/lib/search/searchEngine';
 import { ENTITY_ALIAS_RULES } from '@/lib/search/searchVocabulary';
 import { STORY_CATALOG } from '@/lib/stories/storyCatalog';
+import { PUBLIC_VERIFICATION_LEDGER } from '@/lib/stage11/verificationLedgerPublic';
 
 function loadJson<T>(relPath: string): T {
   return JSON.parse(readFileSync(resolve(process.cwd(), relPath), 'utf-8')) as T;
@@ -29,6 +30,9 @@ function buildFullFixtureIndex(): SearchIndexItem[] {
   const glossary = loadJson<{
     terms: { id: string; term: string; level2Simplified: string }[];
   }>('data/validated/part1/glossary.json');
+  const repStruct = loadJson<{
+    artifacts: { id: string; label: string; title: string; kind: string; sectionId: string; pages: number[] }[];
+  }>('data/validated/part1/report-structure.json');
   const geo = loadJson<GeoExplorerIndex>('data/metadata/geoExplorerIndex.json');
   const sector = loadJson<SectorExplorerIndex>('data/metadata/sectorExplorerIndex.json');
 
@@ -107,6 +111,22 @@ function buildFullFixtureIndex(): SearchIndexItem[] {
       category: 'Cluster' as const,
       href: `/clusters/${c.slug}`,
     })),
+    ...repStruct.artifacts.map((a) => ({
+      id: `report-art-${a.id}`,
+      title: `${a.label}: ${a.title}`,
+      subtitle: `Report ${a.kind} · pp. ${a.pages.join(', ')}`,
+      aliases: [a.id, a.label],
+      category: 'Report' as const,
+      href: `/report/${a.sectionId}/${a.id}`,
+    })),
+    ...PUBLIC_VERIFICATION_LEDGER.map((v) => ({
+      id: `ledger-${v.id}`,
+      title: `${v.id}: ${v.title}`,
+      subtitle: v.plainExplanation,
+      aliases: [v.id, v.category],
+      category: 'Source' as const,
+      href: `/sources#${v.id}`,
+    })),
   ];
   return enrichSearchEntries(raw);
 }
@@ -116,6 +136,7 @@ interface SearchEvalCase {
   query: string;
   expectedTopIds?: string[];
   mustNotIncludeIds?: string[];
+  expectedMatchReason?: string;
   expectEmpty?: boolean;
   mustNotLinkPlaceholder?: boolean;
 }
@@ -276,12 +297,31 @@ const EVALUATION_FIXTURE: SearchEvalCase[] = [
   { bucket: 'Question', query: 'How are regions calculated?', expectedTopIds: ['intent-methodology-how'], mustNotLinkPlaceholder: true },
   { bucket: 'Question', query: 'Why are some countries missing?', expectedTopIds: ['intent-methodology-how'], mustNotLinkPlaceholder: true },
 
+  // Stage 11-R Exact Research Identifier Queries (S11-008)
+  { bucket: 'Research ID', query: 'Figure 5.12', expectedTopIds: ['report-art-FIG-5.12'], mustNotIncludeIds: ['report-art-FIG-3.12'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'Fig 5.12', expectedTopIds: ['report-art-FIG-5.12'], mustNotIncludeIds: ['report-art-FIG-3.12'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'FIG-5.12', expectedTopIds: ['report-art-FIG-5.12'], mustNotIncludeIds: ['report-art-FIG-3.12'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'figure 5.12', expectedTopIds: ['report-art-FIG-5.12'], mustNotIncludeIds: ['report-art-FIG-3.12'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'FIG. 5.12', expectedTopIds: ['report-art-FIG-5.12'], mustNotIncludeIds: ['report-art-FIG-3.12'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'Figure 3.10', expectedTopIds: ['report-art-FIG-3.10'], mustNotIncludeIds: ['report-art-FIG-3.11', 'report-art-FIG-3.12'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'Table 4.1', expectedTopIds: ['report-art-TBL-4.1'], mustNotIncludeIds: ['report-art-TBL-5.1'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'Table A1', expectedTopIds: ['report-art-TBL-A1'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'Box 1.1', expectedTopIds: ['report-art-BOX-1.1'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'Fig B1.1', expectedTopIds: ['report-art-BOX-1.1'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'VL-001', expectedTopIds: ['ledger-VL-001'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'vl-001', expectedTopIds: ['ledger-VL-001'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'VL 001', expectedTopIds: ['ledger-VL-001'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'vl023', expectedTopIds: ['ledger-VL-023'], expectedMatchReason: 'Exact report reference' },
+  { bucket: 'Research ID', query: 'Figure 99.99', expectEmpty: true },
+  { bucket: 'Research ID', query: 'Table 9.9', expectEmpty: true },
+  { bucket: 'Research ID', query: 'VL-999', expectEmpty: true },
+
   // Unsupported / gibberish queries -> clean empty state without unrelated noise
   { bucket: 'Unsupported', query: 'astrology reader xyz', expectEmpty: true },
   { bucket: 'Unsupported', query: 'qqqzzzz999', expectEmpty: true },
 ];
 
-describe('Global Search Evaluation Fixture (77 Representative Queries)', () => {
+describe('Global Search Evaluation Fixture (94 Representative Queries)', () => {
   const entries = buildFullFixtureIndex();
   const fuse = createSearchFuse(entries);
   const placeholderPrefixes: string[] = [];
@@ -314,6 +354,13 @@ describe('Global Search Evaluation Fixture (77 Representative Queries)', () => {
           hitInTop3,
           `[${tc.bucket}] "${tc.query}" top-3=${JSON.stringify(top3Ids)} did not contain any of ${JSON.stringify(tc.expectedTopIds)}`,
         ).toBe(true);
+      }
+
+      if (tc.expectedMatchReason && results[0]) {
+        expect(
+          results[0].matchReason,
+          `[${tc.bucket}] "${tc.query}" matchReason="${results[0].matchReason}" !== "${tc.expectedMatchReason}"`,
+        ).toBe(tc.expectedMatchReason);
       }
 
       if (tc.mustNotIncludeIds) {

@@ -20,3 +20,5 @@
 | `14-sources-mobile-390.png` | `/sources` | `390×844` Light | Clean primary source card and `VL-001` banner, zero overflow. |
 
 **Visual defects fixed:** `320px` `/report` overflow (`min-w-0 w-full` on `<select>` controls and `max-w-[40%] truncate` on page-span badge) and `≥500` → `at least 500` in `verificationLedgerPublic.ts`. Deferred visual polish remains queued for UI-R1.
+
+> **Stage 11-R Recapture (`audit/screenshots/stage11r/`):** `14` fresh PNGs captured & inspected on 2026-12-21 confirming `Exact report reference` (no `Figure 3.12`), single clear `×` button in `SearchInput`, `Learn how to read statistics` jump CTA, plain Easy-mode `/sources` ledger/placeholder/provenance copy, and zero mobile overflow across `320px–1920px`. Historical `audit/screenshots/stage11/` files were left untouched.
