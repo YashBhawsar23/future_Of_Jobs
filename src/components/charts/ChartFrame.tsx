@@ -71,7 +71,7 @@ export function ChartFrame<T>({
   return (
     <figure
       id={id}
-      className="scroll-mt-24 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] border-t-2 border-t-[var(--border-ink)] bg-[var(--bg-surface)] p-4 sm:p-6"
+      className="editorial-surface-clean scroll-mt-24 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] border-t-2 border-t-[var(--border-ink)] p-4 sm:p-6"
     >
       <figcaption className="space-y-2">
         <div className="flex flex-wrap items-start justify-between gap-3">

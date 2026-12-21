@@ -76,7 +76,7 @@ export function AppShell() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="flex min-h-screen flex-col bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+      <div className="flex min-h-screen flex-col text-[var(--text-primary)]">
         <SiteHeader />
         <BreadcrumbTrail />
         <main id="main-content" className="flex-1">

@@ -10,7 +10,7 @@ export function BreadcrumbTrail() {
   if (crumbs.length === 0) return null;
 
   return (
-    <nav aria-label="Breadcrumb" className="border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
+    <nav aria-label="Breadcrumb" className="border-b border-[var(--border-subtle)] bg-transparent">
       <Container variant="wide">
         <ol className="flex flex-wrap items-center gap-1.5 py-2.5 text-xs text-[var(--text-secondary)]">
           {crumbs.map((c, idx) => {

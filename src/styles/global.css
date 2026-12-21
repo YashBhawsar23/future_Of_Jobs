@@ -48,11 +48,10 @@
   }
 
   body {
+    position: relative;
     margin: 0;
     min-height: 100vh;
-    background-color: var(--bg-canvas);
-    /* Static ultra-lightweight inline SVG paper grain (zero network requests, zero animation) */
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+    background-color: transparent;
     color: var(--text-primary);
     line-height: 1.62;
     overflow-x: clip;
@@ -60,13 +59,47 @@
     print-color-adjust: exact;
   }
 
-  [data-theme='dark'] body {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.024'/%3E%3C/svg%3E");
+  /* Continuous seamless vintage parchment layers (separated to prevent Chromium Skia multi-layer tile seams) */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    opacity: var(--paper-texture-opacity);
+    background-color: var(--bg-canvas);
+    background-image: var(--paper-texture-image);
+    background-size: var(--paper-texture-size);
+    background-repeat: repeat;
+  }
+
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: var(--paper-tonal-wash);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
   }
 
   @media print {
+    html,
     body {
+      background-color: #ffffff;
       background-image: none;
+    }
+
+    body::before,
+    body::after {
+      display: none !important;
+      content: none !important;
+    }
+
+    .editorial-paper-band {
+      background-color: transparent !important;
+      background-image: none !important;
     }
 
     * {
@@ -127,13 +160,12 @@
 }
 
 .editorial-paper-band {
-  background-color: var(--bg-canvas);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+  background-color: var(--paper-band-tint);
 }
 
-[data-theme='dark'] .editorial-paper-band {
-  background-color: var(--bg-canvas);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.02'/%3E%3C/svg%3E");
+.editorial-surface-clean {
+  background-color: var(--bg-surface);
+  background-image: none;
 }
 
 .editorial-anchor-num {

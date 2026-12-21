@@ -73,7 +73,19 @@
   --shadow-popover: 0 8px 22px -4px rgba(37, 40, 34, 0.14), 0 2px 6px rgba(37, 40, 34, 0.06);
   --bg-hero-wash: rgba(46, 84, 116, 0.03);
   --border-accent-soft: rgba(46, 84, 116, 0.28);
-  --paper-grain-opacity: 0.028;
+
+  /* Vintage Paper Texture Tokens (Warm Editorial parchment — 2.0 kB local seamless WebP) */
+  --paper-texture-opacity: 0.92;
+  --paper-grain-opacity: 0.04;
+  --paper-texture-size: 256px 256px;
+  --paper-band-tint: rgba(232, 221, 198, 0.22);
+  --paper-tonal-wash:
+    radial-gradient(ellipse 75% 58% at 12% 10%, rgba(255, 253, 246, 0.5), transparent 65%),
+    radial-gradient(ellipse 68% 55% at 86% 18%, rgba(213, 196, 162, 0.24), transparent 62%),
+    radial-gradient(ellipse 72% 60% at 22% 76%, rgba(219, 203, 172, 0.2), transparent 66%),
+    radial-gradient(ellipse 64% 58% at 78% 82%, rgba(252, 248, 238, 0.42), transparent 64%),
+    radial-gradient(ellipse 90% 45% at 50% 48%, rgba(226, 212, 185, 0.16), transparent 70%);
+  --paper-texture-image: url('/textures/parchment-light.webp');
 }
 
 [data-theme='dark'] {
@@ -145,7 +157,18 @@
   --shadow-popover: 0 10px 26px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(237, 230, 217, 0.1);
   --bg-hero-wash: rgba(137, 171, 200, 0.045);
   --border-accent-soft: rgba(137, 171, 200, 0.3);
-  --paper-grain-opacity: 0.022;
+
+  /* Charcoal Rag-Paper Texture Tokens (Midnight Press — 0.8 kB local seamless WebP) */
+  --paper-texture-opacity: 0.9;
+  --paper-grain-opacity: 0.032;
+  --paper-texture-size: 256px 256px;
+  --paper-band-tint: rgba(18, 21, 22, 0.28);
+  --paper-tonal-wash:
+    radial-gradient(ellipse 75% 58% at 14% 12%, rgba(237, 230, 217, 0.042), transparent 64%),
+    radial-gradient(ellipse 70% 56% at 86% 20%, rgba(56, 54, 48, 0.22), transparent 62%),
+    radial-gradient(ellipse 72% 60% at 24% 78%, rgba(46, 48, 45, 0.2), transparent 66%),
+    radial-gradient(ellipse 68% 60% at 80% 84%, rgba(10, 12, 13, 0.32), transparent 64%);
+  --paper-texture-image: url('/textures/parchment-dark.webp');
 }
 
 :root {

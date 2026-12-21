@@ -17,10 +17,16 @@ Visual and automated verification caught and resolved **3 real bugs** during the
 - **ESLint (`eslint .`):** `0` errors / `0` warnings.
 - **Vitest (`npx vitest run --testTimeout=15000`):** `28/28` test files, **`150/150` tests passed** (`196.77s`; standalone `stage10Routes.test.tsx` passed `6/6` in `5.2s`, timeout flag accommodated Windows parallel CPU load; ran prior to final skip-link reorder in `SiteHeader.tsx`).
 - **Production Build (`npm run build`):** `0` errors; initial entry **`203.48 kB` gz** (Vite decimal `kB`; `198.71 KiB` binary); effective entry incl. `vendor-fuse` **`213.20 kB` gz**.
-- **`dist/` Safety (`scripts/audit/check_dist_safety.mjs`):** `dist_files=225`, `dist_bytes=37,381,721`, **`violations=0`**.
+- **`dist/` Safety (`scripts/audit/check_dist_safety.mjs`):** `dist_files=227`, `dist_bytes=37,384,744`, **`violations=0`**.
 - **Canonical Dataset Immutability (`data/validated/` vs. `09531f5`):** `TOTAL_09531f5=129`, `DIFF_VS_09531f5=0`, `WORKING_DIR_DIFF=0`.
-- **Full Playwright E2E Suite (`npx playwright test --workers=1`):** **`47 passed, 1 skipped (SHOWCASE_MODE), 0 failed`** (`10.9m`) on final build (`index-Cpk1C6kL.js`).
-- **Visual Audit:** `10` `before/` PNGs and `24` `after/` PNGs under `audit/screenshots/ui-redesign/`.
+- **Full Playwright E2E Suite (`npx playwright test --workers=1`):** **`47 passed, 1 skipped (SHOWCASE_MODE), 0 failed`** (`10.9m`) on base redesign build (`index-Cpk1C6kL.js`).
+- **Visual Audit:** `10` `before/` PNGs, `24` `after/` PNGs, and `9` vintage paper texture PNGs under `audit/screenshots/ui-redesign/paper-texture/`.
+
+## 2A. Vintage Paper Background Texture Refinement (Post-`a7dee9d`)
+- **Tokens & Assets:** Replaced faint inline SVG speckling with centralized design tokens in `src/styles/tokens.css` (`--paper-texture-opacity`, `--paper-grain-opacity`, `--paper-texture-size`, `--paper-band-tint`, `--paper-tonal-wash`, `--paper-texture-image`) backed by two mathematically seamless toroidal `256×256` local WebP cotton-fiber tiles: `public/textures/parchment-light.webp` (**`2,058` B**) and `public/textures/parchment-dark.webp` (**`780` B**).
+- **Canvas Separation & Print Safety:** Separated the repeating WebP tile (`body::before`, `z-index: -2`) from the non-repeating radial cream/beige/ivory (or charcoal/ash) wash (`body::after`, `z-index: -1`) after diagnosing a Chromium Skia multi-layer tile-compositing artifact (`d@1280`: `6.94 → 0.87`, `d@1024`: `6.59 → 1.52`). Made `AppShell`, `BreadcrumbTrail`, and `<SectionBand surface="canvas">` transparent so parchment flows seamlessly while `ChartFrame` (`.editorial-surface-clean`), maps, tables, forms, search modals, and drawers stay crisp and untextured. Verified `PRINT_CHECK: {"before":"none","after":"none"}` under `@media print`.
+- **Payload Impact:** CSS gzip **`13.34 kB`** (**`+0.00 kB`** vs. `a7dee9d`), JS unchanged (`88.54 kB` gz), plus `2.06 kB` (Light) or `0.78 kB` (Dark) local WebP fetched only for the active theme — zero external asset requests, zero new dependencies.
+- **Note on Reference Image:** No reference image attachment was included in the refinement request payload; texture warmth and subtlety were crafted directly from the written requirements (cream/beige/warm ivory variation, no stains/scratches/torn edges, complementary charcoal dark edition).
 
 ## 3. Open Pre-Existing Gates & Limitations (Not Resolved by Redesign)
 1. **`VL-001` (OPEN):** WEF copyright/redistribution permissions must be resolved prior to any public deployment.

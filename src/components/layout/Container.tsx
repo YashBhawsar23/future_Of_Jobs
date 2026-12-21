@@ -39,7 +39,7 @@ interface SectionBandProps {
 }
 
 const SURFACE_BG: Record<'canvas' | 'primary' | 'recessed', string> = {
-  canvas: 'bg-[var(--bg-canvas)]',
+  canvas: 'bg-transparent',
   primary: 'bg-[var(--bg-surface)]',
   recessed: 'bg-[var(--bg-recessed)]',
 };
