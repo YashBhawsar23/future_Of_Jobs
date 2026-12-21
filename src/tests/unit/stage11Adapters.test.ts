@@ -7,6 +7,7 @@ import {
   mapCanonicalCategoryToTopic,
 } from '@/lib/stage11/glossaryEditorial';
 import { buildReportLibraryCatalog, formatPageSpan } from '@/lib/stage11/reportCatalog';
+import { STORY_CATALOG } from '@/lib/stories/storyCatalog';
 import {
   LEDGER_STATUS_META,
   PUBLIC_VERIFICATION_LEDGER,
@@ -66,6 +67,18 @@ describe('Stage 11 — Report Catalog, Glossary & Verification Ledger Integrity'
       indexedTables: 6,
       indexedCatalogItems: 71,
     });
+    // UI Redesign audit fix: every story link in Report Library must match a real story slug
+    const validStorySlugs = new Set(STORY_CATALOG.map((s) => `/stories/${s.slug}`));
+    for (const sec of cat.sections) {
+      if (sec.storyHref && sec.storyHref !== '/stories') {
+        expect(validStorySlugs.has(sec.storyHref), `Broken section storyHref: ${sec.storyHref}`).toBe(true);
+      }
+    }
+    for (const art of [...cat.artifacts, ...cat.additionalChapter2References]) {
+      if (art.storyRoute) {
+        expect(validStorySlugs.has(art.storyRoute), `Broken artifact storyRoute: ${art.storyRoute}`).toBe(true);
+      }
+    }
     expect(formatPageSpan([1, 2, 3, 4])).toBe('pp. 1–4');
     expect(formatPageSpan([72, 77])).toBe('pp. 72, 77');
     expect(formatPageSpan([97])).toBe('p. 97');

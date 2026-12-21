@@ -75,7 +75,7 @@ export default function MethodologyPage() {
               <FlaskConical aria-hidden="true" className="h-3.5 w-3.5" />
               Research Methodology &amp; Interpretation Guide
             </span>
-            <h1 className="font-editorial text-3xl font-semibold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl">
+            <h1 className="font-editorial text-4xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--text-primary)] sm:text-5xl">
               How this research was produced—and how to read it carefully
             </h1>
             <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)]">

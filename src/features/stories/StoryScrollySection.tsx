@@ -166,10 +166,10 @@ export function StoryScrollySection({
                 }}
                 data-beat-index={idx}
                 data-active={active ? 'true' : 'false'}
-                className={`rounded-[var(--radius-md)] border p-5 transition-colors ${
+                className={`border-l-2 p-5 transition-colors ${
                   active
-                    ? 'border-[var(--accent-primary)] bg-[var(--bg-surface)] shadow-[var(--shadow-subtle)]'
-                    : 'border-[var(--border-subtle)] bg-[var(--bg-surface)]/75'
+                    ? 'border-l-[var(--accent-primary)] bg-[var(--bg-surface)] border-t border-r border-b border-[var(--border-subtle)]'
+                    : 'border-l-transparent border-b border-b-[var(--border-subtle)] bg-transparent'
                 }`}
               >
                 <p className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[var(--accent-primary)]">

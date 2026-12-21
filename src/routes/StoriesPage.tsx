@@ -59,16 +59,16 @@ export default function StoriesPage() {
               <BookOpen aria-hidden="true" className="h-3.5 w-3.5" />
               Interactive Stories · 14 Visual Essays
             </div>
-            <h1 className="font-editorial text-3xl font-semibold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl">
+            <h1 className="font-editorial text-4xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--text-primary)] sm:text-5xl">
               Big questions about the future of work, explained clearly
             </h1>
-            <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
+            <p className="font-editorial-body editorial-measure text-[var(--text-secondary)]">
               {introText}
             </p>
           </div>
 
-          {/* Featured Story Spotlight */}
-          <article className="mt-8 grid gap-6 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 shadow-[var(--shadow-subtle)] sm:p-7 lg:grid-cols-12 lg:items-center">
+          {/* Featured Story Spotlight (Magazine Lead) */}
+          <article className="editorial-rule-double mt-8 grid gap-6 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 sm:p-8 lg:grid-cols-12 lg:items-center">
             <div className="lg:col-span-5">
               <StoryPreviewArtwork motif={featured.previewMotif} heightClass="h-44 sm:h-52" />
             </div>
@@ -127,18 +127,18 @@ export default function StoriesPage() {
               7 essays in suggested order (~29 min total)
             </span>
           </div>
-          <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <ol className="grid gap-0 divide-y divide-[var(--border-subtle)] border-t border-b border-[var(--border-subtle)] sm:grid-cols-2 sm:divide-y-0 sm:gap-4 lg:grid-cols-4">
             {guidedEntries.map((entry, idx) => (
               <li key={entry.storyId}>
                 <Link
                   to={`/stories/${entry.slug}`}
-                  className="group flex h-full flex-col justify-between rounded-[var(--radius-sm)] border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3.5 transition-colors hover:border-[var(--accent-primary)]"
+                  className="group flex h-full flex-col justify-between py-3.5 transition-colors hover:border-[var(--accent-primary)] sm:border-l sm:border-[var(--border-subtle)] sm:py-2 sm:pl-4"
                 >
                   <div className="space-y-1">
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.05em] text-[var(--text-muted)]">
-                      {idx + 1}. {entry.storyId} · {entry.estimatedMinutes} min
+                    <span className="font-tabular text-[11px] font-semibold uppercase tracking-[0.06em] text-[var(--accent-primary)]">
+                      {String(idx + 1).padStart(2, '0')} · {entry.estimatedMinutes} min
                     </span>
-                    <p className="text-sm font-semibold leading-snug text-[var(--text-primary)] group-hover:text-[var(--accent-primary)]">
+                    <p className="font-editorial text-base font-semibold leading-snug text-[var(--text-primary)] group-hover:text-[var(--accent-primary)]">
                       {entry.title}
                     </p>
                   </div>

@@ -178,7 +178,7 @@ export function WorkforceTraining100Section({
                       className={`flex aspect-square cursor-pointer items-center justify-center rounded-[3px] border text-[10px] font-bold transition-opacity duration-[var(--motion-fast)] ${
                         bucket.id === 'no_training_needed'
                           ? 'border-[var(--border-strong)] text-[var(--text-muted)]'
-                          : 'border-transparent text-white'
+                          : 'border-transparent text-[var(--text-inverse)]'
                       }`}
                     >
                       <span>{PATTERN_LABEL[bucket.id]}</span>

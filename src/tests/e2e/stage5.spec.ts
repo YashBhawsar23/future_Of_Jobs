@@ -19,7 +19,7 @@ const VIEWPORTS = [
 ];
 
 const TARGET_ROUTES = [
-  { key: 'home', path: '/', heading: "The future of work isn't waiting" },
+  { key: 'home', path: '/', heading: 'A changing world. A changing workforce.' },
   { key: 'discover', path: '/discover', heading: 'Pick a question about work in 2032' },
   { key: 'overview', path: '/overview', heading: 'How global employment is expected to expand' },
 ];

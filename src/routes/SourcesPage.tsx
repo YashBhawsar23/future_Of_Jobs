@@ -95,7 +95,7 @@ export default function SourcesPage() {
             <ShieldCheck aria-hidden="true" className="h-3.5 w-3.5" />
             Sources &amp; Research Transparency Centre
           </span>
-          <h1 className="font-editorial text-3xl font-semibold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl">
+          <h1 className="font-editorial text-4xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--text-primary)] sm:text-5xl">
             Where every figure comes from—and its limits
           </h1>
           <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)]">

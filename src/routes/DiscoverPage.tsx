@@ -97,9 +97,9 @@ export function DiscoverPage() {
     <>
       {/* 1. Prominent Question-Led Header + Discovery Search */}
       <SectionBand
-        surface="primary"
+        surface="canvas"
         bordered={false}
-        className="bg-[linear-gradient(180deg,var(--bg-hero-wash)_0%,var(--bg-surface)_100%)] pb-12"
+        className="editorial-paper-band border-b border-[var(--border-subtle)] pb-12"
       >
         <Container variant="explorer">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
@@ -108,7 +108,7 @@ export function DiscoverPage() {
                 <Sparkles aria-hidden="true" className="h-3.5 w-3.5" />
                 Discover Hub · Question-Led Exploration
               </span>
-              <h1 className="font-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl lg:text-5xl">
+              <h1 className="font-editorial text-4xl font-bold leading-[1.08] tracking-[-0.02em] text-[var(--text-primary)] sm:text-5xl">
                 Not sure where to start? Pick a question about work in 2032.
               </h1>
               <AdaptiveProse
@@ -153,8 +153,8 @@ export function DiscoverPage() {
               </div>
             </div>
 
-            {/* Featured Live Research Spotlight Card */}
-            <aside className="rounded-[var(--radius-md)] border border-[var(--border-accent-soft)] bg-[var(--bg-surface)] p-5 shadow-[var(--shadow-card)] lg:col-span-5">
+            {/* Featured Live Research Spotlight Plate */}
+            <aside className="rounded-[var(--radius-sm)] border border-[var(--border-subtle)] border-t-2 border-t-[var(--border-ink)] bg-[var(--bg-surface)] p-5 lg:col-span-5">
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-[var(--radius-pill)] bg-[var(--data-growth-soft)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--data-growth)]">
                   <CheckCircle2 aria-hidden="true" className="h-3 w-3" />

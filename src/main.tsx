@@ -1,7 +1,10 @@
 import '@fontsource-variable/inter';
 import '@fontsource/ibm-plex-mono/latin-400.css';
+import '@fontsource/newsreader/latin-400.css';
+import '@fontsource/newsreader/latin-400-italic.css';
 import '@fontsource/newsreader/latin-500.css';
 import '@fontsource/newsreader/latin-600.css';
+import '@fontsource/newsreader/latin-700.css';
 import '@/styles/global.css';
 
 import { StrictMode } from 'react';

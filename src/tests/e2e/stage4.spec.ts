@@ -25,7 +25,7 @@ test.describe('Stage 4 Foundation E2E, Accessibility & Responsive Audit', () => 
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1 })).toContainText(
-      "The future of work isn't waiting",
+      'A changing world. A changing workforce.',
     );
 
     // Toggle dark theme and verify persistence after full reload

@@ -593,8 +593,8 @@ export function TransitionsMeasurementAndScatterSection({
                       )}
                       {r.growingBelowPct > 0 && (
                         <div
-                          style={{ width: `${r.growingBelowPct}%`, backgroundColor: '#925b0a' }}
-                          className="flex items-center justify-center text-white"
+                          style={{ width: `${r.growingBelowPct}%`, backgroundColor: 'var(--data-estimated)' }}
+                          className="flex items-center justify-center text-[var(--text-inverse)]"
                         >
                           {r.growingBelowPct >= 10 ? `${r.growingBelowPct}%` : ''}
                         </div>

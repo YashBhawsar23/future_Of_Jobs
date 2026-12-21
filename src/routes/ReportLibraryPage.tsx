@@ -126,7 +126,7 @@ export default function ReportLibraryPage() {
               <BookOpen aria-hidden="true" className="h-3.5 w-3.5" />
               Report Library · 345-Page Structured Guide
             </span>
-            <h1 className="font-editorial text-3xl font-semibold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl">
+            <h1 className="font-editorial text-4xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--text-primary)] sm:text-5xl">
               Navigate the Future of Jobs Report 2027
             </h1>
             <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)]">

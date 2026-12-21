@@ -35,15 +35,15 @@ interface WorldChoroplethMapProps {
 }
 
 const LIGHT_RAMPS: Record<'accent' | 'caution' | 'growth', string[]> = {
-  accent: ['#DDE8F8', '#A8C4EA', '#5E91D6', '#2661AE', '#123A72'],
-  caution: ['#FBE9C8', '#F2C97D', '#DF9934', '#B56E0C', '#7A4704'],
-  growth: ['#D4EFE5', '#96D6BF', '#4BB08E', '#13825D', '#07543B'],
+  accent: ['#E4ECF2', '#B7CDDF', '#729BBC', '#3D6485', '#23435E'],
+  caution: ['#F5ECD7', '#E6D09E', '#CFA95E', '#A87E2E', '#6D4F16'],
+  growth: ['#E3ECE6', '#B2CEBE', '#6DA084', '#3E6E56', '#244A37'],
 };
 
 const DARK_RAMPS: Record<'accent' | 'caution' | 'growth', string[]> = {
-  accent: ['#1E3252', '#2B4C7E', '#3D70B8', '#669BE3', '#9EC4F6'],
-  caution: ['#3E2C12', '#644417', '#96661D', '#C98F2B', '#F0BD5E'],
-  growth: ['#14382B', '#1C5742', '#268060', '#3BB287', '#75D9B4'],
+  accent: ['#21303C', '#2E4659', '#4A6E8A', '#6E95B4', '#9BC0DE'],
+  caution: ['#342D1E', '#524425', '#7B6431', '#B2914C', '#D8B875'],
+  growth: ['#203026', '#2C4636', '#466D55', '#6E977D', '#98BEA3'],
 };
 
 export function WorldChoroplethMap({
@@ -194,9 +194,9 @@ export function WorldChoroplethMap({
     },
   ];
 
-  const strokeDefault = resolvedTheme === 'dark' ? '#334155' : '#94A3B8';
-  const uncoveredFill = resolvedTheme === 'dark' ? '#1A2333' : '#EEF2F7';
-  const selectedStroke = resolvedTheme === 'dark' ? '#F8FAFC' : '#0F172A';
+  const strokeDefault = resolvedTheme === 'dark' ? '#495051' : '#A89E8E';
+  const uncoveredFill = resolvedTheme === 'dark' ? '#202426' : '#EAE3D5';
+  const selectedStroke = resolvedTheme === 'dark' ? '#EDE6D9' : '#252822';
 
   return (
     <ChartFrame
@@ -363,7 +363,7 @@ export function WorldChoroplethMap({
                         aria-label={`${entry.name} (map marker): ${metricVal}% ${displaySpec.shortLabel}. Press Enter to inspect.`}
                         fill={fillColor}
                         fillOpacity={inRegionFilter ? 0.95 : 0.25}
-                        stroke={isSelected ? selectedStroke : '#FFFFFF'}
+                        stroke={isSelected ? selectedStroke : resolvedTheme === 'dark' ? '#242829' : '#FFFCF5'}
                         strokeWidth={isSelected ? 2 : 1.1}
                         className="cursor-pointer focus:outline-none focus-visible:stroke-[var(--accent-primary)] focus-visible:stroke-[2.2]"
                         onClick={() => onSelectEconomy(isSelected ? null : entry.slug)}

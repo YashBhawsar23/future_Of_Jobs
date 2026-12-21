@@ -7,7 +7,7 @@ import {
   Sun,
 } from 'lucide-react';
 import { useEffect, useRef } from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Container } from '@/components/layout/Container';
 import { IconButton } from '@/components/ui/Button';
 import { SegmentedControl } from '@/components/ui/Controls';
@@ -50,6 +50,8 @@ const LEVEL_OPTIONS: {
 const UPCOMING_HREFS = new Set(['/search']);
 
 export function SiteHeader() {
+  const { pathname } = useLocation();
+  const isHomePage = pathname === '/';
   const {
     resolvedTheme,
     toggleTheme,
@@ -102,40 +104,81 @@ export function SiteHeader() {
   }, [isExploreMenuOpen, setExploreMenuOpen]);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 backdrop-blur-sm">
+    <>
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
 
+      {/* Newspaper-inspired publication masthead on Homepage (desktop, scrolls naturally away) */}
+      {isHomePage && (
+        <section
+          aria-label="Publication masthead"
+          className="editorial-paper-band hidden border-b border-[var(--border-subtle)] lg:block"
+        >
+          <Container variant="wide">
+            <div className="py-5 lg:py-6">
+              <div className="editorial-masthead-rules grid grid-cols-12 items-center gap-4 py-3.5 lg:py-4">
+                <div className="col-span-3 space-y-0.5 text-[11px] leading-snug text-[var(--text-secondary)]">
+                  <p className="font-semibold tracking-[0.08em] text-[var(--text-primary)] uppercase">
+                    Independent Edition
+                  </p>
+                  <p>Global Public Research Guide</p>
+                </div>
+
+                <div className="col-span-6 text-center">
+                  <Link
+                    to="/"
+                    className="font-editorial text-4xl font-bold tracking-[-0.025em] text-[var(--text-primary)] no-underline lg:text-[3.5rem] lg:leading-[1.02]"
+                  >
+                    FutureWork 2032
+                  </Link>
+                  <p className="mt-1 text-xs tracking-wide text-[var(--text-secondary)]">
+                    An independent educational publication exploring the future of work
+                  </p>
+                </div>
+
+                <div className="col-span-3 space-y-0.5 text-right text-[11px] leading-snug text-[var(--text-secondary)]">
+                  <p className="font-semibold tracking-[0.08em] text-[var(--text-primary)] uppercase">
+                    2027–2032 Outlook
+                  </p>
+                  <p>Based on WEF Future of Jobs 2027</p>
+                </div>
+              </div>
+            </div>
+          </Container>
+        </section>
+      )}
+
+      <header className="sticky top-0 z-30 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/95 backdrop-blur-[2px]">
       <Container variant="wide">
-        <div className="flex h-14 items-center justify-between gap-3 lg:h-16">
+        <div className="flex h-14 items-center justify-between gap-3 lg:h-15">
           {/* Brand */}
           <div className="flex min-w-0 items-center gap-2 sm:gap-3">
             <Link
               to="/"
               onClick={() => setExploreMenuOpen(false)}
-              className="flex min-w-0 items-center gap-2 text-[var(--text-primary)] no-underline sm:gap-2.5"
+              className="flex min-w-0 items-center gap-2.5 text-[var(--text-primary)] no-underline"
             >
               <span
                 aria-hidden="true"
-                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[var(--radius-sm)] bg-[var(--accent-primary)] text-[var(--text-inverse)] shadow-[var(--shadow-subtle)]"
+                className="flex h-7 w-7 shrink-0 items-center justify-center rounded-[var(--radius-xs)] border border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-surface)]"
               >
-                <svg viewBox="0 0 24 24" className="h-4.5 w-4.5" fill="none">
-                  <rect x="3" y="14" width="4" height="7" rx="1" fill="currentColor" opacity="0.65" />
-                  <rect x="10" y="9" width="4" height="12" rx="1" fill="currentColor" opacity="0.85" />
-                  <rect x="17" y="4" width="4" height="17" rx="1" fill="currentColor" />
+                <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none">
+                  <rect x="3" y="13" width="4" height="8" fill="currentColor" opacity="0.65" />
+                  <rect x="10" y="8" width="4" height="13" fill="currentColor" opacity="0.85" />
+                  <rect x="17" y="4" width="4" height="17" fill="currentColor" />
                 </svg>
               </span>
               <span className="flex flex-col leading-none">
-                <span className="font-editorial text-base font-semibold tracking-tight whitespace-nowrap sm:text-lg">
+                <span className="font-editorial text-lg font-bold tracking-[-0.02em] whitespace-nowrap sm:text-xl">
                   FutureWork 2032
                 </span>
-                <span className="hidden text-[10px] font-medium tracking-wider text-[var(--text-muted)] uppercase sm:block">
-                  Global Jobs Intelligence
+                <span className="hidden text-[9px] font-semibold tracking-[0.12em] whitespace-nowrap text-[var(--text-muted)] uppercase lg:block">
+                  Editorial Research Publication
                 </span>
               </span>
             </Link>
-            <span className="hidden shrink-0 rounded-[var(--radius-xs)] border border-[var(--border-subtle)] bg-[var(--bg-recessed)] px-1.5 py-0.5 text-[11px] font-medium whitespace-nowrap text-[var(--text-secondary)] 2xl:inline-block">
+            <span className="hidden shrink-0 border-l border-[var(--border-subtle)] pl-2.5 text-[11px] font-medium whitespace-nowrap text-[var(--text-muted)] 2xl:inline-block">
               Independent Research
             </span>
           </div>
@@ -145,10 +188,10 @@ export function SiteHeader() {
             <NavLink
               to="/discover"
               className={({ isActive }) =>
-                `rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+                `border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
-                    ? 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
-                    : 'text-[var(--text-secondary)] hover:bg-[var(--state-hover)] hover:text-[var(--text-primary)]'
+                    ? 'border-[var(--accent-primary)] text-[var(--accent-primary)] font-semibold'
+                    : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
                 }`
               }
             >
@@ -161,10 +204,10 @@ export function SiteHeader() {
               aria-expanded={isExploreMenuOpen}
               aria-controls="explore-mega-menu"
               onClick={() => setExploreMenuOpen(!isExploreMenuOpen)}
-              className={`inline-flex items-center gap-1 rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+              className={`inline-flex items-center gap-1 border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                 isExploreMenuOpen
-                  ? 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
-                  : 'text-[var(--text-secondary)] hover:bg-[var(--state-hover)] hover:text-[var(--text-primary)]'
+                  ? 'border-[var(--accent-primary)] text-[var(--accent-primary)] font-semibold'
+                  : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
               }`}
             >
               <span>Explore</span>
@@ -179,10 +222,10 @@ export function SiteHeader() {
             <NavLink
               to="/career-navigator"
               className={({ isActive }) =>
-                `rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+                `border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
-                    ? 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
-                    : 'text-[var(--text-secondary)] hover:bg-[var(--state-hover)] hover:text-[var(--text-primary)]'
+                    ? 'border-[var(--accent-primary)] text-[var(--accent-primary)] font-semibold'
+                    : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
                 }`
               }
             >
@@ -192,10 +235,10 @@ export function SiteHeader() {
             <NavLink
               to="/stories"
               className={({ isActive }) =>
-                `rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+                `border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
-                    ? 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
-                    : 'text-[var(--text-secondary)] hover:bg-[var(--state-hover)] hover:text-[var(--text-primary)]'
+                    ? 'border-[var(--accent-primary)] text-[var(--accent-primary)] font-semibold'
+                    : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
                 }`
               }
             >
@@ -205,10 +248,10 @@ export function SiteHeader() {
             <NavLink
               to="/report"
               className={({ isActive }) =>
-                `rounded-[var(--radius-sm)] px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
+                `border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
-                    ? 'bg-[var(--accent-primary-soft)] text-[var(--accent-primary)]'
-                    : 'text-[var(--text-secondary)] hover:bg-[var(--state-hover)] hover:text-[var(--text-primary)]'
+                    ? 'border-[var(--accent-primary)] text-[var(--accent-primary)] font-semibold'
+                    : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
                 }`
               }
             >
@@ -419,5 +462,6 @@ export function SiteHeader() {
         </div>
       </Drawer>
     </header>
+    </>
   );
 }

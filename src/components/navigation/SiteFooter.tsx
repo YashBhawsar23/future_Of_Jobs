@@ -9,12 +9,26 @@ export function SiteFooter() {
   const { columns, attributionNotice } = NAVIGATION_SPEC.footer;
   const setSearchModalOpen = useUiStore((s) => s.setSearchModalOpen);
   return (
-    <footer className="border-t border-[var(--border-subtle)] bg-[var(--bg-surface)] py-8 text-sm sm:py-12">
+    <footer className="editorial-paper-band editorial-rule-double py-10 text-sm sm:py-14">
       <Container variant="wide">
+        <div className="mb-8 flex flex-wrap items-baseline justify-between gap-4 border-b border-[var(--border-subtle)] pb-5">
+          <div>
+            <p className="font-editorial text-2xl font-bold tracking-[-0.02em] text-[var(--text-primary)] sm:text-3xl">
+              FutureWork 2032
+            </p>
+            <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
+              An independent educational publication exploring the future of work
+            </p>
+          </div>
+          <p className="text-[11px] font-semibold tracking-[0.08em] text-[var(--text-muted)] uppercase">
+            WEF Future of Jobs Report 2027 · 2027–2032
+          </p>
+        </div>
+
         <div className="grid grid-cols-2 gap-6 sm:gap-8 md:grid-cols-4">
           {columns.map((col) => (
             <div key={col.title} className="min-w-0">
-              <h2 className="text-xs font-semibold tracking-wider text-[var(--text-muted)] uppercase">
+              <h2 className="text-[11px] font-bold tracking-[0.09em] text-[var(--text-primary)] uppercase">
                 {col.title}
               </h2>
               <ul className="mt-3 space-y-2">

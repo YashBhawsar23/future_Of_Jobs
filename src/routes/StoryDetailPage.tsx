@@ -139,13 +139,13 @@ export default function StoryDetailPage() {
                 <span>{content.sourceContextLabel}</span>
               </div>
 
-              <h1 className="font-editorial text-3xl font-semibold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl">
+              <h1 className="font-editorial text-3xl font-bold leading-[1.08] tracking-[-0.02em] text-[var(--text-primary)] sm:text-5xl">
                 {story.title}
               </h1>
-              <p className="text-base font-medium text-[var(--text-primary)] sm:text-lg">
+              <p className="font-editorial text-lg italic leading-snug text-[var(--text-secondary)] sm:text-xl">
                 {story.question}
               </p>
-              <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)]">
+              <p className="editorial-drop-cap font-editorial-body editorial-measure text-[var(--text-primary)]">
                 {pickLevelText(content.openingHook, level)}
               </p>
             </div>
@@ -163,12 +163,12 @@ export default function StoryDetailPage() {
 
           <aside
             aria-label="Why this matters"
-            className="rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--accent-primary-soft)]/35 p-4 sm:p-5"
+            className="editorial-pullquote border-t border-b border-[var(--border-subtle)] bg-[var(--bg-surface)] py-4 pr-5 pl-5 sm:py-5"
           >
-            <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[var(--accent-primary)]">
+            <p className="font-sans text-[11px] font-bold uppercase tracking-[0.09em] text-[var(--accent-primary)]">
               Why this matters
             </p>
-            <p className="mt-1.5 editorial-measure text-sm leading-relaxed text-[var(--text-primary)]">
+            <p className="mt-1.5 editorial-measure text-base leading-relaxed text-[var(--text-primary)] not-italic">
               {pickLevelText(content.whyItMatters, level)}
             </p>
           </aside>

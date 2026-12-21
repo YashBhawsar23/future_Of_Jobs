@@ -122,7 +122,7 @@ export default function GlossaryPage() {
               ? 'Glossary & Understanding Statistics'
               : 'Glossary & Statistical Literacy'}
           </span>
-          <h1 className="font-editorial text-3xl font-semibold leading-tight tracking-tight text-[var(--text-primary)] sm:text-5xl">
+          <h1 className="font-editorial text-4xl font-bold leading-[1.06] tracking-[-0.02em] text-[var(--text-primary)] sm:text-5xl">
             Plain-language guide to report terms
           </h1>
           <p className="editorial-measure text-base leading-relaxed text-[var(--text-secondary)]">

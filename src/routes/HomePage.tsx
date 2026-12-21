@@ -58,40 +58,40 @@ export function HomePage() {
 
   return (
     <>
-      {/* Section 1: Editorial Hero + Proportional Research Sculpture */}
+      {/* Section 1: Front-Page Editorial Hero + Double-Ruled Research Ledger */}
       <SectionBand
-        surface="primary"
+        surface="canvas"
         bordered={false}
         id="hero"
-        className="bg-[linear-gradient(180deg,var(--bg-hero-wash)_0%,var(--bg-surface)_100%)] pt-8 pb-12 sm:pt-12 sm:pb-16"
+        className="editorial-paper-band pt-8 pb-12 sm:pt-10 sm:pb-16"
       >
         <Container variant="explorer">
-          <div className="space-y-10">
-            <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
-              <div className="space-y-5 lg:col-span-7">
+          <div className="space-y-9">
+            <div className="grid grid-cols-1 gap-8 border-b border-[var(--border-subtle)] pb-8 lg:grid-cols-12 lg:items-end lg:gap-10">
+              <div className="space-y-4 lg:col-span-8">
                 <span className="editorial-kicker">
-                  Independent Visual Guide · WEF Future of Jobs Report 2027 (2027–2032)
+                  Front Page · Global Workforce Outlook (2027–2032)
                 </span>
-                <h1 className="font-editorial text-4xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
-                  The future of work isn&apos;t waiting. Neither should you.
+                <h1 className="font-editorial text-[clamp(2.3rem,5vw,4.25rem)] font-bold tracking-[-0.025em] text-[var(--text-primary)] leading-[1.04]">
+                  A changing world. A changing workforce.
                 </h1>
-                <p className="max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
+                <p className="font-editorial-body max-w-2xl text-[var(--text-secondary)]">
                   Explore how artificial intelligence, economic shifts, climate investment, and
                   evolving skills are expected to reshape global jobs through 2032—translated from
                   345 pages of research into clear, verifiable stories.
                 </p>
 
-                <div className="flex flex-wrap items-center gap-3 pt-1">
+                <div className="flex flex-wrap items-center gap-3 pt-2">
                   <Link
                     to="/discover"
-                    className="inline-flex min-h-11 items-center gap-2 rounded-[var(--radius-sm)] border border-[var(--accent-primary)] bg-[var(--accent-primary)] px-5 text-sm font-semibold text-[var(--text-inverse)] no-underline shadow-[var(--shadow-subtle)] hover:bg-[var(--accent-primary-hover)]"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-[var(--radius-sm)] border border-[var(--accent-primary)] bg-[var(--accent-primary)] px-5 text-sm font-semibold text-[var(--text-inverse)] no-underline hover:bg-[var(--accent-primary-hover)]"
                   >
                     <Compass aria-hidden="true" className="h-4 w-4" />
                     Explore Discover Hub
                   </Link>
                   <Link
                     to="/overview"
-                    className="inline-flex min-h-11 items-center gap-2 rounded-[var(--radius-sm)] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 text-sm font-semibold text-[var(--text-primary)] no-underline shadow-[var(--shadow-subtle)] hover:bg-[var(--state-hover)]"
+                    className="inline-flex min-h-11 items-center gap-2 rounded-[var(--radius-sm)] border border-[var(--border-strong)] bg-[var(--bg-surface)] px-5 text-sm font-semibold text-[var(--text-primary)] no-underline hover:bg-[var(--state-hover)]"
                   >
                     Global Employment Overview
                     <ArrowRight aria-hidden="true" className="h-4 w-4" />
@@ -99,27 +99,42 @@ export function HomePage() {
                 </div>
               </div>
 
-              {/* Quick Reading Orientation Rail */}
-              <div className="rounded-[var(--radius-md)] border border-[var(--border-accent-soft)] bg-[var(--bg-canvas)] p-5 shadow-[var(--shadow-card)] lg:col-span-5">
-                <p className="text-xs font-semibold tracking-wider text-[var(--accent-primary)] uppercase">
-                  Inside This Visual Story
+              {/* Newspaper Edition Index Rail */}
+              <div className="border-t-2 border-[var(--border-ink)] pt-4 lg:col-span-4 lg:border-t-0 lg:border-l lg:border-[var(--border-subtle)] lg:pl-7 lg:pt-0">
+                <p className="text-[11px] font-bold tracking-[0.09em] text-[var(--accent-primary)] uppercase">
+                  Inside This Edition
                 </p>
-                <ol className="mt-3 space-y-2 text-sm text-[var(--text-secondary)]">
-                  <li className="flex items-baseline justify-between gap-2 border-b border-[var(--border-subtle)] pb-1.5">
-                    <span>1. Why job growth &amp; losses happen together</span>
-                    <a href="#world-of-work" className="text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline">
+                <ol className="mt-3 space-y-2.5 text-sm text-[var(--text-secondary)]">
+                  <li className="flex items-baseline justify-between gap-3 border-b border-[var(--border-subtle)] pb-2">
+                    <span className="min-w-0 font-editorial text-[15px] text-[var(--text-primary)]">
+                      1. Why job growth &amp; losses happen together
+                    </span>
+                    <a
+                      href="#world-of-work"
+                      className="shrink-0 whitespace-nowrap text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
+                    >
                       Jump ↓
                     </a>
                   </li>
-                  <li className="flex items-baseline justify-between gap-2 border-b border-[var(--border-subtle)] pb-1.5">
-                    <span>2. Fast % growth vs. massive frontline hiring</span>
-                    <a href="#jobs-preview" className="text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline">
+                  <li className="flex items-baseline justify-between gap-3 border-b border-[var(--border-subtle)] pb-2">
+                    <span className="min-w-0 font-editorial text-[15px] text-[var(--text-primary)]">
+                      2. Fast % growth vs. massive frontline hiring
+                    </span>
+                    <a
+                      href="#jobs-preview"
+                      className="shrink-0 whitespace-nowrap text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
+                    >
                       Jump ↓
                     </a>
                   </li>
-                  <li className="flex items-baseline justify-between gap-2">
-                    <span>3. What happens to 100 everyday workers</span>
-                    <a href="#workers-100" className="text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline">
+                  <li className="flex items-baseline justify-between gap-3">
+                    <span className="min-w-0 font-editorial text-[15px] text-[var(--text-primary)]">
+                      3. What happens to 100 everyday workers
+                    </span>
+                    <a
+                      href="#workers-100"
+                      className="shrink-0 whitespace-nowrap text-xs font-semibold text-[var(--accent-primary)] no-underline hover:underline"
+                    >
                       Jump ↓
                     </a>
                   </li>
@@ -129,39 +144,39 @@ export function HomePage() {
 
             {loadError && <ErrorFallback message={loadError} />}
 
-            {/* Above-the-fold Verified Equilibrium Ledger + Proportional Visual Ribbon */}
+            {/* Above-the-fold Verified Equilibrium Ledger (Double-Ruled Plate) */}
             {waffle ? (
-              <div className="space-y-5 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 shadow-[var(--shadow-card)] sm:p-6">
+              <div className="space-y-5 rounded-[var(--radius-sm)] border border-[var(--border-subtle)] border-t-2 border-t-[var(--border-ink)] bg-[var(--bg-surface)] p-5 sm:p-6">
                 <div className="grid grid-cols-2 gap-5 sm:grid-cols-4 sm:divide-x sm:divide-[var(--border-subtle)]">
-                  <div className="sm:pr-4">
-                    <span className="font-tabular block text-2xl font-bold text-[var(--data-growth)] sm:text-3xl">
+                  <div className="sm:pr-3">
+                    <span className="editorial-anchor-num block whitespace-nowrap text-2xl font-bold text-[var(--data-growth)] md:text-[1.65rem] lg:text-4xl">
                       ▲ +{waffle.jobsCreatedMillions}M
                     </span>
-                    <span className="mt-0.5 block text-xs font-medium text-[var(--text-secondary)]">
+                    <span className="mt-1 block text-xs font-medium text-[var(--text-secondary)]">
                       Jobs expected to open ({waffle.jobsCreatedPct}%)
                     </span>
                   </div>
-                  <div className="sm:px-4">
-                    <span className="font-tabular block text-2xl font-bold text-[var(--data-decline)] sm:text-3xl">
+                  <div className="sm:px-3">
+                    <span className="editorial-anchor-num block whitespace-nowrap text-2xl font-bold text-[var(--data-decline)] md:text-[1.65rem] lg:text-4xl">
                       ▼ −{waffle.jobsDisplacedMillions}M
                     </span>
-                    <span className="mt-0.5 block text-xs font-medium text-[var(--text-secondary)]">
+                    <span className="mt-1 block text-xs font-medium text-[var(--text-secondary)]">
                       Jobs expected to disappear ({waffle.jobsDisplacedPct}%)
                     </span>
                   </div>
-                  <div className="sm:px-4">
-                    <span className="font-tabular block text-2xl font-bold text-[var(--accent-primary)] sm:text-3xl">
+                  <div className="sm:px-3">
+                    <span className="editorial-anchor-num block whitespace-nowrap text-2xl font-bold text-[var(--accent-primary)] md:text-[1.65rem] lg:text-4xl">
                       +{waffle.netGrowthMillions}M
                     </span>
-                    <span className="mt-0.5 block text-xs font-medium text-[var(--text-secondary)]">
+                    <span className="mt-1 block text-xs font-medium text-[var(--text-secondary)]">
                       Projected net gain (+{waffle.netGrowthPct}%)
                     </span>
                   </div>
-                  <div className="sm:pl-4">
-                    <span className="font-tabular block text-2xl font-bold text-[var(--text-primary)] sm:text-3xl">
+                  <div className="sm:pl-3">
+                    <span className="editorial-anchor-num block whitespace-nowrap text-2xl font-bold text-[var(--text-primary)] md:text-[1.65rem] lg:text-4xl">
                       {waffle.structuralChurnPct}%
                     </span>
-                    <span className="mt-0.5 block text-xs font-medium text-[var(--text-secondary)]">
+                    <span className="mt-1 block text-xs font-medium text-[var(--text-secondary)]">
                       Share of roles shifting ({formatAbsoluteMillions(waffle.coveredFormalEmployeesMillions)} base)
                     </span>
                   </div>
